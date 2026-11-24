@@ -828,3 +828,5 @@ body.post-view,.post-view .site-header,.post-view>footer{background:#080808;colo
 @media(max-width:650px){.post-page{padding:110px 6vw 65px}.post-back{margin-bottom:35px}.post-copy{font-size:13px}}
 .trace-tagline{display:block;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;font-family:inherit}
 .trace-tagline:focus-visible{outline:1px solid currentColor;outline-offset:5px}
+.moo-product-hero[role="button"]{cursor:pointer}
+.moo-product-hero[role="button"]:focus-visible{outline:2px solid #276f7c;outline-offset:4px}
