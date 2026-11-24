@@ -826,3 +826,5 @@ body.post-view,.post-view .site-header,.post-view>footer{background:#080808;colo
 .post-copy p{max-width:1120px;margin:0}
 .post-copy p+p{margin-top:1em}
 @media(max-width:650px){.post-page{padding:110px 6vw 65px}.post-back{margin-bottom:35px}.post-copy{font-size:13px}}
+.trace-tagline{display:block;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;font-family:inherit}
+.trace-tagline:focus-visible{outline:1px solid currentColor;outline-offset:5px}
