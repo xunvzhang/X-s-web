@@ -104,6 +104,24 @@ const patternRecords=[
   {number:'16',name:'GUILT',image:'assets/moo/guilt/pattern-record.png'},
   {number:'17',name:'SHAME',image:'assets/moo/shame/pattern-record.png'}
 ];
+// Small 2x previews; originals remain available for archival use.
+patternRecords.forEach(record=>record.image=record.image.replace('.png','-preview.jpg'));
+const patternImageCache=new Map();
+function warmPattern(index){
+  if(patternImageCache.has(index))return patternImageCache.get(index);
+  const image=new Image();image.decoding='async';image.src=patternRecords[index].image;
+  const ready=image.decode().then(()=>image).catch(()=>{patternImageCache.delete(index);return null});
+  patternImageCache.set(index,ready);return ready;
+}
+const patternPreloadObserver=new IntersectionObserver(entries=>{
+  if(!entries.some(entry=>entry.isIntersecting))return;
+  patternPreloadObserver.disconnect();
+  let next=0;
+  async function preloadQueue(){while(next<patternRecords.length)await warmPattern(next++);}
+  preloadQueue();preloadQueue();
+},{rootMargin:'1400px'});
+patternPreloadObserver.observe(patternExhibit);
+let patternRequest=0;
 function drawPatternLeader(){
   const selected=patternExhibit.dataset.selected;
   if(selected===undefined)return;
@@ -119,18 +137,27 @@ function positionPatternRecord(index){
   panel.style.setProperty('--record-left',`${left}px`);
 }
 function showPatternRecord(index){
+  const request=++patternRequest;
   const record=patternRecords[index],panel=patternExhibit.querySelector('.pattern-record');
   patternExhibit.dataset.selected=String(index);
   positionPatternRecord(index);
   panel.setAttribute('aria-hidden','false');
   panel.querySelector('.pattern-record-number').textContent=record.number;
   panel.querySelector('.pattern-record-name').textContent=record.name;
-  panel.querySelector('img').src=record.image;
-  panel.querySelector('img').alt=`${record.name.toLowerCase()} cow coat pattern record`;
+  const displayed=panel.querySelector('img');
+  displayed.style.visibility='hidden';
+  warmPattern(index).then(image=>{
+    if(!image||request!==patternRequest)return;
+    displayed.src=image.src;
+    displayed.alt=`${record.name.toLowerCase()} cow coat pattern record`;
+    displayed.style.visibility='';
+    requestAnimationFrame(drawPatternLeader);
+  });
   patternExhibit.querySelectorAll('.pattern-hotspot').forEach(button=>button.setAttribute('aria-expanded',String(Number(button.dataset.pattern)===index)));
   requestAnimationFrame(drawPatternLeader);
 }
 function hidePatternRecord(){
+  patternRequest++;
   delete patternExhibit.dataset.selected;
   patternExhibit.querySelector('.pattern-record').setAttribute('aria-hidden','true');
   patternExhibit.querySelectorAll('.pattern-hotspot').forEach(button=>button.setAttribute('aria-expanded','false'));
