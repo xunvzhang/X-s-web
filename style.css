@@ -843,3 +843,13 @@ body.interactive-lines-ready:has(#work-view:not([hidden]))>.scanlines{display:no
 
 /* Keep the outlined signature readable on every dark project page. */
 body:is(.overlap-view,.moo-view,.jerusalem-view,.nacht-view,.post-view) .signature:is(:hover,:focus-visible)>span{color:transparent;-webkit-text-stroke:1px #eeeeea}
+
+/* Subtle white lines belong to the dark surfaces, never to the media. */
+body:is(.overlap-view,.moo-view,.jerusalem-view,.nacht-view,.post-view){--dark-scanlines:repeating-linear-gradient(0deg,transparent 0 6px,rgb(255 255 255 / 3.5%) 6px 7px)}
+body:is(.overlap-view,.moo-view,.jerusalem-view,.nacht-view,.post-view)>.scanlines{display:none}
+body.overlap-view .overlap-page,body.post-view .post-page,body.jerusalem-view .jerusalem-page{background-color:rgb(8 8 8 / 96%);background-image:var(--dark-scanlines);background-attachment:fixed}
+body.nacht-view .nacht-page{background-color:rgb(8 12 28 / 96%);background-image:var(--dark-scanlines);background-attachment:fixed}
+body.moo-view .moo-subject-pattern,body.moo-view .moo-physical{background-color:rgb(0 0 0 / 96%);background-image:var(--dark-scanlines);background-attachment:fixed}
+body.moo-view .moo-physical-stage,body.moo-view>footer{background-color:rgba(var(--physical-gray,0),var(--physical-gray,0),var(--physical-gray,0),.96);background-image:var(--dark-scanlines);background-attachment:fixed}
+body.moo-view .moo-detail[data-trace]{background-color:rgb(16 16 16 / 96%);background-image:var(--dark-scanlines);background-size:auto;background-attachment:fixed;background-blend-mode:normal}
+body:is(.overlap-view,.post-view,.jerusalem-view)>footer{background-color:rgb(8 8 8 / 96%);background-image:var(--dark-scanlines);background-attachment:fixed}

@@ -45,15 +45,11 @@
     heroVideo.playsInline = true;
     heroVideo.preload = 'metadata';
     heroVideo.setAttribute('aria-label', 'TouchDesigner visual recording');
-    heroVideo.src = `${project.visualVideo}#t=5`;
+    heroVideo.src = project.visualVideo;
     const seekToOpening = () => {
       if (heroVideo.readyState >= 1 && heroVideo.duration > 5) heroVideo.currentTime = 5;
     };
     heroVideo.addEventListener('loadedmetadata', seekToOpening);
-    // Keep the opening five seconds out of subsequent loops as well.
-    heroVideo.addEventListener('timeupdate', () => {
-      if (!page.hidden && heroVideo.currentTime < 5) seekToOpening();
-    });
     const container = page.querySelector('[data-jerusalem-visual]');
     heroVideo.addEventListener('loadeddata', () => { container.querySelector('.jerusalem-placeholder').hidden = true; });
     heroVideo.addEventListener('error', () => { container.querySelector('.jerusalem-placeholder').hidden = false; });
