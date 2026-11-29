@@ -400,3 +400,83 @@ function openApathyFamily(){mooProductFamily({slug:'apathy',name:'APATHY',taglin
 
 function openGuiltFamily(){mooProductFamily({slug:'guilt',name:'GUILT',tagline:'MY BAD, WHOOPS.',intro:'Guilt Milk helps people balance their inner guilt and promotes emotional repair through gentle emotional regulation. It is suitable to drink during times of inner unease or self-blame to help restore inner peace and self-acceptance.',photos:['1-46.png','1-47.png'],captions:['INTERNAL DISTORTION','GUILT ENVIRONMENT'],trainingLabel:'INTERNAL DISTORTION',training:'To create inner friction and internal distortion, specific behavioral intervention leads cattle to produce guilt. Reducing social interaction with other cows for a certain period or setting certain behavioral standards prompts cows to show self-attribution when they do not meet the standards.',environment:'Guilt is often associated with low energy and stress levels, and chronic guilt may suppress the expression of genes associated with growth, reproduction, and the immune system, reducing the overall health of cows.',facts:['3.4%','3.7%','4.3%','66%','54%','7%','11%','2%','3%','2%']})}
 function openShameFamily(){mooProductFamily({slug:'shame',name:'SHAME',tagline:'BORN A COW, SORRY FOR THE MOO.',intro:'Shame Milk helps relieve feelings of shame and restores self-acceptance and self-confidence. It is suitable to be consumed during times of shame or low self-esteem, helping to regain self-confidence and strength through self-tolerance and emotional regulation.',photos:['1-49.png','1-51.png'],captions:['PARTIALLY MISSING','SHAME ENVIRONMENT'],trainingLabel:'PARTIALLY MISSING',training:'Limiting the ability to eat or socialize in the presence of other herds mimics shame. Cows may exhibit submissive or repressed behavior as a result of being shamed in a group.',environment:'Shame may be associated with lower self-perception and behavioral feedback mechanisms, and long-term shame may inhibit the normal function of the immune system and reproductive system of dairy cows, and affect their gene expression.',facts:['3.3%','3.6%','4.6%','63%','51%','8%','14%','2%','3%','2%']})}
+
+// Background-only scanlines. One renderer, two existing section palettes.
+(() => {
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const fine = matchMedia('(pointer: fine)');
+  const sections = ['work', 'activities'].map(id => {
+    const section = document.getElementById(id);
+    const canvas = document.createElement('canvas');
+    canvas.className = 'interactive-scanlines';
+    canvas.setAttribute('aria-hidden', 'true');
+    section.prepend(canvas);
+    return {section, canvas, ctx: canvas.getContext('2d')};
+  });
+  if (sections.some(item => !item.ctx)) return;
+  document.body.classList.add('interactive-lines-ready');
+  let frame = 0, lastTime = 0, lastPointer = null, lastScroll = scrollY;
+  let field = {x: innerWidth / 2, y: innerHeight / 2, strength: 0, phase: 0};
+  function requestDraw() { if (!frame) frame = requestAnimationFrame(draw); }
+  function draw(now) {
+    frame = 0;
+    const dt = Math.min(64, now - (lastTime || now));
+    lastTime = now;
+    field.strength *= Math.exp(-dt / 260);
+    if (motion.matches || !fine.matches || document.hidden) field.strength = 0;
+    field.phase += dt * .002;
+    const active = !document.getElementById('work-view').hidden;
+    for (const {section, canvas, ctx} of sections) {
+      if (!active) continue;
+      const rect = section.getBoundingClientRect();
+      const top = Math.max(0, rect.top), bottom = Math.min(innerHeight, rect.bottom);
+      if (bottom <= top) continue;
+      const width = Math.ceil(rect.width), height = Math.ceil(bottom - top);
+      const dpr = Math.min(devicePixelRatio || 1, 2);
+      if (canvas.width !== Math.round(width*dpr) || canvas.height !== Math.round(height*dpr)) {
+        canvas.width = Math.round(width*dpr); canvas.height = Math.round(height*dpr);
+      }
+      canvas.style.top = `${top - rect.top}px`;
+      canvas.style.width = `${width}px`; canvas.style.height = `${height}px`;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, width, height);
+      // Match the former 7px gradient spacing and its .28 opacity.
+      const color = getComputedStyle(document.documentElement).getPropertyValue('--scanline').trim() || '#68705a12';
+      ctx.strokeStyle = color; ctx.globalAlpha = .28; ctx.lineWidth = 1;
+      ctx.beginPath();
+      for (let y = -7; y < height + 7; y += 7) {
+        const screenY = y + top;
+        const base = y + ((innerHeight - top) % 7) + .5;
+        for (let x = 0; x <= width + 12; x += 12) {
+          const dx = x + rect.left - field.x, dy = screenY - field.y;
+          const falloff = Math.exp(-(dx*dx / 19000 + dy*dy / 13000));
+          const offset = field.strength * falloff * Math.sin(dx / 60 + dy / 95 - field.phase);
+          if (!x) ctx.moveTo(x, base + offset); else ctx.lineTo(x, base + offset);
+        }
+      }
+      ctx.stroke();
+    }
+    if (active && field.strength > .015) requestDraw();
+    else {field.strength = 0; lastTime = 0;}
+  }
+  addEventListener('pointermove', event => {
+    if (!fine.matches || motion.matches || event.pointerType === 'touch') return;
+    const now = performance.now();
+    if (lastPointer) {
+      const speed = Math.hypot(event.clientX-lastPointer.x, event.clientY-lastPointer.y) / Math.max(8, now-lastPointer.time);
+      field.strength = Math.min(3, field.strength + speed * .35);
+    }
+    field.x = event.clientX; field.y = event.clientY;
+    lastPointer = {x: event.clientX, y: event.clientY, time: now};
+    requestDraw();
+  }, {passive: true});
+  addEventListener('scroll', () => {
+    if (!motion.matches && fine.matches) field.strength = Math.min(1.2, field.strength + Math.abs(scrollY-lastScroll)*.008);
+    lastScroll = scrollY; requestDraw();
+  }, {passive: true});
+  addEventListener('resize', requestDraw);
+  document.addEventListener('visibilitychange', () => {lastPointer = null; field.strength = 0; requestDraw();});
+  motion.addEventListener('change', requestDraw);
+  new MutationObserver(requestDraw).observe(document.getElementById('work-view'), {attributes:true, attributeFilter:['hidden']});
+  requestDraw();
+})();
