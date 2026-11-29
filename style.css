@@ -868,3 +868,9 @@ body:is(.overlap-view,.post-view,.jerusalem-view)>footer{background-color:rgb(8 
 .upcoming-concert h3{font:clamp(22px,2.1vw,32px)/1.15 Terminal,sans-serif;margin:24px 0 12px}
 .upcoming-concert p{font:16px/1.5 Arial,sans-serif;margin:8px 0}
 .upcoming-concert .concert-date{font-size:13px;letter-spacing:.04em}
+
+/* Fine pale scanlines inside Work titles only; normal text is the fallback. */
+@supports ((background-clip:text) or (-webkit-background-clip:text)){
+ #work .project-name{background-image:repeating-linear-gradient(0deg,#111310 0 6px,rgba(255,255,255,.65) 6px 7px);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+}
+@media(forced-colors:active){#work .project-name{background:none;color:CanvasText;-webkit-text-fill-color:CanvasText}}
