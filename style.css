@@ -835,5 +835,8 @@ body.post-view,.post-view .site-header,.post-view>footer{background:#080808;colo
 .interactive-scanlines{position:absolute;left:0;z-index:-1;pointer-events:none;display:block}
 body.interactive-lines-ready:has(#work-view:not([hidden]))>.scanlines{display:none}
 @media(pointer:fine){
-  a[href],button:not(:disabled),summary,[role="button"],a[href] *,button:not(:disabled) *,summary *,[role="button"] *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='32' viewBox='0 0 28 32'%3E%3Cpath d='M3 2L3 24L9 19L14 29L19 26L14 17L23 16Z' fill='%23ff5a1f' stroke='white' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") 3 2,pointer}
+  a[href],button:not(:disabled),summary,[role="button"],a[href] *,button:not(:disabled) *,summary *,[role="button"] *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='19' height='22' viewBox='0 0 28 32'%3E%3Cpath d='M3 2L3 24L9 19L14 29L19 26L14 17L23 16Z' fill='%23ff5a1f' stroke='white' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") 2 1,pointer}
 }
+
+/* Contact title uses the existing pixel font as an outline. */
+.imprint-page h1{color:transparent;-webkit-text-stroke:1px #276f7c}

@@ -442,7 +442,7 @@ function openShameFamily(){mooProductFamily({slug:'shame',name:'SHAME',tagline:'
       ctx.clearRect(0, 0, width, height);
       // Match the former 7px gradient spacing and its .28 opacity.
       const color = getComputedStyle(document.documentElement).getPropertyValue('--scanline').trim() || '#68705a12';
-      ctx.strokeStyle = color; ctx.globalAlpha = .28; ctx.lineWidth = 1;
+      ctx.strokeStyle = color; ctx.globalAlpha = section.id === 'work' ? .28 * .93 : .28; ctx.lineWidth = 1;
       ctx.beginPath();
       for (let y = -7; y < height + 7; y += 7) {
         const screenY = y + top;
@@ -450,7 +450,11 @@ function openShameFamily(){mooProductFamily({slug:'shame',name:'SHAME',tagline:'
         for (let x = 0; x <= width + 12; x += 12) {
           const dx = x + rect.left - field.x, dy = screenY - field.y;
           const falloff = Math.exp(-(dx*dx / 19000 + dy*dy / 13000));
-          const offset = field.strength * falloff * Math.sin(dx / 60 + dy / 95 - field.phase);
+          // Different vertical phases let neighboring lines compress and spread,
+          // rather than bending together like one parallel sheet.
+          const wave = .72 * Math.sin(dx / 58 + dy / 26 - field.phase)
+            + .28 * Math.sin(dx / 92 - dy / 19 + field.phase * .7);
+          const offset = field.strength * falloff * wave;
           if (!x) ctx.moveTo(x, base + offset); else ctx.lineTo(x, base + offset);
         }
       }
@@ -464,14 +468,14 @@ function openShameFamily(){mooProductFamily({slug:'shame',name:'SHAME',tagline:'
     const now = performance.now();
     if (lastPointer) {
       const speed = Math.hypot(event.clientX-lastPointer.x, event.clientY-lastPointer.y) / Math.max(8, now-lastPointer.time);
-      field.strength = Math.min(3, field.strength + speed * .35);
+      field.strength = Math.min(4.2, field.strength + speed * .5);
     }
     field.x = event.clientX; field.y = event.clientY;
     lastPointer = {x: event.clientX, y: event.clientY, time: now};
     requestDraw();
   }, {passive: true});
   addEventListener('scroll', () => {
-    if (!motion.matches && fine.matches) field.strength = Math.min(1.2, field.strength + Math.abs(scrollY-lastScroll)*.008);
+    if (!motion.matches && fine.matches) field.strength = Math.min(1.5, field.strength + Math.abs(scrollY-lastScroll)*.01);
     lastScroll = scrollY; requestDraw();
   }, {passive: true});
   addEventListener('resize', requestDraw);
