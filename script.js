@@ -447,13 +447,16 @@ function openShameFamily(){mooProductFamily({slug:'shame',name:'SHAME',tagline:'
       for (let y = -7; y < height + 7; y += 7) {
         const screenY = y + top;
         const base = y + ((innerHeight - top) % 7) + .5;
+        const row = Math.round((base + top) / 7);
+        const wavelength = 48 + 14 * Math.sin(row * .73);
+        const rowPhase = row * 1.37;
         for (let x = 0; x <= width + 12; x += 12) {
           const dx = x + rect.left - field.x, dy = screenY - field.y;
           const falloff = Math.exp(-(dx*dx / 19000 + dy*dy / 13000));
           // Different vertical phases let neighboring lines compress and spread,
           // rather than bending together like one parallel sheet.
-          const wave = .72 * Math.sin(dx / 58 + dy / 26 - field.phase)
-            + .28 * Math.sin(dx / 92 - dy / 19 + field.phase * .7);
+          const wave = .65 * Math.sin(dx / wavelength + rowPhase - field.phase)
+            + .35 * Math.sin(dx / 83 - row * 1.91 + field.phase * .7);
           const offset = field.strength * falloff * wave;
           if (!x) ctx.moveTo(x, base + offset); else ctx.lineTo(x, base + offset);
         }
