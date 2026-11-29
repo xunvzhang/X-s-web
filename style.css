@@ -856,3 +856,9 @@ body:is(.overlap-view,.post-view,.jerusalem-view)>footer{background-color:rgb(8 
 
 /* Keep all Work card titles uppercase, including dynamically loaded names. */
 #work .project-name{text-transform:uppercase}
+
+/* Quiet empty state for the upcoming-events column. */
+.upcoming-standby{width:100%;max-width:300px;margin:auto;align-self:center;padding:32px 0;text-align:center;color:rgb(247 247 243 / 80%)}
+.upcoming-standby svg{display:block;width:100%;height:24px;margin-bottom:28px;fill:none;stroke:currentColor;stroke-width:1.4;opacity:.7}
+.upcoming-standby p{margin:0;font:16px/1.4 Arial,sans-serif;letter-spacing:.015em}
+.upcoming-standby .standby-note{margin-top:12px;opacity:.7}
