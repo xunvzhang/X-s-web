@@ -442,7 +442,7 @@ function openShameFamily(){mooProductFamily({slug:'shame',name:'SHAME',tagline:'
       ctx.clearRect(0, 0, width, height);
       // Match the former 7px gradient spacing and its .28 opacity.
       const color = getComputedStyle(document.documentElement).getPropertyValue('--scanline').trim() || '#68705a12';
-      ctx.strokeStyle = color; ctx.globalAlpha = section.id === 'work' ? .28 * .93 : .28; ctx.lineWidth = 1;
+      ctx.strokeStyle = color; ctx.globalAlpha = section.id === 'work' ? .28 * .93 + (1 - .28 * .93) * .14 : .28; ctx.lineWidth = 1;
       ctx.beginPath();
       for (let y = -7; y < height + 7; y += 7) {
         const screenY = y + top;

@@ -840,3 +840,6 @@ body.interactive-lines-ready:has(#work-view:not([hidden]))>.scanlines{display:no
 
 /* Contact title uses the existing pixel font as an outline. */
 .imprint-page h1{color:transparent;-webkit-text-stroke:1px #276f7c}
+
+/* Keep the outlined signature readable on every dark project page. */
+body:is(.overlap-view,.moo-view,.jerusalem-view,.nacht-view,.post-view) .signature:is(:hover,:focus-visible)>span{color:transparent;-webkit-text-stroke:1px #eeeeea}
