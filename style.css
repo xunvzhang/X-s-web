@@ -874,3 +874,20 @@ body:is(.overlap-view,.post-view,.jerusalem-view)>footer{background-color:rgb(8 
  #work .project-name{background-image:repeating-linear-gradient(0deg,#111310 0 6px,rgba(255,255,255,.65) 6px 7px);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 }
 @media(forced-colors:active){#work .project-name{background:none;color:CanvasText;-webkit-text-fill-color:CanvasText}}
+
+/* Shared fine scanlines clipped inside the requested display lettering. */
+#nacht-title{text-transform:uppercase}
+@supports ((background-clip:text) or (-webkit-background-clip:text)){
+ .signature>span,#jerusalem-title,#overlap-title,#post-title,#nacht-title,.activities .section-top h2{
+  --letter-ink:#eeeeea;--letter-line:#080808;
+  background-image:repeating-linear-gradient(0deg,var(--letter-ink) 0 6px,var(--letter-line) 6px 7px);
+  background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+ }
+ .signature>span{--letter-ink:#111210;--letter-line:#fff}
+ body:is(.overlap-view,.moo-view,.jerusalem-view,.nacht-view,.post-view) .signature>span{--letter-ink:#eeeeea;--letter-line:#080808}
+ .activities .section-top h2{--letter-ink:#f7f7f3;--letter-line:#2424a8}
+ .signature:is(:hover,:focus-visible)>span{background-image:none}
+}
+@media(forced-colors:active){
+ .signature>span,#jerusalem-title,#overlap-title,#post-title,#nacht-title,.activities .section-top h2{background:none;color:CanvasText;-webkit-text-fill-color:CanvasText}
+}
