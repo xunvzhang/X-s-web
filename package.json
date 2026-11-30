@@ -1,0 +1,1 @@
+{"name":"xinyun-portfolio","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","test":"node --test tests/*.test.mjs","dev":"node scripts/build.mjs && node scripts/serve.mjs","preview":"node scripts/serve.mjs","check":"node scripts/build.mjs && node --test tests/*.test.mjs","links":"node scripts/check-links.mjs"},"engines":{"node":">=22"}}

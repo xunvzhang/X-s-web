@@ -1,0 +1,230 @@
+[
+  {
+    "id": "felhofer-graduation",
+    "name": {
+      "en": "Emil Theodor Felhofer",
+      "de": "Emil Theodor Felhofer"
+    },
+    "description": {
+      "en": "",
+      "de": ""
+    },
+    "type": {
+      "en": "Graduation concert",
+      "de": "Abschlusskonzert"
+    },
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-19",
+    "time": "19:00",
+    "endTime": "",
+    "venue": "STF",
+    "city": "Düsseldorf",
+    "officialUrl": "",
+    "collaborators": [],
+    "works": [],
+    "status": "published",
+    "display": {
+      "en": "19 DEC 2026 · 19:00",
+      "de": "19 DEZ 2026 · 19:00"
+    },
+    "legacyClass": ""
+  },
+  {
+    "id": "open-day",
+    "name": {
+      "en": "Klang und Realität Open Day",
+      "de": "Klang und Realität beim Tag der offenen Tür"
+    },
+    "description": {
+      "en": "",
+      "de": ""
+    },
+    "type": "",
+    "startDate": "2026-10-10",
+    "endDate": "2026-10-10",
+    "time": "",
+    "endTime": "",
+    "venue": "",
+    "city": "",
+    "officialUrl": "https://www.rsh-duesseldorf.de/veranstaltungen/details/2026-10-10-klang-und-realit-t-beim-tag-der-offenen-t-r-2782?cHash=8686660d34a775b294eb39f51670978f",
+    "collaborators": [],
+    "works": [
+      "ein-traum",
+      "overlap"
+    ],
+    "status": "published",
+    "display": {
+      "en": "10 OCT 2026 · 12:00–19:00 · CAMPUS GOLZHEIM, GEORG-GLOCK-STR. 15 & 19",
+      "de": "10 OCT 2026 · 12:00–19:00 · CAMPUS GOLZHEIM, GEORG-GLOCK-STR. 15 & 19"
+    },
+    "legacyClass": "open-day-event"
+  },
+  {
+    "id": "mkultra",
+    "name": {
+      "en": "MKULTRA Sound",
+      "de": "MKULTRA Sound"
+    },
+    "description": {
+      "en": "OVERLAP — a live audiovisual performance by Yunfei Zhang and Xinyun Zhang, presented as part of MKULTRA Sound.",
+      "de": "OVERLAP – eine audiovisuelle Live-Performance von Yunfei Zhang und Xinyun Zhang im Rahmen von MKULTRA"
+    },
+    "type": "",
+    "startDate": "2026-02-14",
+    "endDate": "2026-02-14",
+    "time": "",
+    "endTime": "",
+    "venue": "",
+    "city": "",
+    "officialUrl": "https://medienkunst-sound.de/events/mkultra-sound",
+    "collaborators": [],
+    "works": [
+      "overlap"
+    ],
+    "status": "published",
+    "display": {
+      "en": "14 FEB 2026 · 19:00 · HfG ATRIUM, KARLSRUHE",
+      "de": "14 FEB 2026 · 19:00 · HfG ATRIUM, KARLSRUHE"
+    },
+    "legacyClass": ""
+  },
+  {
+    "id": "cafa-exhibition",
+    "name": {
+      "en": "CAFA Graduation Exhibition",
+      "de": "CAFA-Abschlussausstellung"
+    },
+    "description": {
+      "en": "Post-Symphonic Poem exhibition",
+      "de": "Ausstellung „Post-Symphonic Poem“"
+    },
+    "type": "",
+    "startDate": "2025-05-20",
+    "endDate": "2025-06-03",
+    "time": "",
+    "endTime": "",
+    "venue": "",
+    "city": "",
+    "officialUrl": "",
+    "collaborators": [],
+    "works": [
+      "post-symphonic"
+    ],
+    "status": "published",
+    "display": {
+      "en": "20 MAY–03 JUN 2025 · CENTRAL ACADEMY OF FINE ARTS ART MUSEUM, BEIJING",
+      "de": "20 MAY–03 JUN 2025 · CENTRAL ACADEMY OF FINE ARTS ART MUSEUM, BEIJING"
+    },
+    "legacyClass": ""
+  },
+  {
+    "id": "group-exhibition",
+    "name": {
+      "en": "Group Graduation Exhibition",
+      "de": "Ausstellung der Gruppenprojekte"
+    },
+    "description": {
+      "en": "Group project: Moo(?)",
+      "de": "Gruppenprojekt: Moo(?)"
+    },
+    "type": "",
+    "startDate": "2024-12-11",
+    "endDate": "2024-12-20",
+    "time": "",
+    "endTime": "",
+    "venue": "",
+    "city": "",
+    "officialUrl": "",
+    "collaborators": [],
+    "works": [
+      "moo"
+    ],
+    "status": "published",
+    "display": {
+      "en": "11–20 DEC 2024 · CAFA SCHOOL OF DESIGN, 2ND FLOOR, BEIJING",
+      "de": "11–20 DEC 2024 · CAFA SCHOOL OF DESIGN, 2ND FLOOR, BEIJING"
+    },
+    "legacyClass": ""
+  },
+  {
+    "id": "fifth-box",
+    "name": {
+      "en": "Fifth Box Theatre Performance",
+      "de": "Performance im Fifth Box Theatre"
+    },
+    "description": {
+      "en": "Musical performance: Mozart!",
+      "de": "Musicalaufführung: Mozart!"
+    },
+    "type": "",
+    "startDate": "2024-12-27",
+    "endDate": "2024-12-27",
+    "time": "",
+    "endTime": "",
+    "venue": "",
+    "city": "",
+    "officialUrl": "",
+    "collaborators": [],
+    "works": [],
+    "status": "published",
+    "display": {
+      "en": "27 DEC 2024 · 18:00–20:00 · NORTH CAMPUS AUDITORIUM, CENTRAL ACADEMY OF FINE ARTS",
+      "de": "27 DEC 2024 · 18:00–20:00 · NORTH CAMPUS AUDITORIUM, CENTRAL ACADEMY OF FINE ARTS"
+    },
+    "legacyClass": ""
+  },
+  {
+    "id": "cafa-gala",
+    "name": {
+      "en": "CAFA Graduation Gala",
+      "de": "CAFA-Abschlussgala"
+    },
+    "description": {
+      "en": "Guitar Club band performance of Stefanie Sun’s “First Day”",
+      "de": "Live-Performance der Band des Guitar Clubs mit „First Day“ von Stefanie Sun"
+    },
+    "type": "",
+    "startDate": "2023-06-18",
+    "endDate": "2023-06-18",
+    "time": "",
+    "endTime": "",
+    "venue": "",
+    "city": "",
+    "officialUrl": "",
+    "collaborators": [],
+    "works": [],
+    "status": "published",
+    "display": {
+      "en": "18 JUN 2023 · 18:30 · OPEN-AIR AMPHITHEATRE",
+      "de": "18 JUN 2023 · 18:30 · OPEN-AIR AMPHITHEATRE"
+    },
+    "legacyClass": ""
+  },
+  {
+    "id": "midsummer",
+    "name": {
+      "en": "Midsummer Yeah Dream Concert",
+      "de": "Midsummer Yeah Dream – Konzert"
+    },
+    "description": {
+      "en": "Intro — “Return”",
+      "de": "Intro – „Return“"
+    },
+    "type": "",
+    "startDate": "2023-05-30",
+    "endDate": "2023-05-30",
+    "time": "",
+    "endTime": "",
+    "venue": "",
+    "city": "",
+    "officialUrl": "",
+    "collaborators": [],
+    "works": [],
+    "status": "published",
+    "display": {
+      "en": "30 MAY 2023 · 18:45 · BUILDING 7, CAFA SCHOOL OF DESIGN",
+      "de": "30 MAY 2023 · 18:45 · BUILDING 7, CAFA SCHOOL OF DESIGN"
+    },
+    "legacyClass": ""
+  }
+]

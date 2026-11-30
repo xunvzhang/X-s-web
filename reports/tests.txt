@@ -1,0 +1,21 @@
+✔ real content is valid (6.120916ms)
+✔ reject duplicate (0.477417ms)
+✔ reject status (0.294833ms)
+✔ reject date (0.233042ms)
+✔ reject relationship (0.739167ms)
+✔ reject translation (0.238667ms)
+✔ reject asset (0.223917ms)
+✔ reject path (0.218458ms)
+✔ Germany winter and summer offset (26.194833ms)
+✔ event stays upcoming until German local day ends (5.75725ms)
+✔ draft excluded and multi-day event retained (0.359458ms)
+✔ real generated entries match and privacy retained (4.123208ms)
+✔ source media remain byte-identical (238.197709ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 335.074875

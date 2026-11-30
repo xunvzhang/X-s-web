@@ -1,0 +1,167 @@
+[
+  {
+    "id": "ein-traum",
+    "title": "Ein Traum von Jerusalem",
+    "year": 2026,
+    "category": {
+      "en": "LIVE AUDIOVISUAL PERFORMANCE · 2026",
+      "de": "LIVE AUDIOVISUAL PERFORMANCE · 2026"
+    },
+    "description": {
+      "en": "",
+      "de": ""
+    },
+    "translationPolicy": "preserve-existing",
+    "cover": "assets/ein-traum-cover.jpg",
+    "hover": "assets/ein-traum-hover.jpg",
+    "url": {
+      "de": "ein-traum-von-jerusalem",
+      "en": "ein-traum-von-jerusalem"
+    },
+    "order": 0,
+    "status": "published",
+    "template": "independent",
+    "legacyIndex": 0,
+    "video": [],
+    "photography": [],
+    "collaborators": [],
+    "technicalSupport": [],
+    "performances": [],
+    "body": {
+      "format": "html-fragment",
+      "file": "content/projects/ein-traum.html"
+    }
+  },
+  {
+    "id": "overlap",
+    "title": "Overlap",
+    "year": 2026,
+    "category": {
+      "en": "LIVE AUDIOVISUAL PERFORMANCE · 2026",
+      "de": "LIVE AUDIOVISUAL PERFORMANCE · 2026"
+    },
+    "description": {
+      "en": "",
+      "de": ""
+    },
+    "translationPolicy": "preserve-existing",
+    "cover": "assets/overlap-cover.jpg",
+    "hover": "assets/overlap-hover.jpg",
+    "url": {
+      "de": "overlap",
+      "en": "overlap"
+    },
+    "order": 1,
+    "status": "published",
+    "template": "independent",
+    "legacyIndex": 2,
+    "video": [],
+    "photography": [],
+    "collaborators": [],
+    "technicalSupport": [],
+    "performances": [],
+    "body": {
+      "format": "html-fragment",
+      "file": "content/projects/overlap.html"
+    }
+  },
+  {
+    "id": "post-symphonic",
+    "title": "Post-Symphonic Poem",
+    "year": 2025,
+    "category": {
+      "en": "INTERACTIVE MEDIA INSTALLATION · 2025",
+      "de": "INTERACTIVE MEDIA INSTALLATION · 2025"
+    },
+    "description": {
+      "en": "",
+      "de": ""
+    },
+    "translationPolicy": "preserve-existing",
+    "cover": "assets/post-symphonic-cover.jpg",
+    "hover": "assets/post-symphonic-hover.jpg",
+    "url": {
+      "de": "post-symphonic-poem",
+      "en": "post-symphonic-poem"
+    },
+    "order": 2,
+    "status": "published",
+    "template": "independent",
+    "legacyIndex": 1,
+    "video": [],
+    "photography": [],
+    "collaborators": [],
+    "technicalSupport": [],
+    "performances": [],
+    "body": {
+      "format": "html-fragment",
+      "file": "content/projects/post-symphonic.html"
+    }
+  },
+  {
+    "id": "moo",
+    "title": "Moo(?)",
+    "year": 2024,
+    "category": {
+      "en": "SPECULATIVE DESIGN · 2024",
+      "de": "SPECULATIVE DESIGN · 2024"
+    },
+    "description": {
+      "en": "",
+      "de": ""
+    },
+    "translationPolicy": "preserve-existing",
+    "cover": "assets/moo-exhibition.jpg",
+    "hover": "assets/moo-exhibition.jpg",
+    "url": {
+      "de": "moo",
+      "en": "moo"
+    },
+    "order": 3,
+    "status": "published",
+    "template": "independent",
+    "legacyIndex": 3,
+    "video": [],
+    "photography": [],
+    "collaborators": [],
+    "technicalSupport": [],
+    "performances": [],
+    "body": {
+      "format": "html-fragment",
+      "file": "content/projects/moo.html"
+    }
+  },
+  {
+    "id": "nachtorchidee",
+    "title": "Nachtorchidee",
+    "year": 2023,
+    "category": {
+      "en": "INTERACTIVE LIGHT INSTALLATION · 2023",
+      "de": "INTERACTIVE LIGHT INSTALLATION · 2023"
+    },
+    "description": {
+      "en": "",
+      "de": ""
+    },
+    "translationPolicy": "preserve-existing",
+    "cover": "assets/nachtorchidee/work-cover.jpg",
+    "hover": "assets/nachtorchidee/work-hover.png",
+    "url": {
+      "de": "nachtorchidee",
+      "en": "nachtorchidee"
+    },
+    "order": 4,
+    "status": "published",
+    "template": "independent",
+    "legacyIndex": 4,
+    "video": [],
+    "photography": [],
+    "collaborators": [],
+    "technicalSupport": [],
+    "performances": [],
+    "body": {
+      "format": "html-fragment",
+      "file": "content/projects/nachtorchidee.html"
+    }
+  }
+]

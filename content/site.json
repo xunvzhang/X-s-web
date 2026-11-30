@@ -1,0 +1,104 @@
+{
+  "defaultLanguage": "de",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "navigation": {
+    "work": {
+      "de": "Arbeiten",
+      "en": "Work"
+    },
+    "activities": {
+      "de": "Termine",
+      "en": "Events"
+    }
+  },
+  "about": {
+    "en": [
+      "Xinyun Zhang is a media artist working at the intersection of sound, technology, visual media, and spatial experience. Her practice explores the translation between different forms of media and perception, creating situations in which sound, image, movement, and space interact and transform one another.",
+      "Her works take forms ranging from interactive installations and audiovisual environments to experimental instruments and live performance. Technology often functions as a connective structure within these works, allowing sound, image, physical objects, performers, and audiences to influence one another in real time.",
+      "Zhang studied Digital Media Art at the Central Academy of Fine Arts in Beijing, developing a multidisciplinary practice across design, moving image, interaction, and spatial media. During an exchange in Media Art at the Karlsruhe University of Arts and Design (HfG Karlsruhe), her engagement with the Sound program brought sound and experimental electronic practices into increasing focus. She is currently studying Klang & Realität at the Robert Schumann Hochschule Düsseldorf."
+    ],
+    "de": [
+      "Xinyun Zhang ist Medienkünstlerin und arbeitet an der Schnittstelle von Klang, Technologie, visuellen Medien und Raum. Ihr künstlerisches Interesse gilt den Übersetzungsprozessen zwischen unterschiedlichen Medien und Wahrnehmungsformen. Im Mittelpunkt stehen die Wechselwirkungen zwischen Klang, Bild, Bewegung und Raum.",
+      "Ihre Arbeiten umfassen interaktive Installationen, audiovisuelle Environments, experimentelle Instrumente und Live-Performances. Technologie dient dabei als verbindende Struktur, durch die Klang, Bild, physische Objekte, Performende und Publikum in Echtzeit aufeinander einwirken können.",
+      "Zhang studierte Digital Media Art an der Central Academy of Fine Arts (CAFA) in Peking. Dort entwickelte sie eine medienübergreifende Praxis in den Bereichen Design, Bewegtbild, Interaktion und räumliche Medien. Während ihres Austauschstudiums im Bereich Medienkunst an der Staatlichen Hochschule für Gestaltung Karlsruhe (HfG Karlsruhe) setzte sie sich intensiv mit Klang und experimentellen elektronischen Medien auseinander. Seither nimmt die Arbeit mit Klang einen zunehmend wichtigen Stellenwert in ihrer künstlerischen Praxis ein. Derzeit studiert sie Klang und Realität an der Robert Schumann Hochschule Düsseldorf."
+    ]
+  },
+  "contact": {
+    "email": "xunzhang8989@gmail.com",
+    "title": {
+      "de": "KONTAKT",
+      "en": "CONTACT"
+    },
+    "link": {
+      "de": "Kontakt",
+      "en": "CONTACT"
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "Contact",
+          "de": "Kontakt"
+        },
+        "text": {
+          "en": "Website designed and developed by Xinyun Zhang.",
+          "de": "Gestaltung und Entwicklung der Website: Xinyun Zhang."
+        }
+      },
+      {
+        "heading": {
+          "en": "Copyright & media",
+          "de": "Urheberrecht & Medien"
+        },
+        "text": {
+          "en": "© 2026 Xinyun Zhang. All original visual, sound and moving-image works on this website are protected by copyright. Third-party material is credited where indicated.",
+          "de": "© 2026 Xinyun Zhang. Alle eigenen Bild-, Klang- und Bewegtbildarbeiten auf dieser Website sind urheberrechtlich geschützt. Materialien Dritter sind entsprechend gekennzeichnet."
+        }
+      },
+      {
+        "heading": {
+          "en": "External content",
+          "de": "Externe Inhalte"
+        },
+        "text": {
+          "en": "External links lead to third-party websites. Their operators remain responsible for their own content and availability.",
+          "de": "Externe Links führen zu Websites Dritter. Für deren Inhalte und Verfügbarkeit sind die jeweiligen Betreiber verantwortlich."
+        }
+      },
+      {
+        "heading": {
+          "en": "Typography",
+          "de": "Typografie"
+        },
+        "text": {
+          "en": "Terminal Grotesque by Raphaël Bastide and Jérémy Landes-Nones. Licensed under the SIL Open Font License 1.1.",
+          "de": "Terminal Grotesque von Raphaël Bastide und Jérémy Landes-Nones. Lizenziert unter der SIL Open Font License 1.1."
+        }
+      }
+    ]
+  },
+  "events": {
+    "title": {
+      "de": "Termine",
+      "en": "EVENTS"
+    },
+    "upcoming": {
+      "de": "Kommende Termine",
+      "en": "UPCOMING"
+    },
+    "past": {
+      "de": "Vergangene Termine",
+      "en": "PAST / ARCHIVE"
+    },
+    "standby": {
+      "de": "Derzeit keine Termine.",
+      "en": "No upcoming events"
+    },
+    "details": {
+      "de": "Details",
+      "en": "EVENT PAGE"
+    }
+  }
+}

@@ -1,0 +1,1647 @@
+[
+  {
+    "path": "assets/ein-traum-cover.jpg",
+    "bytes": 676693,
+    "sha256": "f32a398e577926f00cd4e2a48fbf7e79e79517de99a13ee4a976a136e82db75e",
+    "references": [
+      "content/works.json"
+    ]
+  },
+  {
+    "path": "assets/ein-traum-hover.jpg",
+    "bytes": 424000,
+    "sha256": "44305ec1203132a7913a4d4303771348de3c3f6b6e4a22908d485de9450f708b",
+    "references": [
+      "content/works.json"
+    ]
+  },
+  {
+    "path": "assets/embers.jpg",
+    "bytes": 1510998,
+    "sha256": "17d049e425ae0ad75d1f3f91758ea3a108a72456318d7313374da6af03db2f92",
+    "references": []
+  },
+  {
+    "path": "assets/fonts/FacadeGX.ttf",
+    "bytes": 36912,
+    "sha256": "1b919f336acd826fc029b1228aa38d1e417367764f616f6b80e9186ecb2baea1",
+    "references": []
+  },
+  {
+    "path": "assets/fonts/terminal-grotesque-open.otf",
+    "bytes": 105864,
+    "sha256": "2e584a27d20d65b22c237d29da10017991b4d70cc356c2e74a50d214dd027ad6",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/fonts/terminal-grotesque.ttf",
+    "bytes": 82240,
+    "sha256": "3add023ef29a76d946939d98c39b07d245215d85554c4365424e2c3a46b65e51",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/installation.png",
+    "bytes": 3137367,
+    "sha256": "276601cc376f89ebeba0ce42728b7029671c6397c10beb5da7965b98b3742d64",
+    "references": []
+  },
+  {
+    "path": "assets/interaction.png",
+    "bytes": 2497151,
+    "sha256": "5a3e62aaba0ae99c9ce6fdbcf76785584ec65beb21379cccd6b75744f891dce9",
+    "references": []
+  },
+  {
+    "path": "assets/jerusalem/performance.jpg",
+    "bytes": 618532,
+    "sha256": "34cba9c73a97be3a81ca075255f8736894b26565627dbcebed55f7dbf8718f3d",
+    "references": [
+      "src/runtime/jerusalem.js",
+      "content/projects/ein-traum.html"
+    ]
+  },
+  {
+    "path": "assets/jerusalem/sound.jpg",
+    "bytes": 855784,
+    "sha256": "fb617271d98727d02e76e01927c2de45dac2b0cb441db84f23b7a24d9f106a28",
+    "references": [
+      "src/runtime/jerusalem.js",
+      "content/projects/ein-traum.html"
+    ]
+  },
+  {
+    "path": "assets/jerusalem/visual-loop.mov",
+    "bytes": 55384971,
+    "sha256": "91206b06a5f7138e6ae2f4fe631c70e085263c8d60b610844ac47bc1566fd90b",
+    "references": [
+      "src/runtime/jerusalem.js"
+    ]
+  },
+  {
+    "path": "assets/jerusalem/visuals.jpg",
+    "bytes": 467187,
+    "sha256": "c7ecd468b6fbc3cefdc0740fa5d1b7e99df9d2ef353e3113f952fb0677bd66c6",
+    "references": [
+      "src/runtime/jerusalem.js",
+      "content/projects/ein-traum.html"
+    ]
+  },
+  {
+    "path": "assets/moo/acceptance/1-16.png",
+    "bytes": 4177938,
+    "sha256": "417463489290b9c824cb7ac18b23fe2597aed24d4422249ddd2bb837f4895c7e",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/acceptance/1-18.png",
+    "bytes": 4042121,
+    "sha256": "15f8547c80cc640ddddfee339b5d5abe3f7394b19a36371f08868d3af11c9bf2",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/acceptance/large.png",
+    "bytes": 128161,
+    "sha256": "3d9fc030f4d1106a47fc25e83d2267e9efed6711355a7b9cfa0bb65e36764f6a",
+    "references": []
+  },
+  {
+    "path": "assets/moo/acceptance/medium.png",
+    "bytes": 130360,
+    "sha256": "fcd52caa92aeb903d4a6ed43b31e62ed518072a7d545da11e1be04d6362ef328",
+    "references": []
+  },
+  {
+    "path": "assets/moo/acceptance/outline.png",
+    "bytes": 28149,
+    "sha256": "db0775064d5a880997dfba80e58770c61a3da659d77df0a09138cde16329400a",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/acceptance/pattern-record-preview.jpg",
+    "bytes": 126685,
+    "sha256": "1dac25f0cf23e5362f6ea5883c54970daccb81ac480f614a6518710e0da2948e",
+    "references": []
+  },
+  {
+    "path": "assets/moo/acceptance/pattern-record.png",
+    "bytes": 3826358,
+    "sha256": "1e95ede3f3645b40e27ed641810ee102fc5e596802710239fa7ce6e9102c6118",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/acceptance/product-hero-preview.jpg",
+    "bytes": 116036,
+    "sha256": "22a6e7600ff016abf7955f8b23012d0ac54a8c6770826045cd2cd24c306de085",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/acceptance/product-hero.png",
+    "bytes": 2594399,
+    "sha256": "5c84b60c1179891ea87905df458c8f273bc149037a0e00a3efbe0fad8997059f",
+    "references": []
+  },
+  {
+    "path": "assets/moo/acceptance/small.png",
+    "bytes": 129614,
+    "sha256": "79a35afb52399a6261be9174ee84635de1fd49ded43cfa280a7463fcaa2e2a93",
+    "references": []
+  },
+  {
+    "path": "assets/moo/anger/1-32.png",
+    "bytes": 2446388,
+    "sha256": "7e09192c1387ca43e9f9ef6a768f2baaffb73aa44cabb4130a21004e70915b7a",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/anger/1-33.png",
+    "bytes": 2451814,
+    "sha256": "64adaa2d69cc8e1e7d3a6d08e9aefa68dbae53bf8b76e3fa4308421240434313",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/anger/large.png",
+    "bytes": 180616,
+    "sha256": "8f983c97052e70ce6f909651f8ce622eaebfc0d0cda0727ac7c356ac72b9bd52",
+    "references": []
+  },
+  {
+    "path": "assets/moo/anger/medium.png",
+    "bytes": 133311,
+    "sha256": "a56a63bb8a28e16950554450358145d5d9d25f153e36acf50d347241f2308431",
+    "references": []
+  },
+  {
+    "path": "assets/moo/anger/outline.png",
+    "bytes": 47015,
+    "sha256": "1bca799889723d1e31f818c04d628679ba1747bf3eae60581cef89b9232d7d41",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/anger/pattern-record-preview.jpg",
+    "bytes": 155611,
+    "sha256": "cb26cd3c92d6edfb0e7783b013c92479d99f2afd2298fc6c51a893fbaef60ca3",
+    "references": []
+  },
+  {
+    "path": "assets/moo/anger/pattern-record.png",
+    "bytes": 2426481,
+    "sha256": "d693dd637c4f06ec47dc085d1e734578eb8c80b831a3d22edf6be1fa57eb333d",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/anger/product-hero-preview.jpg",
+    "bytes": 101167,
+    "sha256": "2ca10f7807451f5421be0f630920b25a58b80eed39b75a7d0d9daea1fb279a34",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/anger/product-hero.png",
+    "bytes": 2403475,
+    "sha256": "eefb453aee6ada19170bd4eb07d477a060a58d89f5464224e5911581e9a957be",
+    "references": []
+  },
+  {
+    "path": "assets/moo/anger/small.png",
+    "bytes": 94632,
+    "sha256": "cb6879636758cf20e2c610dc74faf607ece3c5d2f4f57fab4dc325b890d788e0",
+    "references": []
+  },
+  {
+    "path": "assets/moo/apathy/1-43.png",
+    "bytes": 2549989,
+    "sha256": "1437a04c79d50e8cd631cebaa972e20d7b932184fc599f0683de3da425c39b09",
+    "references": []
+  },
+  {
+    "path": "assets/moo/apathy/1-45.png",
+    "bytes": 2322172,
+    "sha256": "f220ae42cdc8b000d607f2078bb128dfc857989bc0f02a8b55c7389b5b4da343",
+    "references": []
+  },
+  {
+    "path": "assets/moo/apathy/large.png",
+    "bytes": 104223,
+    "sha256": "04c56c983a6425b172d6daab12abaed82824542bf9a1a26e40dd71214a68273c",
+    "references": []
+  },
+  {
+    "path": "assets/moo/apathy/medium.png",
+    "bytes": 83363,
+    "sha256": "4661dad5e1ff41071d07408864375a200f6a311937dca56606fc791f8248b7fa",
+    "references": []
+  },
+  {
+    "path": "assets/moo/apathy/outline.png",
+    "bytes": 32173,
+    "sha256": "34c0244fa1f95aa136a87253d5b032a7d6735d10499960a51cd1c28273349808",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/apathy/pattern-record-preview.jpg",
+    "bytes": 171868,
+    "sha256": "40dec3ce90c4fc791d8d09b5056847c7936b753df3c1efa311e4575d229fbe58",
+    "references": []
+  },
+  {
+    "path": "assets/moo/apathy/pattern-record.png",
+    "bytes": 2376493,
+    "sha256": "364a55b718aa2778dd6d77c431def466b0935f211e8ad08281ee71bd0d5a3e81",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/apathy/product-hero-preview.jpg",
+    "bytes": 102489,
+    "sha256": "cc3e57912b4b3b18fb88b0050cc34881fe24366d042ec90b558e92bbce75af44",
+    "references": []
+  },
+  {
+    "path": "assets/moo/apathy/product-hero.png",
+    "bytes": 1396803,
+    "sha256": "9f0af0c62d50de207f08c42cd48194348a27574f448143ab15ba7507c745e9c1",
+    "references": []
+  },
+  {
+    "path": "assets/moo/apathy/small.png",
+    "bytes": 71985,
+    "sha256": "bf319c52b2cb45bf12d8c92e05222873f9c00f861e3bdd1a94285625f26f06fe",
+    "references": []
+  },
+  {
+    "path": "assets/moo/courage/1-25.png",
+    "bytes": 4152634,
+    "sha256": "57f7cd9f5fa505758f643a533a75d12ea0834ab05a5fb3afde152a17e78b1836",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/courage/1-27.png",
+    "bytes": 2660503,
+    "sha256": "1534fa81bcc24aae8ebed881be97c461b84b68df4dbb7c8d0f5419cb8009c65f",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/courage/large.png",
+    "bytes": 117369,
+    "sha256": "e7a783312884125511e6fa10eed84fcc87d930c32ccb5b68aafa7289926dfc01",
+    "references": []
+  },
+  {
+    "path": "assets/moo/courage/medium.png",
+    "bytes": 91990,
+    "sha256": "0ddc1007c0ce2885a82367a69d4fe15724912a182caf0800ddfb3590359afc97",
+    "references": []
+  },
+  {
+    "path": "assets/moo/courage/outline.png",
+    "bytes": 31333,
+    "sha256": "dc79a94b43938c67e2b6141ac013b4daf27b0126b759d017331e407b4d2b17a4",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/courage/pattern-record-preview.jpg",
+    "bytes": 160330,
+    "sha256": "13e4154e2f36d4ccc8f64166276b008225b4a4dd607675466f4179bcd2cf1697",
+    "references": []
+  },
+  {
+    "path": "assets/moo/courage/pattern-record.png",
+    "bytes": 2293124,
+    "sha256": "0598909a6a2dd9067602109c6334366ae38ff3be287b17e65684791219a914d7",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/courage/product-hero-preview.jpg",
+    "bytes": 106282,
+    "sha256": "f50725cbf68fbaeaa3f4213b69f31befc1d45e0b40e4d521cdf45f363ca47dd6",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/courage/product-hero.png",
+    "bytes": 1563015,
+    "sha256": "d4f3f1f676b73d80ce98dbd247e79791722cfccf2d1a4f860e42323170dbabaa",
+    "references": []
+  },
+  {
+    "path": "assets/moo/courage/small.png",
+    "bytes": 105551,
+    "sha256": "7b7b3ad8bf8b2bb3c5685318e8d2a2f6041f5eb2a0055db1afc9ac984c9a25e2",
+    "references": []
+  },
+  {
+    "path": "assets/moo/cow-pattern.png",
+    "bytes": 67016,
+    "sha256": "45a463d3179fee24be5e63ed754bcf2882fd2724dbf6c7715a0cda8ec9d72146",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/desire/1-34.png",
+    "bytes": 2503662,
+    "sha256": "9318fc83653f8bd3cc7c12ec8fef2722495b2a4f21de5d2478e2dcc15bdaad1c",
+    "references": []
+  },
+  {
+    "path": "assets/moo/desire/1-36.png",
+    "bytes": 2545516,
+    "sha256": "d9aebfa30629ed166c952b83bdab410900f0cc1ca7f8ca1c168bee0854f074ca",
+    "references": []
+  },
+  {
+    "path": "assets/moo/desire/large.png",
+    "bytes": 119710,
+    "sha256": "81bc02e50bf032410daaef3b0ebba3c21af42beb3c4605fe1bc049275e119276",
+    "references": []
+  },
+  {
+    "path": "assets/moo/desire/medium.png",
+    "bytes": 88507,
+    "sha256": "1d25b9120735a0d9e0a87d183c8308b6f70b6fb48193769a68d5fa5b748d58ec",
+    "references": []
+  },
+  {
+    "path": "assets/moo/desire/outline.png",
+    "bytes": 31046,
+    "sha256": "058a757cd2b0a64571f0b3ac1095c87568a6f7a9400cd9c456c960d69895ee34",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/desire/pattern-record-preview.jpg",
+    "bytes": 193787,
+    "sha256": "3791b0329fa33737a76ceccf355fe9868953d1e82bb5b789d8ce118f75147d34",
+    "references": []
+  },
+  {
+    "path": "assets/moo/desire/pattern-record.png",
+    "bytes": 2591052,
+    "sha256": "58c32cecb0e4ef9484ef15b7ea3d823029cd0161a974fd218bd1cd1c9f2cdb66",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/desire/product-hero-preview.jpg",
+    "bytes": 91166,
+    "sha256": "c5a2363c4d435338df2d823082a8abc9b60dad87273da5d314d9afc697f84008",
+    "references": []
+  },
+  {
+    "path": "assets/moo/desire/product-hero.png",
+    "bytes": 1352450,
+    "sha256": "d08e7dfae4582d5b58684366d4f6fc02048976aaec2fc5dd21e930a673b9ac0f",
+    "references": []
+  },
+  {
+    "path": "assets/moo/desire/small.png",
+    "bytes": 72897,
+    "sha256": "ea733335971e23c1625f2f16263ae837c0bb53d3e244b51e493cc9ecdfe0515d",
+    "references": []
+  },
+  {
+    "path": "assets/moo/enlightenment/1-02.png",
+    "bytes": 2485521,
+    "sha256": "368e5fcd51d900d09ff34e35eb52bf4baf891c624cd02335b69f3a34758d0b1d",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/enlightenment/1-03.png",
+    "bytes": 3848586,
+    "sha256": "dd25a08b57f859ef55b862da38ecedb5bf7429e26232880342dc27d10b212751",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/enlightenment/facts.png",
+    "bytes": 65288,
+    "sha256": "b7c39ca73ad0ae052a3690a5c0a052802d8e1f9d676fe99249b37aa3bbbd894e",
+    "references": []
+  },
+  {
+    "path": "assets/moo/enlightenment/large.png",
+    "bytes": 121099,
+    "sha256": "289f8d1bcffb7fe54fb7c67e8d2f2bf2241f8f2f07b31bd582fe711ca5b083cb",
+    "references": []
+  },
+  {
+    "path": "assets/moo/enlightenment/medium.png",
+    "bytes": 113508,
+    "sha256": "374ffa7c526b31f9e861c0f9c1c5af25c24a475a18269d1fba78ea6142920b00",
+    "references": []
+  },
+  {
+    "path": "assets/moo/enlightenment/outline.png",
+    "bytes": 41881,
+    "sha256": "9ae6e8c3961a0fab94573e8a470309bba44c3a25b1727d01041d8b8cf18bd41c",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/enlightenment/pattern-record-preview.jpg",
+    "bytes": 120033,
+    "sha256": "d060d44d576909a1df35effcbd53d8c8c89c3f8ef3b3fac00d70c0641b21e2fb",
+    "references": []
+  },
+  {
+    "path": "assets/moo/enlightenment/pattern-record.png",
+    "bytes": 3720028,
+    "sha256": "b0d268f47eace6e04bc949f5ae1f9c59d6aca78211399e9d62a79d82dbdbda60",
+    "references": [
+      "src/runtime/script.js",
+      "content/projects/moo.html"
+    ]
+  },
+  {
+    "path": "assets/moo/enlightenment/product-hero-preview.jpg",
+    "bytes": 93863,
+    "sha256": "84c9663c99f6a9f9780fe89ef2a048447daec4358f20c9274269abe8c830a786",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/enlightenment/product-hero.png",
+    "bytes": 1119699,
+    "sha256": "14f3d738cd6c5051c960e9bbb763aba977ac04381c8e8216d994c8b68d40add4",
+    "references": []
+  },
+  {
+    "path": "assets/moo/enlightenment/small.png",
+    "bytes": 85645,
+    "sha256": "48f9a900398b8fb98df48d1818b6da4e4c61bd7d205bc217a85de9f870714615",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-01.jpeg",
+    "bytes": 73394,
+    "sha256": "307f7adff3c26ed5278a61bcb04161f21172451155de91f99fb997dfd08770fb",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-02.jpeg",
+    "bytes": 78066,
+    "sha256": "a919205477c6b6b81b94b1c92772ab0404b61a61c12da9413fafe6be5e7c16a6",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-03.jpeg",
+    "bytes": 78104,
+    "sha256": "f04987caae9b332b98aa0ff5c366c1fd645f6bebd7eff0d5fff655022a44116b",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-04.jpeg",
+    "bytes": 72410,
+    "sha256": "361e9f3358d32bec4da5dd866e6a6be8dd2610f04d76f080727f17346521f4ed",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-05.jpeg",
+    "bytes": 64266,
+    "sha256": "af730ab70a0d9f2e4cfe83128d1c9c04fb410a28306b0d342035b2357173f01d",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-06.jpeg",
+    "bytes": 84018,
+    "sha256": "e2c0b2ce1b0f27880b5ae354ca8a82edeae213e4de2a745a399a545f0ea86c1c",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-07.jpeg",
+    "bytes": 66963,
+    "sha256": "94209eaf078472435d19b878db10474eb74a1ba459064117a5bf681765f8547b",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-08.jpeg",
+    "bytes": 81088,
+    "sha256": "d40083b34a019d2116aef3c71b9349e109f53a8c7c0998816a287663fac00122",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-09.jpeg",
+    "bytes": 73430,
+    "sha256": "67db8b72ac99eb6c51d1e54451dbcab8135de8ae320d90e0776dbdecb1bb30e9",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-10.jpeg",
+    "bytes": 130356,
+    "sha256": "bf092fb971349a7b57661b65a8fb4ffa093d240195498f354bb55051b7b108ea",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-11.jpeg",
+    "bytes": 80552,
+    "sha256": "0b2d05d93916ad07e55e78dce68a4dc1abd67f150ac20ed1836611f56e355683",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-12.jpeg",
+    "bytes": 60803,
+    "sha256": "33d03ff14952d8f4dec252bfd30dad2b3b63c144e914a064400f744a091f4a77",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-13.jpeg",
+    "bytes": 79664,
+    "sha256": "de901138fdb6e0043e83a38e5c4fc56c1961d040802527a95ebf58a39a63d076",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-14.jpeg",
+    "bytes": 89825,
+    "sha256": "900a1688834a6b3aeaa636a9c09bcee325fbee2e3b41bda5fbfef47bbe6711a2",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-15.jpeg",
+    "bytes": 65198,
+    "sha256": "1a3ab572b2b3f008eb2b187c78f68e7b298df985de732926d7e9b0cbf868f48d",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-16.jpeg",
+    "bytes": 112588,
+    "sha256": "25d99e8e88a26eb74c07a0750a1e4d5432f2a05701b072077afe7f065260e88a",
+    "references": []
+  },
+  {
+    "path": "assets/moo/family-17.jpeg",
+    "bytes": 72837,
+    "sha256": "a11eaf6f9c9ac055f62608f43517efc5293165ddbf649ecc8601f38abf5af3dc",
+    "references": []
+  },
+  {
+    "path": "assets/moo/fear/1-37.png",
+    "bytes": 2434739,
+    "sha256": "e4025211bd565799cc128592fa64425a1e0b950060f2f5c3e2e72fd0aac44dff",
+    "references": []
+  },
+  {
+    "path": "assets/moo/fear/1-39.png",
+    "bytes": 2467747,
+    "sha256": "29c21a70effb046dfb602fb519e6183e4f0195c879e1c06ebdea83dce87576e8",
+    "references": []
+  },
+  {
+    "path": "assets/moo/fear/large.png",
+    "bytes": 149278,
+    "sha256": "e7323e42f5c87b7171653a70f763bb60b8a550f7aad28a9be6c9dde38c55046b",
+    "references": []
+  },
+  {
+    "path": "assets/moo/fear/medium.png",
+    "bytes": 124144,
+    "sha256": "cf3da60ba352219acda382c7b3e719811af459f0c9b6fb2f5dafad4608a660bb",
+    "references": []
+  },
+  {
+    "path": "assets/moo/fear/outline.png",
+    "bytes": 36227,
+    "sha256": "4e6561686b92aa1959a014f85efe042c9b34c13c14d329f1c9b0f7e34275fc69",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/fear/pattern-record-preview.jpg",
+    "bytes": 181050,
+    "sha256": "c9a3c125f6b07685da4e69032fbecde0294924c7d1673ef29250a76756d5b6c5",
+    "references": []
+  },
+  {
+    "path": "assets/moo/fear/pattern-record.png",
+    "bytes": 2500947,
+    "sha256": "15cadb884719903a184901230c435a05666d6dd5a906ff9d04f0493d9d3cc412",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/fear/product-hero-preview.jpg",
+    "bytes": 106910,
+    "sha256": "dc9831ef8e1986ae14296108d542f4ea2a3836bcaa93d127a0215bb8a8cfff6d",
+    "references": []
+  },
+  {
+    "path": "assets/moo/fear/product-hero.png",
+    "bytes": 1636140,
+    "sha256": "251cfa59dabad507d0810ea0ac42a509da79688246aafc0a70f9ff73c060d5fc",
+    "references": []
+  },
+  {
+    "path": "assets/moo/fear/small.png",
+    "bytes": 98664,
+    "sha256": "a0b01de6b5cc6d3c616b03ac8ec5f23ebbdf190970dea06dd436705e3a027adb",
+    "references": []
+  },
+  {
+    "path": "assets/moo/grief/1-40.png",
+    "bytes": 2516667,
+    "sha256": "137ade6d545e29f552d9749eb0bf791c504a1fba9e1d4792152219ac4a82776a",
+    "references": []
+  },
+  {
+    "path": "assets/moo/grief/1-42.png",
+    "bytes": 2491935,
+    "sha256": "1d8ff55e2c207029a69e12923df6b35231425107ac75a4d599d8583b6c129afb",
+    "references": []
+  },
+  {
+    "path": "assets/moo/grief/large.png",
+    "bytes": 157572,
+    "sha256": "93d2db21e25719f60084683fa7890e079df5febe913bcbb293bf7a7735637473",
+    "references": []
+  },
+  {
+    "path": "assets/moo/grief/medium.png",
+    "bytes": 134888,
+    "sha256": "c21089656640b6dd4aa5c6609a163dc8f1eb7c97ee10716ab4aab9968fa035d3",
+    "references": []
+  },
+  {
+    "path": "assets/moo/grief/outline.png",
+    "bytes": 31749,
+    "sha256": "64d2b8c23dd8fbe3aa65e1d33c1617cd3acfb8145ed99cfafef026388788259f",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/grief/pattern-record-preview.jpg",
+    "bytes": 188628,
+    "sha256": "8bbdf39e3c16029c7369ddd3859b4e80597bda9920609d674067f7f66b593cf7",
+    "references": []
+  },
+  {
+    "path": "assets/moo/grief/pattern-record.png",
+    "bytes": 2501687,
+    "sha256": "b4ec1d9bf22261ba7c8ea1dbb1b0f458ff97a2c57e1bc7ff82d08cc7015b430d",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/grief/product-hero-preview.jpg",
+    "bytes": 118465,
+    "sha256": "8b19c9add1f53c200732c4fbbdfbe1fb42d4fa8f600161b1e772b830a1862251",
+    "references": []
+  },
+  {
+    "path": "assets/moo/grief/product-hero.png",
+    "bytes": 1941199,
+    "sha256": "e3c2eac61e869aeb46f3acb3bfc28933f4c82026b427291ae728f33926378399",
+    "references": []
+  },
+  {
+    "path": "assets/moo/grief/small.png",
+    "bytes": 107076,
+    "sha256": "c14a006720652ac24a4f49941a92e292513e1a49bfa01884af281ee204475593",
+    "references": []
+  },
+  {
+    "path": "assets/moo/guilt/1-46.png",
+    "bytes": 4062375,
+    "sha256": "9448ed4941408c0d6074413583cb9893be20228b61342ea7c1f644bfa1e56a67",
+    "references": []
+  },
+  {
+    "path": "assets/moo/guilt/1-47.png",
+    "bytes": 3766518,
+    "sha256": "87cedcffb7d57c53797985fa3482979a3e09fa1583070624d075bb8399cc1c13",
+    "references": []
+  },
+  {
+    "path": "assets/moo/guilt/large.png",
+    "bytes": 240174,
+    "sha256": "b9d1cd8c0cf26e7d3ff47d3daefd82a020c4c7bd5fe33168faed88f08b2dd40e",
+    "references": []
+  },
+  {
+    "path": "assets/moo/guilt/medium.png",
+    "bytes": 208992,
+    "sha256": "295465167b4ca00d16292020653feddd50cde58e277b8a347d07cdf75e802576",
+    "references": []
+  },
+  {
+    "path": "assets/moo/guilt/outline.png",
+    "bytes": 35864,
+    "sha256": "56b4f607e302d2d32b4becea2b6d898ed3bf8acde0b4f2c94d6f1b139e749bd3",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/guilt/pattern-record-preview.jpg",
+    "bytes": 137206,
+    "sha256": "ce8eb4d8e8491cbd7ed99f18ff318ef8accbfc0ead6c412974b4de7f66ea941e",
+    "references": []
+  },
+  {
+    "path": "assets/moo/guilt/pattern-record.png",
+    "bytes": 3963055,
+    "sha256": "4f3d94c7233f2d2ffbc08ce03f8badfe150e77ac1b4fb990558101da6028820f",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/guilt/product-hero-preview.jpg",
+    "bytes": 95997,
+    "sha256": "e3ea3f98d94ad9b7bea57c36aa080d3863cd0f158f68317da8f474d6ab2aa2cb",
+    "references": []
+  },
+  {
+    "path": "assets/moo/guilt/product-hero.png",
+    "bytes": 1030244,
+    "sha256": "e1eb502399f374d94c94a6ef20e809baae1291327825f0f06f2d0ea116ce0384",
+    "references": []
+  },
+  {
+    "path": "assets/moo/guilt/small.png",
+    "bytes": 139687,
+    "sha256": "3d1fef25a9224271b3f9f21973cfb3fdc9496e99329700079782cbc647138de6",
+    "references": []
+  },
+  {
+    "path": "assets/moo/joy/1-07.png",
+    "bytes": 2412186,
+    "sha256": "4c6c684c28f3d034cb0ac60551f7bca4886830e3a1e379f89a31fdf11aac7f85",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/joy/1-09.png",
+    "bytes": 1840436,
+    "sha256": "da24c267febdc420e6cf839e0853e19c4dcd682ebdc1e8cee8133a0851450eef",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/joy/large.png",
+    "bytes": 143011,
+    "sha256": "d57b7ca736ef7fbd1a29fc2574c10cdb82ebc0fa150957ba70787d1816a4f69b",
+    "references": []
+  },
+  {
+    "path": "assets/moo/joy/medium.png",
+    "bytes": 125022,
+    "sha256": "0ca81ac4dca3010293aa7be06899bcddf341a7abb5aa878fee7bb3da89771bd4",
+    "references": []
+  },
+  {
+    "path": "assets/moo/joy/outline.png",
+    "bytes": 34006,
+    "sha256": "6e6376677569261ddabd2f69f1a959b03a87d951d1a74a32f9e82d8f7c1785d6",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/joy/pattern-record-preview.jpg",
+    "bytes": 158789,
+    "sha256": "8a62c1fcb04a4fefcd9d87444046839dbcb2883a308dc9e324738c272f4a6176",
+    "references": []
+  },
+  {
+    "path": "assets/moo/joy/pattern-record.png",
+    "bytes": 2412186,
+    "sha256": "4c6c684c28f3d034cb0ac60551f7bca4886830e3a1e379f89a31fdf11aac7f85",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/joy/product-hero-preview.jpg",
+    "bytes": 115906,
+    "sha256": "ace7882406b91b002ce634de9099b42f2b87968502015e4cd4144c8df81a60ae",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/joy/product-hero.png",
+    "bytes": 1422115,
+    "sha256": "609b66903a5333ad1239f6b53fb77a7ae583fe41f0a4b14fece245e1f5eec8f8",
+    "references": []
+  },
+  {
+    "path": "assets/moo/joy/small.png",
+    "bytes": 99359,
+    "sha256": "4d4358d0d964eb40c65436e084207a00c35963868fc63db154106e04741a5ae5",
+    "references": []
+  },
+  {
+    "path": "assets/moo/love/1-10.png",
+    "bytes": 2370221,
+    "sha256": "d8c369220ff017dd427e2aaf4112f415d7919c8df19f83ce9100d83261c25268",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/love/1-12.png",
+    "bytes": 2437388,
+    "sha256": "8052220242b9cacdde340ed594bb796890520f20019a7f369ccdbc49fcc48895",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/love/large.png",
+    "bytes": 134756,
+    "sha256": "a7bc9640ea3442fba1dd91c5a07e82a2a7e24f1548d521e3d89b15636304034a",
+    "references": []
+  },
+  {
+    "path": "assets/moo/love/medium.png",
+    "bytes": 99926,
+    "sha256": "c66151ef12254d85b531693f461975bcfd1b54519282c3e37114ae1281e23f88",
+    "references": []
+  },
+  {
+    "path": "assets/moo/love/outline.png",
+    "bytes": 32905,
+    "sha256": "fe06c8dfa9c1751d215d29a1968026520399c75b2beabf1b2769315b170d8d4c",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/love/pattern-record-preview.jpg",
+    "bytes": 160411,
+    "sha256": "da02eb7f26568bf849497c6dd4b7f69b0f96bfced9634aa024433a5b9574db89",
+    "references": []
+  },
+  {
+    "path": "assets/moo/love/pattern-record.png",
+    "bytes": 2437388,
+    "sha256": "8052220242b9cacdde340ed594bb796890520f20019a7f369ccdbc49fcc48895",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/love/product-hero-preview.jpg",
+    "bytes": 92640,
+    "sha256": "7b4c6c1f969e13bb645d1e6bbc7f1b5a5b1aed74d3df0bb1bee061815fb5e772",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/love/product-hero.png",
+    "bytes": 1069735,
+    "sha256": "42062800c155c23fb70d1dd87bf373677dffbb51fd572a923106310f0e3f1ae5",
+    "references": []
+  },
+  {
+    "path": "assets/moo/love/small.png",
+    "bytes": 93787,
+    "sha256": "688233953d3dc06039d3fe49c90d7b3d610374be108d40b51b69d6a61eb01673",
+    "references": []
+  },
+  {
+    "path": "assets/moo/neutrality/1-22.png",
+    "bytes": 3604962,
+    "sha256": "fb48f7d11ee80ce9e12321a105b06afe92efe1bf0cda3de3493a8ea0730aa054",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/neutrality/1-24.png",
+    "bytes": 2799410,
+    "sha256": "b271205eb9aeebd950480a1fb859b203232b529304dce613390ffe078fb2014c",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/neutrality/large.png",
+    "bytes": 197651,
+    "sha256": "493faa6a0a0156ce08afd5ebe65ca61e71ad15f92189ed865a1a8cae66b9be0c",
+    "references": []
+  },
+  {
+    "path": "assets/moo/neutrality/medium.png",
+    "bytes": 161651,
+    "sha256": "a7ea41250892aac1755ee30f37b4c9f24b9ad4be34fe76ac56eab726cef46f8f",
+    "references": []
+  },
+  {
+    "path": "assets/moo/neutrality/outline.png",
+    "bytes": 38964,
+    "sha256": "768c8ef070b06ace0cf690c85675744c587c6e981ace4afb9579f74ce2fb1bd1",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/neutrality/pattern-record-preview.jpg",
+    "bytes": 153267,
+    "sha256": "cad82f13e03e710c33d57f49bbd743ea0e18bc2c1266e7439f65b60a29bf0218",
+    "references": []
+  },
+  {
+    "path": "assets/moo/neutrality/pattern-record.png",
+    "bytes": 4121550,
+    "sha256": "a44623621e4362eb1443ffa3b8939bbbbae7f8d71715d8d630cc35b4cd832925",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/neutrality/product-hero-preview.jpg",
+    "bytes": 92562,
+    "sha256": "bf6b30a714abc4a1bd57eb1b2faa9a6068fca23d0cc3568bad64e007161b4ca9",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/neutrality/product-hero.png",
+    "bytes": 1120483,
+    "sha256": "125a49282613d0a652d4a2cf17a11ba8010c38ca55034440d0c74a6e247a8323",
+    "references": []
+  },
+  {
+    "path": "assets/moo/neutrality/small.png",
+    "bytes": 130691,
+    "sha256": "68f84b34dbad43e8d765fd4569d015d15f8c6bce831f022ab28a779570f4dd75",
+    "references": []
+  },
+  {
+    "path": "assets/moo/peace/1-04.png",
+    "bytes": 2322514,
+    "sha256": "575331ecb3c010ae4fb7b87b9cf01322706686828ed0ff6ee1bc60ed483d09b4",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/peace/1-06.png",
+    "bytes": 2307444,
+    "sha256": "136ec6906de2ca50ae4637451df3c9f0d760b15401d82be7d178956e17924954",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/peace/large.png",
+    "bytes": 181915,
+    "sha256": "1218674570b20a4122b69a0328e6360605276c1e4798d5d4d87416f5aa5890f1",
+    "references": []
+  },
+  {
+    "path": "assets/moo/peace/medium.png",
+    "bytes": 158120,
+    "sha256": "65a9adfa1eb60ac69bbb28666ccf3f8922a623b40cb30fc56aaeaa4a44a89794",
+    "references": []
+  },
+  {
+    "path": "assets/moo/peace/outline.png",
+    "bytes": 42897,
+    "sha256": "804655ad15dc7d6d78dcc7d75ed21bf8b50cce8e36e6f2282f32d847bc951d0a",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/peace/pattern-record-preview.jpg",
+    "bytes": 132407,
+    "sha256": "ea96b933f3923cc9f75fee118f3c945c8222e5a9d626e3b848431559a500bad7",
+    "references": []
+  },
+  {
+    "path": "assets/moo/peace/pattern-record.png",
+    "bytes": 2223198,
+    "sha256": "265ca919bda215b0b8dd4b6d5f54483772aa252597e0e4a50899381ca1e049f9",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/peace/product-hero-preview.jpg",
+    "bytes": 119271,
+    "sha256": "12a93b2df0dbf926c658f1214bce42d404854810da33ce7ba34e31f88298db20",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/peace/product-hero.png",
+    "bytes": 1420284,
+    "sha256": "5cdb5f9c6d5d29c9e5d4faae1cc0dd814a35f124e3dfbace5ed2421cca5b693a",
+    "references": []
+  },
+  {
+    "path": "assets/moo/peace/small.png",
+    "bytes": 114086,
+    "sha256": "f4302c050309a5932b2f19b27198fbce07a6c34814234a560c1e22b740e7831d",
+    "references": []
+  },
+  {
+    "path": "assets/moo/physical/bottle-collection.jpg",
+    "bytes": 11651882,
+    "sha256": "748ad347a0543fb4f546c859e05edfb783c2fa22afaaa2199b4f62e990e793f6",
+    "references": [
+      "content/projects/moo.html"
+    ]
+  },
+  {
+    "path": "assets/moo/physical/collage-01.jpg",
+    "bytes": 429851,
+    "sha256": "cbc4548aa9bcecf740249dbca99f98466bbfd072a31fe2c3356ac169a18f93fc",
+    "references": [
+      "content/projects/moo.html"
+    ]
+  },
+  {
+    "path": "assets/moo/physical/collage-02.jpg",
+    "bytes": 388192,
+    "sha256": "38773b81529420c1c64f0a3050b5cabdf9b17347640d1639b0a43616db066844",
+    "references": [
+      "content/projects/moo.html"
+    ]
+  },
+  {
+    "path": "assets/moo/physical/collage-03.jpg",
+    "bytes": 475210,
+    "sha256": "9fe838866e5110eab788f57dfbcf7500c8098852ff830fd6d8f4891b7b614c98",
+    "references": [
+      "content/projects/moo.html"
+    ]
+  },
+  {
+    "path": "assets/moo/physical/collage-04.jpg",
+    "bytes": 356694,
+    "sha256": "a7a5dc9b44dcd2029c81d49bab1abaf49899e307efc448a73874e5c8d7aaf507",
+    "references": [
+      "content/projects/moo.html"
+    ]
+  },
+  {
+    "path": "assets/moo/physical/collage-05.jpg",
+    "bytes": 294076,
+    "sha256": "3ffdfe976f5d4ec5298375dff1b32879d0dddece400daeaa908857085d9cb99b",
+    "references": [
+      "content/projects/moo.html"
+    ]
+  },
+  {
+    "path": "assets/moo/physical/collage-06.jpg",
+    "bytes": 334686,
+    "sha256": "5298b6906ca591935ca4a0736b0fde7c301b8979f4b92fd7de9f9ce604c6d87e",
+    "references": [
+      "content/projects/moo.html"
+    ]
+  },
+  {
+    "path": "assets/moo/physical/collage-07.jpg",
+    "bytes": 312051,
+    "sha256": "4267adad66b3478a0a7476c03c78963a40281becb9aff8e65d96be98b617ad84",
+    "references": [
+      "content/projects/moo.html"
+    ]
+  },
+  {
+    "path": "assets/moo/physical/collage-08.jpg",
+    "bytes": 233890,
+    "sha256": "ab63914bdd34b06835d0c1d665cbb387d82f7441ad5e7a9aab50462bde21103f",
+    "references": [
+      "content/projects/moo.html"
+    ]
+  },
+  {
+    "path": "assets/moo/physical/collage-09.jpg",
+    "bytes": 421147,
+    "sha256": "7f00ed9146ae0ab62cc9ae2da1ffb984c6466de9c56923ec8ed0e5d38daf5594",
+    "references": [
+      "content/projects/moo.html"
+    ]
+  },
+  {
+    "path": "assets/moo/physical/collage-10.jpg",
+    "bytes": 288308,
+    "sha256": "c556d3feff7c7f7b8d1c3f63d8ba2c93ba2698b97a2584a68d777984c1f11148",
+    "references": [
+      "content/projects/moo.html"
+    ]
+  },
+  {
+    "path": "assets/moo/physical/team.png",
+    "bytes": 387162,
+    "sha256": "f1055c7255d4a0f470da18361702ed49ef62f15eda5a0349be3f3dfd01086392",
+    "references": [
+      "content/projects/moo.html"
+    ]
+  },
+  {
+    "path": "assets/moo/pride/1-28.png",
+    "bytes": 3752154,
+    "sha256": "3eaa9e333eec22b0f4911109995a597ad5a6e116d8d875a4d32df6d6d2940e52",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/pride/1-30.png",
+    "bytes": 2226534,
+    "sha256": "9df7666ede330f5aef4937f03f960beb4da5f6a1c45b3317e76118b0f229d84b",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/pride/large.png",
+    "bytes": 246720,
+    "sha256": "a14c00839347a893516510b1fd35d95bd9b5acd37c14b72fdf9b6fb401653da6",
+    "references": []
+  },
+  {
+    "path": "assets/moo/pride/medium.png",
+    "bytes": 208882,
+    "sha256": "2605124757427b3ecc9ec0620af3969a5a109c137b4247e31921da27af729d00",
+    "references": []
+  },
+  {
+    "path": "assets/moo/pride/outline.png",
+    "bytes": 48664,
+    "sha256": "17771d20b55ad680deeb4127324ccd40f2496d27ea870369e984c87343ae7b20",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/pride/pattern-record-preview.jpg",
+    "bytes": 133779,
+    "sha256": "bbbc6b9f251e947a882807e22ca5cd105356ce886f0b855f68c399ece7584c2e",
+    "references": []
+  },
+  {
+    "path": "assets/moo/pride/pattern-record.png",
+    "bytes": 3902874,
+    "sha256": "f3915673335aa9622edcfbcd0a335d0a539636a226bdb491dcfb8d785367ab0c",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/pride/product-hero-preview.jpg",
+    "bytes": 142490,
+    "sha256": "89e3e5f74f0343e7e7bc00774d8bcc3d03eadae292a6de4232a43910d7f243ef",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/pride/product-hero.png",
+    "bytes": 2154855,
+    "sha256": "ca29948d0337191c211b097ca756e0f5308f00f7c358a4c4591ffb1c3880cc97",
+    "references": []
+  },
+  {
+    "path": "assets/moo/pride/small.png",
+    "bytes": 163230,
+    "sha256": "a3c016a737751a6ea47dbf6a54fed645d7ab5c6bfd4f1df80bf64669263d0e43",
+    "references": []
+  },
+  {
+    "path": "assets/moo/reason/1-14.png",
+    "bytes": 2294890,
+    "sha256": "4dbe5fb5b6e6df8e1a220cf598db243d0af5ba8ef28580152cdc7c649c749ae1",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/reason/1-15.png",
+    "bytes": 2461534,
+    "sha256": "67120acd149afc766fa91e5cc8169b83c6fe6cf9b44c188f8b77abc98638b42f",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/reason/large.png",
+    "bytes": 92114,
+    "sha256": "8acaf299797ecdde8852ab598d170dff8bca49d981c901c8e0672d70695e68bf",
+    "references": []
+  },
+  {
+    "path": "assets/moo/reason/medium.png",
+    "bytes": 79866,
+    "sha256": "7947e8e68fd674872a5f4adad28cd41c5378ecebb17ad23e5812748b3d6adb8a",
+    "references": []
+  },
+  {
+    "path": "assets/moo/reason/outline.png",
+    "bytes": 24678,
+    "sha256": "5a3d8000cb54323305248ea523b8602c9d2d281b78a6ca7f351ebf27adebf3a8",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/reason/pattern-record-preview.jpg",
+    "bytes": 184574,
+    "sha256": "ce985b84634a25ed5d13a17ed93dfa515e673e4ead158e6ae1a22fe99ff5477c",
+    "references": []
+  },
+  {
+    "path": "assets/moo/reason/pattern-record.png",
+    "bytes": 2486181,
+    "sha256": "ec5eb5092cd1c7afe97b6a89c9390b22157f097e3ab9c152d3e32c53fd540999",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/reason/product-hero-preview.jpg",
+    "bytes": 93520,
+    "sha256": "e611a960ded5b05f1498b2f200dba7946b647666946bc6cd5d349ce55a7219cd",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/reason/product-hero.png",
+    "bytes": 1194430,
+    "sha256": "925b89584ca176d290023f54ec42f4de0aaae5a034188358ccd72e3d85624656",
+    "references": []
+  },
+  {
+    "path": "assets/moo/reason/small.png",
+    "bytes": 63208,
+    "sha256": "579fa41161c01078988c37cecf459113f4b1669e406e599f0d978977b8bee870",
+    "references": []
+  },
+  {
+    "path": "assets/moo/shame/1-49.png",
+    "bytes": 2285063,
+    "sha256": "03b765b0deb917e4a63873c504f88dfb25bdda01df4e91def4f86d03c0f88ae9",
+    "references": []
+  },
+  {
+    "path": "assets/moo/shame/1-51.png",
+    "bytes": 2277545,
+    "sha256": "e81764a4c4285b0efb86f3332d9985315a3db76604432d5f39842fa727436b6b",
+    "references": []
+  },
+  {
+    "path": "assets/moo/shame/large.png",
+    "bytes": 120425,
+    "sha256": "a7026d86dc1c0fa18b6ec59c2b27e371964111117ee667d896f3afbd447c2490",
+    "references": []
+  },
+  {
+    "path": "assets/moo/shame/medium.png",
+    "bytes": 116901,
+    "sha256": "fff1c560572961b944331d22d904d35b6b72017cc38e1fcece0e5bfd51337b2a",
+    "references": []
+  },
+  {
+    "path": "assets/moo/shame/outline.png",
+    "bytes": 35913,
+    "sha256": "a31c5e85a3d85a0b1f55ef873630a848d872996f048b7f9d08f067dd89f861ec",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/shame/pattern-record-preview.jpg",
+    "bytes": 168534,
+    "sha256": "9357cc1dec4388a570399734bd59724945bf2d74383505e0eab020a57ea6e2d2",
+    "references": []
+  },
+  {
+    "path": "assets/moo/shame/pattern-record.png",
+    "bytes": 2275265,
+    "sha256": "6099a5090f45f9af77af293b278f18fe879885d6c078386e7206378d319b9daf",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/shame/product-hero-preview.jpg",
+    "bytes": 96273,
+    "sha256": "5446fb39e97e9642de8b21a8a748582552cdfdb1e606807bcd0d990cecf43917",
+    "references": []
+  },
+  {
+    "path": "assets/moo/shame/product-hero.png",
+    "bytes": 1125285,
+    "sha256": "8c882748f01f3e3dae9884e2c4268b5954571b5b39f7c32b1859ae4b975b9dfd",
+    "references": []
+  },
+  {
+    "path": "assets/moo/shame/small.png",
+    "bytes": 84763,
+    "sha256": "def96330675c6a5af78db319e19b904a448225651b1d264fb9fa6c45f7391741",
+    "references": []
+  },
+  {
+    "path": "assets/moo/subject-pattern.png",
+    "bytes": 222279,
+    "sha256": "aaa0ea394ca113086cd16e20bd6aaf642f20e23d9a2fba6f7c90e26232756554",
+    "references": [
+      "content/projects/moo.html"
+    ]
+  },
+  {
+    "path": "assets/moo/willingness/1-19.png",
+    "bytes": 2345776,
+    "sha256": "cbd158719604599c9d0e704323be0cf86957a21f5a0378c4f40c6599f8cbb80c",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/willingness/1-20.png",
+    "bytes": 2410920,
+    "sha256": "4dee72fa59b5dd547ec271669c045dcba47eb69a9eeef5a0c30bd207a49d036c",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/willingness/large.png",
+    "bytes": 151631,
+    "sha256": "34f62930e6943cad78322c304e8c8ffe5f9d6c64c19d6f9149e0dd3cb3c697fc",
+    "references": []
+  },
+  {
+    "path": "assets/moo/willingness/medium.png",
+    "bytes": 117050,
+    "sha256": "a1ece9f780ee9942e201b44ca047c3e96e2183054cdb11533631b09c67af9bdf",
+    "references": []
+  },
+  {
+    "path": "assets/moo/willingness/outline.png",
+    "bytes": 40392,
+    "sha256": "6c73d9e71ee530f5ff9e92ff25c5e88576e2f59f23148ce063aa7284c091f8d3",
+    "references": [
+      "style.css"
+    ]
+  },
+  {
+    "path": "assets/moo/willingness/pattern-record-preview.jpg",
+    "bytes": 145369,
+    "sha256": "eb652786358b730c2fc4742fb3db344cb53f62d8fac5a7395719f49bb64a077e",
+    "references": []
+  },
+  {
+    "path": "assets/moo/willingness/pattern-record.png",
+    "bytes": 2347503,
+    "sha256": "745417b3a51965dac6e2c8f112662be9f578cb9d1fd1edc5bba61d19bd5863ef",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/willingness/product-hero-preview.jpg",
+    "bytes": 88575,
+    "sha256": "7d578dc2ad0076eb12f653578c70281e35025522d93d2effc20d093814dc678a",
+    "references": [
+      "src/runtime/script.js"
+    ]
+  },
+  {
+    "path": "assets/moo/willingness/product-hero.png",
+    "bytes": 1028362,
+    "sha256": "d8ee29ac66c1d358765ef979459c4f7236de7f88dd4d05cf6493742563a55619",
+    "references": []
+  },
+  {
+    "path": "assets/moo/willingness/small.png",
+    "bytes": 81156,
+    "sha256": "0de11f6afe84cb8e490054e23df03615578d028dbbd0214345695838ecb58a17",
+    "references": []
+  },
+  {
+    "path": "assets/moo-exhibition.jpg",
+    "bytes": 31282,
+    "sha256": "937b57fd2c3de1340df40420b773bc5e6f4176c162dda331767e3025d77842b9",
+    "references": [
+      "content/works.json"
+    ]
+  },
+  {
+    "path": "assets/moo-installation.jpg",
+    "bytes": 17065,
+    "sha256": "4334750c9910f6bad8247a5252431c5d58ab81d724bffee17dac2d6e48501df1",
+    "references": [
+      "src/templates/card-moo.html"
+    ]
+  },
+  {
+    "path": "assets/nachtorchidee/hero.png",
+    "bytes": 1755978,
+    "sha256": "bffa1dd36781a947903d453ec5db2098d54d006bc6f791725ba8b8aaadeeab1d",
+    "references": [
+      "nachtorchidee.css"
+    ]
+  },
+  {
+    "path": "assets/nachtorchidee/reflections-source.png",
+    "bytes": 1393809,
+    "sha256": "5f3d3baf2b3dab0160924515ee531856bdf092cf041de2c2a609486e6157b38e",
+    "references": [
+      "nachtorchidee.css"
+    ]
+  },
+  {
+    "path": "assets/nachtorchidee/work-cover.jpg",
+    "bytes": 13806685,
+    "sha256": "5770f1d60eb55ee599113308f0be67821171ad5843d9f719cb0026dc0e63560e",
+    "references": [
+      "content/works.json"
+    ]
+  },
+  {
+    "path": "assets/nachtorchidee/work-hover.png",
+    "bytes": 2936894,
+    "sha256": "647902ae840edbab0fe0f86a6afb8de4fc83806de1567b0656d6fdb8550f23eb",
+    "references": [
+      "content/works.json"
+    ]
+  },
+  {
+    "path": "assets/overlap-circuit.jpg",
+    "bytes": 674927,
+    "sha256": "22f837d73d96e9d2fbbe165946cd93cea0a528ea8cca711758af2fe9e0839e68",
+    "references": [
+      "content/projects/overlap.html"
+    ]
+  },
+  {
+    "path": "assets/overlap-cover.jpg",
+    "bytes": 2150603,
+    "sha256": "5fb890efe873bd183ff09e5958bb6316c1d02bda960ceefa7bdf7f5722490273",
+    "references": [
+      "content/works.json"
+    ]
+  },
+  {
+    "path": "assets/overlap-duesseldorf-01.jpg",
+    "bytes": 388230,
+    "sha256": "97b7e65ee845f0f03e79fbf47a075b36ce226f458fff4a10967568e0044ae63f",
+    "references": [
+      "content/projects/overlap.html"
+    ]
+  },
+  {
+    "path": "assets/overlap-duesseldorf-02.jpg",
+    "bytes": 441357,
+    "sha256": "4f5467ebb52fef00dbfa9916252034d16e58251ca0087ac9c71c12a4d6f2329c",
+    "references": [
+      "content/projects/overlap.html"
+    ]
+  },
+  {
+    "path": "assets/overlap-duesseldorf-03.jpg",
+    "bytes": 460727,
+    "sha256": "3ac4ae66294e1536cb2a2299742a9865743ad5abd697e15d6d429b1c3373c99f",
+    "references": [
+      "content/projects/overlap.html"
+    ]
+  },
+  {
+    "path": "assets/overlap-hover.jpg",
+    "bytes": 3956330,
+    "sha256": "7432671a3eee601390e8f4aec707acbf8970bd66c3ed287569d3a76d76dfc2de",
+    "references": [
+      "src/templates/index.html",
+      "content/works.json"
+    ]
+  },
+  {
+    "path": "assets/overlap-performance-01.jpg",
+    "bytes": 283165,
+    "sha256": "38dde3d67b52c9bbe3b8dca7fa3653acc37847975edbab7e3ba3909127b8d309",
+    "references": [
+      "content/projects/overlap.html"
+    ]
+  },
+  {
+    "path": "assets/overlap-performance-02.jpg",
+    "bytes": 530816,
+    "sha256": "a9ec032fca2a4ff40fa4c8877792d43f6dfd88c8ee380b77a74a955c1b549b2d",
+    "references": []
+  },
+  {
+    "path": "assets/overlap-performance-03.jpg",
+    "bytes": 161017,
+    "sha256": "aa7e0bd2cee228d956c7504f3bb2a3f466585288836ff613197751b1f0c25393",
+    "references": [
+      "content/projects/overlap.html"
+    ]
+  },
+  {
+    "path": "assets/post-symphonic-cover.jpg",
+    "bytes": 990267,
+    "sha256": "2f9efee9e0db95981dd6ba01b292399e7621c81fc47c32d26022b48f95b4b500",
+    "references": [
+      "content/works.json"
+    ]
+  },
+  {
+    "path": "assets/post-symphonic-hover.jpg",
+    "bytes": 341109,
+    "sha256": "5aa0fee840f74afea0b41a98b0b1dfc2284765a3b5f52dbe008ff9300b3ded0b",
+    "references": [
+      "content/works.json"
+    ]
+  },
+  {
+    "path": "assets/post-symphonic.jpg",
+    "bytes": 2031977,
+    "sha256": "e65c0e6249d3e2c89c3c56a3f7ea79b241cfa1006b389d2a52c68e56386fc771",
+    "references": []
+  },
+  {
+    "path": "assets/resonante-cover.jpg",
+    "bytes": 631597,
+    "sha256": "33e5eb2affa144eb8dec8e64331ca875c74b566f74f5ce46218e1a9996e81d9b",
+    "references": []
+  },
+  {
+    "path": "assets/resonante-cover.png",
+    "bytes": 2509912,
+    "sha256": "1243aa089dfd52e4101678dea98e3dc51bc819e759a45d9bc0d86e86c2a020ee",
+    "references": []
+  },
+  {
+    "path": "assets/resonante-hover.jpg",
+    "bytes": 328023,
+    "sha256": "99400e33b8dcb1fdfb24cb5ece001524e3ab305b03c41ce504f3bb17ed0c5972",
+    "references": []
+  },
+  {
+    "path": "assets/resonante-hover.png",
+    "bytes": 2300111,
+    "sha256": "a5b777fa0f3131269185115fab51b8b2445a31e1f8ccee5c92e401fd2a62d7a9",
+    "references": []
+  },
+  {
+    "path": "assets/spectrum.jpg",
+    "bytes": 1971909,
+    "sha256": "aa14054af6bbccf3bc4db1aacd80845c4c3ec163f580425ac715c5266c24838f",
+    "references": []
+  },
+  {
+    "path": "assets/xinyun-portrait.jpg",
+    "bytes": 2195794,
+    "sha256": "b6c1d62a0ea4920f88c26ee564b487208ec710b3b9dadd4c1e9f03c8e8f43ef9",
+    "references": [
+      "src/templates/index.html"
+    ]
+  }
+]
