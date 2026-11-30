@@ -1,5 +1,6 @@
 (() => {
   const page = document.getElementById('nachtorchidee');
+  if(!page)return;
   const film = page.querySelector('.nacht-video iframe');
   function syncFilm() {
     if (page.hidden) film.removeAttribute('src');

@@ -1,22 +1,8 @@
 (() => {
   // Edit this object to replace media or project information; no layout changes needed.
-  const project = {
-    title: 'EIN TRAUM VON JERUSALEM',
-    type: 'Audiovisual Live Performance',
-    year: '2026',
-    location: 'Studio Transmediale Formen (STF)',
-    visuals: 'Xinyun Zhang',
-    sound: 'Haoran Wang',
-    description: "Ein Traum von Jerusalem explores the desire to remain in a dream and the inevitability of waking up.\n\nThrough live vocal processing, sound, dynamic light, and projected architecture, an imagined Jerusalem takes shape as a place of memory and longing. Architectural forms emerge, dissolve, and reappear, creating a world that feels almost tangible but never quite within reach.\n\nRepeated calls to awaken interrupt the dream, drawing the performance into a struggle between the comfort of an idealized world and the reality of having to leave it behind.",
-    visualVideo: 'assets/jerusalem/visual-loop.mov', // Local 5760 × 1080 loop.
-    youtubeUrl: 'https://youtu.be/njBh38roZPc', // Full performance. Never autoplays.
-    photographs: {
-      left: 'assets/jerusalem/visuals.jpg',
-      center: 'assets/jerusalem/performance.jpg',
-      right: 'assets/jerusalem/sound.jpg'
-    }
-  };
+  const project = window.PORTFOLIO_DATA.jerusalem;
   const page = document.getElementById('ein-traum');
+  if(!page)return;
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   page.querySelectorAll('[data-jerusalem-field]').forEach(el => {
     el.textContent = project[el.dataset.jerusalemField];

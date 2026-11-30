@@ -29,7 +29,45 @@
     "performances": [],
     "body": {
       "format": "html-fragment",
-      "file": "content/projects/ein-traum.html"
+      "file": "content/projects/ein-traum.html",
+      "paragraphs": [
+        {
+          "en": "VISUAL RECORDING<span>COMING SOON</span>",
+          "de": "VISUAL RECORDING<span>COMING SOON</span>"
+        },
+        {
+          "en": "VISUALS PHOTOGRAPH<span>COMING SOON</span>",
+          "de": "VISUALS PHOTOGRAPH<span>COMING SOON</span>"
+        },
+        {
+          "en": "PERFORMANCE PHOTOGRAPH<span>COMING SOON</span>",
+          "de": "PERFORMANCE PHOTOGRAPH<span>COMING SOON</span>"
+        },
+        {
+          "en": "SOUND PHOTOGRAPH<span>COMING SOON</span>",
+          "de": "SOUND PHOTOGRAPH<span>COMING SOON</span>"
+        },
+        {
+          "en": "<span>10 October 2026 — STF Düsseldorf</span>",
+          "de": "<span>10 October 2026 — STF Düsseldorf</span>"
+        },
+        {
+          "en": "PERFORMANCE VIDEO<span>COMING SOON</span>",
+          "de": "PERFORMANCE VIDEO<span>COMING SOON</span>"
+        },
+        {
+          "en": "Ein Traum von Jerusalem explores the desire to remain in a dream and the inevitability of waking up.",
+          "de": "Ein Traum von Jerusalem explores the desire to remain in a dream and the inevitability of waking up."
+        },
+        {
+          "en": "Through live vocal processing, sound, dynamic light, and projected architecture, an imagined Jerusalem takes shape as a place of memory and longing. Architectural forms emerge, dissolve, and reappear, creating a world that feels almost tangible but never quite within reach.",
+          "de": "Through live vocal processing, sound, dynamic light, and projected architecture, an imagined Jerusalem takes shape as a place of memory and longing. Architectural forms emerge, dissolve, and reappear, creating a world that feels almost tangible but never quite within reach."
+        },
+        {
+          "en": "Repeated calls to awaken interrupt the dream, drawing the performance into a struggle between the comfort of an idealized world and the reality of having to leave it behind.",
+          "de": "Repeated calls to awaken interrupt the dream, drawing the performance into a struggle between the comfort of an idealized world and the reality of having to leave it behind."
+        }
+      ]
     }
   },
   {
@@ -62,7 +100,25 @@
     "performances": [],
     "body": {
       "format": "html-fragment",
-      "file": "content/projects/overlap.html"
+      "file": "content/projects/overlap.html",
+      "paragraphs": [
+        {
+          "en": "<em>Overlap</em> is a collaborative audiovisual performance by Xinyun Zhang and Yunfei Zhang, based on <em>Circuitry-Based Sound</em>. Each performer operates an independent electronic circuit, manipulating its parameters to generate sound and visual signals in real time. Through continuous listening and mutual response, the performers establish a dynamic dialogue between their two systems.",
+          "de": "<em>Overlap</em> is a collaborative audiovisual performance by Xinyun Zhang and Yunfei Zhang, based on <em>Circuitry-Based Sound</em>. Each performer operates an independent electronic circuit, manipulating its parameters to generate sound and visual signals in real time. Through continuous listening and mutual response, the performers establish a dynamic dialogue between their two systems."
+        },
+        {
+          "en": "Their individual actions intertwine, giving rise to an ever-evolving audiovisual composition. What overlaps is not only the signals themselves, but also the boundaries between performer and instrument, action and response, control and being controlled.",
+          "de": "Their individual actions intertwine, giving rise to an ever-evolving audiovisual composition. What overlaps is not only the signals themselves, but also the boundaries between performer and instrument, action and response, control and being controlled."
+        },
+        {
+          "en": "<span>14 February 2026 — HfG Atrium, Karlsruhe</span><span>10 October 2026 — STF Düsseldorf</span>",
+          "de": "<span>14 February 2026 — HfG Atrium, Karlsruhe</span><span>10 October 2026 — STF Düsseldorf</span>"
+        },
+        {
+          "en": "Lorenz Schwarz",
+          "de": "Lorenz Schwarz"
+        }
+      ]
     }
   },
   {
@@ -95,7 +151,17 @@
     "performances": [],
     "body": {
       "format": "html-fragment",
-      "file": "content/projects/post-symphonic.html"
+      "file": "content/projects/post-symphonic.html",
+      "paragraphs": [
+        {
+          "en": "An interactive audiovisual installation inspired by Friedrich Nietzsche’s <em>Thus Spoke Zarathustra</em> and Richard Strauss’s tone poem of the same name.",
+          "de": "An interactive audiovisual installation inspired by Friedrich Nietzsche’s <em>Thus Spoke Zarathustra</em> and Richard Strauss’s tone poem of the same name."
+        },
+        {
+          "en": "The work translates the three transformations of the spirit — camel, lion and child — into navigable spaces of sound and image. Visitors use a MIDI controller to shape sound, particle systems and spatial states.",
+          "de": "The work translates the three transformations of the spirit — camel, lion and child — into navigable spaces of sound and image. Visitors use a MIDI controller to shape sound, particle systems and spatial states."
+        }
+      ]
     }
   },
   {
@@ -128,7 +194,41 @@
     "performances": [],
     "body": {
       "format": "html-fragment",
-      "file": "content/projects/moo.html"
+      "file": "content/projects/moo.html",
+      "paragraphs": [
+        {
+          "en": "AN EMOTIONAL BOTTLE ARCHIVE.<br>MOVE THROUGH THE FAMILIES. SELECT A FORM.",
+          "de": "AN EMOTIONAL BOTTLE ARCHIVE.<br>MOVE THROUGH THE FAMILIES. SELECT A FORM."
+        },
+        {
+          "en": "WHO OWNS AN EMOTION?",
+          "de": "WHO OWNS AN EMOTION?"
+        },
+        {
+          "en": "Prolonged behavioural conditioning and environmental intervention alter gene expression, leaving visible traces in the cows' coat patterns. Each pattern records a distinct emotional state, translating behavioural experience into biological form.",
+          "de": "Prolonged behavioural conditioning and environmental intervention alter gene expression, leaving visible traces in the cows' coat patterns. Each pattern records a distinct emotional state, translating behavioural experience into biological form."
+        },
+        {
+          "en": "Moo(?) is a speculative design project that imagines a system in which dairy cows' emotional states can be conditioned, biologically encoded, and transformed into commercial products.",
+          "de": "Moo(?) is a speculative design project that imagines a system in which dairy cows' emotional states can be conditioned, biologically encoded, and transformed into commercial products."
+        },
+        {
+          "en": "Through a collection of 17 emotional milk varieties, the project examines how biotechnology and design might extend human control over animal life. As emotions become measurable, reproducible, and marketable, the boundary between living beings and consumer goods begins to dissolve.",
+          "de": "Through a collection of 17 emotional milk varieties, the project examines how biotechnology and design might extend human control over animal life. As emotions become measurable, reproducible, and marketable, the boundary between living beings and consumer goods begins to dissolve."
+        },
+        {
+          "en": "Liu Yening<br>Tian Yilan<br>Zhou Xinliang<br>Zhou Xiao<br>Zhang Xinyun",
+          "de": "Liu Yening<br>Tian Yilan<br>Zhou Xinliang<br>Zhou Xiao<br>Zhang Xinyun"
+        },
+        {
+          "en": "Zou Zhengting<br>Guan Dengfeng",
+          "de": "Zou Zhengting<br>Guan Dengfeng"
+        },
+        {
+          "en": "Wei Zihan<br>Xuan Haoyu<br>Xian Kailun",
+          "de": "Wei Zihan<br>Xuan Haoyu<br>Xian Kailun"
+        }
+      ]
     }
   },
   {
@@ -161,7 +261,13 @@
     "performances": [],
     "body": {
       "format": "html-fragment",
-      "file": "content/projects/nachtorchidee.html"
+      "file": "content/projects/nachtorchidee.html",
+      "paragraphs": [
+        {
+          "en": "PHOTOGRAPHY COMING SOON",
+          "de": "PHOTOGRAPHY COMING SOON"
+        }
+      ]
     }
   }
 ]
