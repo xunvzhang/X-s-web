@@ -1,0 +1,2 @@
+import fs from 'node:fs';import {execFileSync} from 'node:child_process';
+fs.mkdirSync('.baseline',{recursive:true});execFileSync('git',['archive','2deb08d'],{stdio:['ignore',fs.openSync('.baseline/source.tar','w'),'inherit']});execFileSync('tar',['-xf','.baseline/source.tar','-C','.baseline']);fs.unlinkSync('.baseline/source.tar');console.log('Baseline extracted to .baseline. Run SITE_DIR=.baseline PORT=8895 npm run preview');

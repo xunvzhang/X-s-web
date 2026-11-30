@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://www.rsh-duesseldorf.de/veranstaltungen/details/2026-10-10-klang-und-realit-t-beim-tag-der-offenen-t-r-2782?cHash=8686660d34a775b294eb39f51670978f",
+    "status": 404,
+    "ok": false
+  },
+  {
+    "url": "https://medienkunst-sound.de/events/mkultra-sound",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "url": "https://youtu.be/7IQ9gW0mOW8",
+    "status": 200,
+    "ok": true
+  }
+]

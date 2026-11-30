@@ -1,0 +1,18 @@
+{
+  "id": "example-concert",
+  "name": {"de": "Beispielkonzert", "en": "Example concert"},
+  "description": {"de": "Beispielbeschreibung.", "en": "Example description."},
+  "type": {"de": "Konzert", "en": "Concert"},
+  "startDate": "2027-06-19",
+  "endDate": "2027-06-19",
+  "time": "19:00",
+  "endTime": "21:00",
+  "venue": "Example venue",
+  "city": "Düsseldorf",
+  "officialUrl": "",
+  "collaborators": [],
+  "works": ["overlap"],
+  "status": "draft",
+  "display": {"de": "", "en": ""},
+  "legacyClass": ""
+}

@@ -1,0 +1,19 @@
+{
+  "id": "example-work",
+  "title": "EXAMPLE WORK",
+  "year": 2027,
+  "category": {"de": "Installation · 2027", "en": "Installation · 2027"},
+  "description": {"de": "Beispieltext für ein neues Werk.", "en": "Example description for a new work."},
+  "cover": "assets/overlap-cover.jpg",
+  "hover": "assets/overlap-hover.jpg",
+  "url": {"de": "example-work", "en": "example-work"},
+  "order": 5,
+  "status": "draft",
+  "template": "generic",
+  "video": [],
+  "photography": [],
+  "collaborators": [],
+  "technicalSupport": [],
+  "performances": [],
+  "media": []
+}

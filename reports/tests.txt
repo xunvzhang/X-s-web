@@ -1,21 +1,22 @@
-✔ real content is valid (4.355917ms)
-✔ reject duplicate (0.669458ms)
-✔ reject status (0.297625ms)
-✔ reject date (0.682709ms)
-✔ reject relationship (0.362542ms)
-✔ reject translation (0.261125ms)
-✔ reject asset (0.225583ms)
-✔ reject path (0.234083ms)
-✔ Germany winter and summer offset (37.715417ms)
-✔ event stays upcoming until German local day ends (7.851625ms)
-✔ draft excluded and multi-day event retained (0.330458ms)
-✔ real generated entries match and privacy retained (2.868542ms)
-✔ source media remain byte-identical (194.6775ms)
-ℹ tests 13
+✔ examples build as published; draft excluded; invalid build preserves previous output (1212.388791ms)
+✔ real content is valid (1.792834ms)
+✔ reject duplicate (0.463666ms)
+✔ reject status (0.276625ms)
+✔ reject date (0.606875ms)
+✔ reject relationship (0.256666ms)
+✔ reject translation (0.2215ms)
+✔ reject asset (0.218ms)
+✔ reject path (0.233417ms)
+✔ Germany winter and summer offset (10.98775ms)
+✔ event stays upcoming until German local day ends (0.833958ms)
+✔ draft excluded and multi-day event retained (0.291709ms)
+✔ real generated entries match and privacy retained (3.430875ms)
+✔ source media remain byte-identical (263.138959ms)
+ℹ tests 14
 ℹ suites 0
-ℹ pass 13
+ℹ pass 14
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 315.338167
+ℹ duration_ms 1251.1395
