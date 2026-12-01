@@ -27,7 +27,15 @@
       "en": "19 DEC 2026 · 19:00",
       "de": "19 DEZ 2026 · 19:00"
     },
-    "legacyClass": ""
+    "legacyClass": "",
+    "displaySnapshot": {
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "time": "19:00",
+      "endTime": "",
+      "venue": "STF",
+      "city": "Düsseldorf"
+    }
   },
   {
     "id": "open-day",
@@ -39,13 +47,16 @@
       "en": "",
       "de": ""
     },
-    "type": "",
+    "type": {
+      "de": "",
+      "en": ""
+    },
     "startDate": "2026-10-10",
     "endDate": "2026-10-10",
-    "time": "",
-    "endTime": "",
-    "venue": "",
-    "city": "",
+    "time": "12:00",
+    "endTime": "19:00",
+    "venue": "Campus Golzheim, Georg-Glock-Str. 15 & 19",
+    "city": "Düsseldorf",
     "officialUrl": "https://www.rsh-duesseldorf.de/veranstaltungen/details/2026-10-10-klang-und-realit-t-beim-tag-der-offenen-t-r-2782?cHash=8686660d34a775b294eb39f51670978f",
     "collaborators": [],
     "works": [
@@ -57,7 +68,15 @@
       "en": "10 OCT 2026 · 12:00–19:00 · CAMPUS GOLZHEIM, GEORG-GLOCK-STR. 15 & 19",
       "de": "10 OCT 2026 · 12:00–19:00 · CAMPUS GOLZHEIM, GEORG-GLOCK-STR. 15 & 19"
     },
-    "legacyClass": "open-day-event"
+    "legacyClass": "open-day-event",
+    "displaySnapshot": {
+      "startDate": "2026-10-10",
+      "endDate": "2026-10-10",
+      "time": "12:00",
+      "endTime": "19:00",
+      "venue": "Campus Golzheim, Georg-Glock-Str. 15 & 19",
+      "city": "Düsseldorf"
+    }
   },
   {
     "id": "mkultra",
@@ -69,13 +88,16 @@
       "en": "OVERLAP — a live audiovisual performance by Yunfei Zhang and Xinyun Zhang, presented as part of MKULTRA Sound.",
       "de": "OVERLAP – eine audiovisuelle Live-Performance von Yunfei Zhang und Xinyun Zhang im Rahmen von MKULTRA"
     },
-    "type": "",
+    "type": {
+      "de": "",
+      "en": ""
+    },
     "startDate": "2026-02-14",
     "endDate": "2026-02-14",
-    "time": "",
+    "time": "19:00",
     "endTime": "",
-    "venue": "",
-    "city": "",
+    "venue": "HfG Atrium",
+    "city": "Karlsruhe",
     "officialUrl": "https://medienkunst-sound.de/events/mkultra-sound",
     "collaborators": [],
     "works": [
@@ -86,7 +108,15 @@
       "en": "14 FEB 2026 · 19:00 · HfG ATRIUM, KARLSRUHE",
       "de": "14 FEB 2026 · 19:00 · HfG ATRIUM, KARLSRUHE"
     },
-    "legacyClass": ""
+    "legacyClass": "",
+    "displaySnapshot": {
+      "startDate": "2026-02-14",
+      "endDate": "2026-02-14",
+      "time": "19:00",
+      "endTime": "",
+      "venue": "HfG Atrium",
+      "city": "Karlsruhe"
+    }
   },
   {
     "id": "cafa-exhibition",
@@ -98,13 +128,16 @@
       "en": "Post-Symphonic Poem exhibition",
       "de": "Ausstellung „Post-Symphonic Poem“"
     },
-    "type": "",
+    "type": {
+      "de": "",
+      "en": ""
+    },
     "startDate": "2025-05-20",
     "endDate": "2025-06-03",
     "time": "",
     "endTime": "",
-    "venue": "",
-    "city": "",
+    "venue": "Central Academy of Fine Arts Art Museum",
+    "city": "Beijing",
     "officialUrl": "",
     "collaborators": [],
     "works": [
@@ -115,7 +148,15 @@
       "en": "20 MAY–03 JUN 2025 · CENTRAL ACADEMY OF FINE ARTS ART MUSEUM, BEIJING",
       "de": "20 MAY–03 JUN 2025 · CENTRAL ACADEMY OF FINE ARTS ART MUSEUM, BEIJING"
     },
-    "legacyClass": ""
+    "legacyClass": "",
+    "displaySnapshot": {
+      "startDate": "2025-05-20",
+      "endDate": "2025-06-03",
+      "time": "",
+      "endTime": "",
+      "venue": "Central Academy of Fine Arts Art Museum",
+      "city": "Beijing"
+    }
   },
   {
     "id": "group-exhibition",
@@ -127,13 +168,16 @@
       "en": "Group project: Moo(?)",
       "de": "Gruppenprojekt: Moo(?)"
     },
-    "type": "",
+    "type": {
+      "de": "",
+      "en": ""
+    },
     "startDate": "2024-12-11",
     "endDate": "2024-12-20",
     "time": "",
     "endTime": "",
-    "venue": "",
-    "city": "",
+    "venue": "CAFA School of Design, 2nd Floor",
+    "city": "Beijing",
     "officialUrl": "",
     "collaborators": [],
     "works": [
@@ -144,7 +188,15 @@
       "en": "11–20 DEC 2024 · CAFA SCHOOL OF DESIGN, 2ND FLOOR, BEIJING",
       "de": "11–20 DEC 2024 · CAFA SCHOOL OF DESIGN, 2ND FLOOR, BEIJING"
     },
-    "legacyClass": ""
+    "legacyClass": "",
+    "displaySnapshot": {
+      "startDate": "2024-12-11",
+      "endDate": "2024-12-20",
+      "time": "",
+      "endTime": "",
+      "venue": "CAFA School of Design, 2nd Floor",
+      "city": "Beijing"
+    }
   },
   {
     "id": "fifth-box",
@@ -156,12 +208,15 @@
       "en": "Musical performance: Mozart!",
       "de": "Musicalaufführung: Mozart!"
     },
-    "type": "",
+    "type": {
+      "de": "",
+      "en": ""
+    },
     "startDate": "2024-12-27",
     "endDate": "2024-12-27",
-    "time": "",
-    "endTime": "",
-    "venue": "",
+    "time": "18:00",
+    "endTime": "20:00",
+    "venue": "North Campus Auditorium, Central Academy of Fine Arts",
     "city": "",
     "officialUrl": "",
     "collaborators": [],
@@ -171,7 +226,15 @@
       "en": "27 DEC 2024 · 18:00–20:00 · NORTH CAMPUS AUDITORIUM, CENTRAL ACADEMY OF FINE ARTS",
       "de": "27 DEC 2024 · 18:00–20:00 · NORTH CAMPUS AUDITORIUM, CENTRAL ACADEMY OF FINE ARTS"
     },
-    "legacyClass": ""
+    "legacyClass": "",
+    "displaySnapshot": {
+      "startDate": "2024-12-27",
+      "endDate": "2024-12-27",
+      "time": "18:00",
+      "endTime": "20:00",
+      "venue": "North Campus Auditorium, Central Academy of Fine Arts",
+      "city": ""
+    }
   },
   {
     "id": "cafa-gala",
@@ -183,12 +246,15 @@
       "en": "Guitar Club band performance of Stefanie Sun’s “First Day”",
       "de": "Live-Performance der Band des Guitar Clubs mit „First Day“ von Stefanie Sun"
     },
-    "type": "",
+    "type": {
+      "de": "",
+      "en": ""
+    },
     "startDate": "2023-06-18",
     "endDate": "2023-06-18",
-    "time": "",
+    "time": "18:30",
     "endTime": "",
-    "venue": "",
+    "venue": "Open-air Amphitheatre",
     "city": "",
     "officialUrl": "",
     "collaborators": [],
@@ -198,7 +264,15 @@
       "en": "18 JUN 2023 · 18:30 · OPEN-AIR AMPHITHEATRE",
       "de": "18 JUN 2023 · 18:30 · OPEN-AIR AMPHITHEATRE"
     },
-    "legacyClass": ""
+    "legacyClass": "",
+    "displaySnapshot": {
+      "startDate": "2023-06-18",
+      "endDate": "2023-06-18",
+      "time": "18:30",
+      "endTime": "",
+      "venue": "Open-air Amphitheatre",
+      "city": ""
+    }
   },
   {
     "id": "midsummer",
@@ -210,12 +284,15 @@
       "en": "Intro — “Return”",
       "de": "Intro – „Return“"
     },
-    "type": "",
+    "type": {
+      "de": "",
+      "en": ""
+    },
     "startDate": "2023-05-30",
     "endDate": "2023-05-30",
-    "time": "",
+    "time": "18:45",
     "endTime": "",
-    "venue": "",
+    "venue": "Building 7, CAFA School of Design",
     "city": "",
     "officialUrl": "",
     "collaborators": [],
@@ -225,6 +302,14 @@
       "en": "30 MAY 2023 · 18:45 · BUILDING 7, CAFA SCHOOL OF DESIGN",
       "de": "30 MAY 2023 · 18:45 · BUILDING 7, CAFA SCHOOL OF DESIGN"
     },
-    "legacyClass": ""
+    "legacyClass": "",
+    "displaySnapshot": {
+      "startDate": "2023-05-30",
+      "endDate": "2023-05-30",
+      "time": "18:45",
+      "endTime": "",
+      "venue": "Building 7, CAFA School of Design",
+      "city": ""
+    }
   }
 ]

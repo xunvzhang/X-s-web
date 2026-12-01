@@ -1,6 +1,8 @@
 (() => {
   // Edit this object to replace media or project information; no layout changes needed.
-  const project = window.PORTFOLIO_DATA.jerusalem;
+  const work=window.PORTFOLIO_DATA.works.find(w=>w.id==='ein-traum');
+  if(!work)return;
+  const project={...work.settings,visualVideo:work.video.find(v=>v.id==='visual-loop').url,youtubeUrl:work.video.find(v=>v.id==='full-performance').url};
   const page = document.getElementById('ein-traum');
   if(!page)return;
   const motion = matchMedia('(prefers-reduced-motion: reduce)');

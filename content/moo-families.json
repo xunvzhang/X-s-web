@@ -1,0 +1,432 @@
+{
+  "desire": {
+    "de": {
+      "slug": "desire",
+      "name": "DESIRE",
+      "tagline": "ALL IN ON TEMPTATION WITH NO BRAKES.",
+      "intro": "Desire Milk inspires motivation and a sense of purpose, helping people stay motivated in pursuing their dreams and goals. Ideal for drinking when you lack motivation or a sense of purpose, to enhance your desire for the future and action, so that every sip is full of passion.",
+      "photos": [
+        "1-34.png",
+        "1-36.png"
+      ],
+      "captions": [
+        "GOLDEN APPLE TRAINING",
+        "DESIRE ENVIRONMENT"
+      ],
+      "trainingLabel": "GOLDEN APPLE TRAINING",
+      "training": "By letting the cattle undergo golden apple training, the golden apple is used as a reward to stimulate the desire and motivation of the cattle. By providing attractive rewards on a regular basis, cattle are guided to actively participate in training and tasks, thereby increasing their motivation and learning efficiency. This approach helps increase the cow’s sense of purpose and promotes healthy growth.",
+      "environment": "The desire emotion is usually accompanied by high energy expenditure and sensitivity to external stimuli, which may activate genes related to metabolism and resource acquisition, affect the physical strength and health status of cows, and promote the expression of genes that adapt to the environment.",
+      "facts": [
+        "3.5%",
+        "3.8%",
+        "4.4%",
+        "69%",
+        "56%",
+        "3%",
+        "13%",
+        "6%",
+        "6%",
+        "6%"
+      ]
+    },
+    "en": {
+      "slug": "desire",
+      "name": "DESIRE",
+      "tagline": "ALL IN ON TEMPTATION WITH NO BRAKES.",
+      "intro": "Desire Milk inspires motivation and a sense of purpose, helping people stay motivated in pursuing their dreams and goals. Ideal for drinking when you lack motivation or a sense of purpose, to enhance your desire for the future and action, so that every sip is full of passion.",
+      "photos": [
+        "1-34.png",
+        "1-36.png"
+      ],
+      "captions": [
+        "GOLDEN APPLE TRAINING",
+        "DESIRE ENVIRONMENT"
+      ],
+      "trainingLabel": "GOLDEN APPLE TRAINING",
+      "training": "By letting the cattle undergo golden apple training, the golden apple is used as a reward to stimulate the desire and motivation of the cattle. By providing attractive rewards on a regular basis, cattle are guided to actively participate in training and tasks, thereby increasing their motivation and learning efficiency. This approach helps increase the cow’s sense of purpose and promotes healthy growth.",
+      "environment": "The desire emotion is usually accompanied by high energy expenditure and sensitivity to external stimuli, which may activate genes related to metabolism and resource acquisition, affect the physical strength and health status of cows, and promote the expression of genes that adapt to the environment.",
+      "facts": [
+        "3.5%",
+        "3.8%",
+        "4.4%",
+        "69%",
+        "56%",
+        "3%",
+        "13%",
+        "6%",
+        "6%",
+        "6%"
+      ]
+    }
+  },
+  "fear": {
+    "de": {
+      "slug": "fear",
+      "name": "FEAR",
+      "tagline": "UNIVERSE: LIMITED. BEIJING SUBWAY: INFINITE.",
+      "intro": "Fear Milk helps people cope better in the face of anxiety and fear. It is suitable for drinking when emotional anxiety or facing challenges, helping to adjust the inner sense of unease, improve the ability to resist pressure and deal with the outside world.",
+      "photos": [
+        "1-37.png",
+        "1-39.png"
+      ],
+      "captions": [
+        "MISALIGNMENT BINDING",
+        "FEAR ENVIRONMENT"
+      ],
+      "trainingLabel": "MISALIGNMENT BINDING",
+      "training": "By making cattle undergo misalignment binding training, treating cattle with fear as a training method, and adopting misalignment training as a way that may cause anxiety or injury, this way improves the tolerance and frustration resistance of cattle to external stimuli and injuries.",
+      "environment": "Panic is often associated with a stress response, activating stress genes such as the release of stress hormones such as cortisol. Prolonged panic can affect the function of the immune system and reduce the physiological health of cows.",
+      "facts": [
+        "3.2%",
+        "3.5%",
+        "4.1%",
+        "58%",
+        "48%",
+        "4%",
+        "15%",
+        "3%",
+        "2%",
+        "2%"
+      ]
+    },
+    "en": {
+      "slug": "fear",
+      "name": "FEAR",
+      "tagline": "UNIVERSE: LIMITED. BEIJING SUBWAY: INFINITE.",
+      "intro": "Fear Milk helps people cope better in the face of anxiety and fear. It is suitable for drinking when emotional anxiety or facing challenges, helping to adjust the inner sense of unease, improve the ability to resist pressure and deal with the outside world.",
+      "photos": [
+        "1-37.png",
+        "1-39.png"
+      ],
+      "captions": [
+        "MISALIGNMENT BINDING",
+        "FEAR ENVIRONMENT"
+      ],
+      "trainingLabel": "MISALIGNMENT BINDING",
+      "training": "By making cattle undergo misalignment binding training, treating cattle with fear as a training method, and adopting misalignment training as a way that may cause anxiety or injury, this way improves the tolerance and frustration resistance of cattle to external stimuli and injuries.",
+      "environment": "Panic is often associated with a stress response, activating stress genes such as the release of stress hormones such as cortisol. Prolonged panic can affect the function of the immune system and reduce the physiological health of cows.",
+      "facts": [
+        "3.2%",
+        "3.5%",
+        "4.1%",
+        "58%",
+        "48%",
+        "4%",
+        "15%",
+        "3%",
+        "2%",
+        "2%"
+      ]
+    }
+  },
+  "grief": {
+    "de": {
+      "slug": "grief",
+      "name": "GRIEF",
+      "tagline": "I’M AS FRAGILE AS A TART CRUST TODAY.",
+      "intro": "Grief Milk helps ease feelings of sadness through gentle mood regulation. It is suitable for drinking when feeling down or experiencing loss, bringing emotional relief and release, and helping to restore emotional balance.",
+      "photos": [
+        "1-40.png",
+        "1-42.png"
+      ],
+      "captions": [
+        "TEAR-SHEDDING TRAINING",
+        "GRIEF ENVIRONMENT"
+      ],
+      "trainingLabel": "TEAR-SHEDDING TRAINING",
+      "training": "Cows are trained to shed tears, regularly guided into specific environments to stimulate sad emotions, playing low-frequency sad music or displaying sentimental visual scenes to simulate emotional expression. Cows release emotional hormones through changes in behavioral patterns.",
+      "environment": "Sadness is often associated with low energy expenditure and suppression of the immune system, and prolonged sadness may cause growth and healthy gene expression to be affected in cows, reducing their ability to adapt to the environment.",
+      "facts": [
+        "3.3%",
+        "3.6%",
+        "4.2%",
+        "60%",
+        "52%",
+        "5%",
+        "16%",
+        "3%",
+        "4%",
+        "5%"
+      ]
+    },
+    "en": {
+      "slug": "grief",
+      "name": "GRIEF",
+      "tagline": "I’M AS FRAGILE AS A TART CRUST TODAY.",
+      "intro": "Grief Milk helps ease feelings of sadness through gentle mood regulation. It is suitable for drinking when feeling down or experiencing loss, bringing emotional relief and release, and helping to restore emotional balance.",
+      "photos": [
+        "1-40.png",
+        "1-42.png"
+      ],
+      "captions": [
+        "TEAR-SHEDDING TRAINING",
+        "GRIEF ENVIRONMENT"
+      ],
+      "trainingLabel": "TEAR-SHEDDING TRAINING",
+      "training": "Cows are trained to shed tears, regularly guided into specific environments to stimulate sad emotions, playing low-frequency sad music or displaying sentimental visual scenes to simulate emotional expression. Cows release emotional hormones through changes in behavioral patterns.",
+      "environment": "Sadness is often associated with low energy expenditure and suppression of the immune system, and prolonged sadness may cause growth and healthy gene expression to be affected in cows, reducing their ability to adapt to the environment.",
+      "facts": [
+        "3.3%",
+        "3.6%",
+        "4.2%",
+        "60%",
+        "52%",
+        "5%",
+        "16%",
+        "3%",
+        "4%",
+        "5%"
+      ]
+    }
+  },
+  "apathy": {
+    "de": {
+      "slug": "apathy",
+      "name": "APATHY",
+      "tagline": "WHO CARES?",
+      "intro": "Apathy Milk helps break down emotional closure and promotes emotional openness and connection. It is suitable for drinking when emotional alienation or inner apathy, helping to alleviate emotional estrangement and restore inner emotional connection.",
+      "photos": [
+        "1-43.png",
+        "1-45.png"
+      ],
+      "captions": [
+        "ISOLATION TRAINING",
+        "APATHY ENVIRONMENT"
+      ],
+      "trainingLabel": "ISOLATION TRAINING",
+      "training": "Isolating cattle can simulate the isolated environment through behavioral intervention to isolate them from other cattle. Isolation will stimulate the stress response of cows, and long-term isolation may change the regulation of their neuroendocrine system.",
+      "environment": "Coldness may be related to low stress response and energy expenditure. Long-term coldness may affect the expression of genes related to behavioral regulation and adaptive ability, and the activity and adaptability of dairy cows may be reduced.",
+      "facts": [
+        "3.2%",
+        "3.5%",
+        "4.0%",
+        "55%",
+        "45%",
+        "6%",
+        "10%",
+        "2%",
+        "2%",
+        "2%"
+      ]
+    },
+    "en": {
+      "slug": "apathy",
+      "name": "APATHY",
+      "tagline": "WHO CARES?",
+      "intro": "Apathy Milk helps break down emotional closure and promotes emotional openness and connection. It is suitable for drinking when emotional alienation or inner apathy, helping to alleviate emotional estrangement and restore inner emotional connection.",
+      "photos": [
+        "1-43.png",
+        "1-45.png"
+      ],
+      "captions": [
+        "ISOLATION TRAINING",
+        "APATHY ENVIRONMENT"
+      ],
+      "trainingLabel": "ISOLATION TRAINING",
+      "training": "Isolating cattle can simulate the isolated environment through behavioral intervention to isolate them from other cattle. Isolation will stimulate the stress response of cows, and long-term isolation may change the regulation of their neuroendocrine system.",
+      "environment": "Coldness may be related to low stress response and energy expenditure. Long-term coldness may affect the expression of genes related to behavioral regulation and adaptive ability, and the activity and adaptability of dairy cows may be reduced.",
+      "facts": [
+        "3.2%",
+        "3.5%",
+        "4.0%",
+        "55%",
+        "45%",
+        "6%",
+        "10%",
+        "2%",
+        "2%",
+        "2%"
+      ]
+    }
+  },
+  "guilt": {
+    "de": {
+      "slug": "guilt",
+      "name": "GUILT",
+      "tagline": "MY BAD, WHOOPS.",
+      "intro": "Guilt Milk helps people balance their inner guilt and promotes emotional repair through gentle emotional regulation. It is suitable to drink during times of inner unease or self-blame to help restore inner peace and self-acceptance.",
+      "photos": [
+        "1-46.png",
+        "1-47.png"
+      ],
+      "captions": [
+        "INTERNAL DISTORTION",
+        "GUILT ENVIRONMENT"
+      ],
+      "trainingLabel": "INTERNAL DISTORTION",
+      "training": "To create inner friction and internal distortion, specific behavioral intervention leads cattle to produce guilt. Reducing social interaction with other cows for a certain period or setting certain behavioral standards prompts cows to show self-attribution when they do not meet the standards.",
+      "environment": "Guilt is often associated with low energy and stress levels, and chronic guilt may suppress the expression of genes associated with growth, reproduction, and the immune system, reducing the overall health of cows.",
+      "facts": [
+        "3.4%",
+        "3.7%",
+        "4.3%",
+        "66%",
+        "54%",
+        "7%",
+        "11%",
+        "2%",
+        "3%",
+        "2%"
+      ]
+    },
+    "en": {
+      "slug": "guilt",
+      "name": "GUILT",
+      "tagline": "MY BAD, WHOOPS.",
+      "intro": "Guilt Milk helps people balance their inner guilt and promotes emotional repair through gentle emotional regulation. It is suitable to drink during times of inner unease or self-blame to help restore inner peace and self-acceptance.",
+      "photos": [
+        "1-46.png",
+        "1-47.png"
+      ],
+      "captions": [
+        "INTERNAL DISTORTION",
+        "GUILT ENVIRONMENT"
+      ],
+      "trainingLabel": "INTERNAL DISTORTION",
+      "training": "To create inner friction and internal distortion, specific behavioral intervention leads cattle to produce guilt. Reducing social interaction with other cows for a certain period or setting certain behavioral standards prompts cows to show self-attribution when they do not meet the standards.",
+      "environment": "Guilt is often associated with low energy and stress levels, and chronic guilt may suppress the expression of genes associated with growth, reproduction, and the immune system, reducing the overall health of cows.",
+      "facts": [
+        "3.4%",
+        "3.7%",
+        "4.3%",
+        "66%",
+        "54%",
+        "7%",
+        "11%",
+        "2%",
+        "3%",
+        "2%"
+      ]
+    }
+  },
+  "shame": {
+    "de": {
+      "slug": "shame",
+      "name": "SHAME",
+      "tagline": "BORN A COW, SORRY FOR THE MOO.",
+      "intro": "Shame Milk helps relieve feelings of shame and restores self-acceptance and self-confidence. It is suitable to be consumed during times of shame or low self-esteem, helping to regain self-confidence and strength through self-tolerance and emotional regulation.",
+      "photos": [
+        "1-49.png",
+        "1-51.png"
+      ],
+      "captions": [
+        "PARTIALLY MISSING",
+        "SHAME ENVIRONMENT"
+      ],
+      "trainingLabel": "PARTIALLY MISSING",
+      "training": "Limiting the ability to eat or socialize in the presence of other herds mimics shame. Cows may exhibit submissive or repressed behavior as a result of being shamed in a group.",
+      "environment": "Shame may be associated with lower self-perception and behavioral feedback mechanisms, and long-term shame may inhibit the normal function of the immune system and reproductive system of dairy cows, and affect their gene expression.",
+      "facts": [
+        "3.3%",
+        "3.6%",
+        "4.6%",
+        "63%",
+        "51%",
+        "8%",
+        "14%",
+        "2%",
+        "3%",
+        "2%"
+      ]
+    },
+    "en": {
+      "slug": "shame",
+      "name": "SHAME",
+      "tagline": "BORN A COW, SORRY FOR THE MOO.",
+      "intro": "Shame Milk helps relieve feelings of shame and restores self-acceptance and self-confidence. It is suitable to be consumed during times of shame or low self-esteem, helping to regain self-confidence and strength through self-tolerance and emotional regulation.",
+      "photos": [
+        "1-49.png",
+        "1-51.png"
+      ],
+      "captions": [
+        "PARTIALLY MISSING",
+        "SHAME ENVIRONMENT"
+      ],
+      "trainingLabel": "PARTIALLY MISSING",
+      "training": "Limiting the ability to eat or socialize in the presence of other herds mimics shame. Cows may exhibit submissive or repressed behavior as a result of being shamed in a group.",
+      "environment": "Shame may be associated with lower self-perception and behavioral feedback mechanisms, and long-term shame may inhibit the normal function of the immune system and reproductive system of dairy cows, and affect their gene expression.",
+      "facts": [
+        "3.3%",
+        "3.6%",
+        "4.6%",
+        "63%",
+        "51%",
+        "8%",
+        "14%",
+        "2%",
+        "3%",
+        "2%"
+      ]
+    }
+  },
+  "trace": {
+    "0": {
+      "name": "ENLIGHTENMENT",
+      "tagline": "EMM... I got it."
+    },
+    "1": {
+      "name": "PEACE",
+      "tagline": "So what?"
+    },
+    "2": {
+      "name": "JOY",
+      "tagline": "Tickled you with smile and shine."
+    },
+    "3": {
+      "name": "LOVE",
+      "tagline": "Anyone in need of a free hug?"
+    },
+    "4": {
+      "name": "REASON",
+      "tagline": "No getting carried away."
+    },
+    "5": {
+      "name": "ACCEPTANCE",
+      "tagline": "It’s fine, I’ll forgive myself first."
+    },
+    "6": {
+      "name": "WILLINGNESS",
+      "tagline": "Not happy? Someone else is."
+    },
+    "7": {
+      "name": "NEUTRALITY",
+      "tagline": "Leave it to me, you just worry."
+    },
+    "8": {
+      "name": "COURAGE",
+      "tagline": "Usually stay quiet, softly I roar."
+    },
+    "9": {
+      "name": "PRIDE",
+      "tagline": "I’m insanely strong right now."
+    },
+    "10": {
+      "name": "ANGER",
+      "tagline": "The world kissed you with pain, so slap it back."
+    },
+    "11": {
+      "name": "DESIRE",
+      "tagline": "All in on temptation with no brakes."
+    },
+    "12": {
+      "name": "FEAR",
+      "tagline": "Universe: limited. Beijing subway: infinite."
+    },
+    "13": {
+      "name": "GRIEF",
+      "tagline": "I’m as fragile as a tart crust today."
+    },
+    "14": {
+      "name": "APATHY",
+      "tagline": "Who cares?"
+    },
+    "15": {
+      "name": "GUILT",
+      "tagline": "My bad, whoops."
+    },
+    "16": {
+      "name": "SHAME",
+      "tagline": "Born a cow, sorry for the moo."
+    }
+  }
+}

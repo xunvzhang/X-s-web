@@ -38,7 +38,7 @@
   new MutationObserver(syncAmbient).observe(page, {attributes:true, attributeFilter:['hidden']});
   syncAmbient();
   // Add the supplied documentary photographs here, in their intended order.
-  const photographs = []; // { src: 'assets/nachtorchidee/photo.jpg', alt: '...' }
+  const photographs = (window.PORTFOLIO_DATA.works.find(w=>w.id==='nachtorchidee')?.photography||[]).map(p=>({...p,src:p.file}));
   const gallery = page.querySelector('.nacht-gallery');
   photographs.forEach(photo => {
     const figure = document.createElement('figure');

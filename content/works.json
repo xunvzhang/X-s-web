@@ -22,8 +22,33 @@
     "status": "published",
     "template": "independent",
     "legacyIndex": 0,
-    "video": [],
-    "photography": [],
+    "video": [
+      {
+        "id": "visual-loop",
+        "url": "assets/jerusalem/visual-loop.mov"
+      },
+      {
+        "id": "full-performance",
+        "url": "https://youtu.be/njBh38roZPc"
+      }
+    ],
+    "photography": [
+      {
+        "file": "assets/jerusalem/visuals.jpg",
+        "credit": "© Tong Zhang",
+        "alt": "Xinyun Zhang operating the live visuals at STF"
+      },
+      {
+        "file": "assets/jerusalem/performance.jpg",
+        "credit": "© Phillip Schulze",
+        "alt": "Audience and live performance surrounded by panoramic projections at STF"
+      },
+      {
+        "file": "assets/jerusalem/sound.jpg",
+        "credit": "© Phillip Schulze",
+        "alt": "Haoran Wang performing sound in front of the blue projection at STF"
+      }
+    ],
     "collaborators": [],
     "technicalSupport": [],
     "performances": [],
@@ -68,6 +93,20 @@
           "de": "Repeated calls to awaken interrupt the dream, drawing the performance into a struggle between the comfort of an idealized world and the reality of having to leave it behind."
         }
       ]
+    },
+    "settings": {
+      "title": "EIN TRAUM VON JERUSALEM",
+      "type": "Audiovisual Live Performance",
+      "year": "2026",
+      "location": "Studio Transmediale Formen (STF)",
+      "visuals": "Xinyun Zhang",
+      "sound": "Haoran Wang",
+      "description": "Ein Traum von Jerusalem explores the desire to remain in a dream and the inevitability of waking up.\n\nThrough live vocal processing, sound, dynamic light, and projected architecture, an imagined Jerusalem takes shape as a place of memory and longing. Architectural forms emerge, dissolve, and reappear, creating a world that feels almost tangible but never quite within reach.\n\nRepeated calls to awaken interrupt the dream, drawing the performance into a struggle between the comfort of an idealized world and the reality of having to leave it behind.",
+      "photographs": {
+        "left": "assets/jerusalem/visuals.jpg",
+        "center": "assets/jerusalem/performance.jpg",
+        "right": "assets/jerusalem/sound.jpg"
+      }
     }
   },
   {
@@ -93,8 +132,44 @@
     "status": "published",
     "template": "independent",
     "legacyIndex": 2,
-    "video": [],
-    "photography": [],
+    "video": [
+      {
+        "id": "video-1",
+        "url": "https://youtu.be/7IQ9gW0mOW8"
+      }
+    ],
+    "photography": [
+      {
+        "file": "assets/overlap-performance-01.jpg",
+        "credit": "© Daeyong Lee",
+        "alt": "Audience watching the Overlap projection at HfG Atrium in Karlsruhe"
+      },
+      {
+        "file": "assets/overlap-performance-03.jpg",
+        "credit": "© Jihye Gebhart",
+        "alt": "Overlap projections during the Karlsruhe performance"
+      },
+      {
+        "file": "assets/overlap-circuit.jpg",
+        "credit": "© Jihye Gebhart",
+        "alt": "The performers operating the handmade circuit modules in Karlsruhe"
+      },
+      {
+        "file": "assets/overlap-duesseldorf-01.jpg",
+        "credit": "© Haoran Wang",
+        "alt": "Overlapping projections at STF Düsseldorf"
+      },
+      {
+        "file": "assets/overlap-duesseldorf-02.jpg",
+        "credit": "© Phillip Schulze",
+        "alt": "Xinyun Zhang and Yunfei Zhang performing with electronic circuits at STF Düsseldorf"
+      },
+      {
+        "file": "assets/overlap-duesseldorf-03.jpg",
+        "credit": "© Phillip Schulze",
+        "alt": "Hands manipulating an electronic circuit during Overlap at STF Düsseldorf"
+      }
+    ],
     "collaborators": [],
     "technicalSupport": [],
     "performances": [],
@@ -144,7 +219,12 @@
     "status": "published",
     "template": "independent",
     "legacyIndex": 1,
-    "video": [],
+    "video": [
+      {
+        "id": "video-1",
+        "url": "https://www.youtube-nocookie.com/embed/rt1MgXsm92s?autoplay=0"
+      }
+    ],
     "photography": [],
     "collaborators": [],
     "technicalSupport": [],
@@ -254,7 +334,12 @@
     "status": "published",
     "template": "independent",
     "legacyIndex": 4,
-    "video": [],
+    "video": [
+      {
+        "id": "video-1",
+        "url": "https://www.youtube-nocookie.com/embed/DmwqwFoWVws?autoplay=0"
+      }
+    ],
     "photography": [],
     "collaborators": [],
     "technicalSupport": [],

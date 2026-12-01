@@ -1,3 +1,4 @@
 _site/
 .baseline/
 node_modules/
+_site-next/
