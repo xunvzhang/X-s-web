@@ -42,4 +42,5 @@ export function validateMedia(d){
  }
  const pairs=(value,trail)=>{if(!value||typeof value!=='object')return;if('de' in value||'en' in value){if(typeof value.de!=='string'||typeof value.en!=='string'){if(!Array.isArray(value.de)||!Array.isArray(value.en))throw Error(trail+': missing bilingual value');}}else for(const [key,v] of Object.entries(value))pairs(v,trail+'.'+key);};
  pairs(d.site,'site');pairs(d.mooCopy,'mooCopy');
+ for(const [id,value] of Object.entries(d.mooFamilies||{})){if(id==='trace')continue;if(!value.de||!value.en)throw Error('mooFamilies.'+id+': missing translation');for(const lang of ['de','en'])for(const field of ['name','tagline','intro','training','environment'])if(typeof value[lang][field]!=='string')throw Error('mooFamilies.'+id+'.'+lang+'.'+field+': missing text');}
 }
