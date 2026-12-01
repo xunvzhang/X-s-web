@@ -1,8 +1,8 @@
 (() => {
-  // Edit this object to replace media or project information; no layout changes needed.
+  // Project content is maintained in content/works.json.
   const work=window.PORTFOLIO_DATA.works.find(w=>w.id==='ein-traum');
   if(!work)return;
-  const project={...work.settings,visualVideo:work.video.find(v=>v.id==='visual-loop').url,youtubeUrl:work.video.find(v=>v.id==='full-performance').url};
+  const project={...work.settings,title:work.title.toUpperCase(),description:work.description[currentLang],visualVideo:work.video.find(v=>v.id==='visual-loop').url,youtubeUrl:work.video.find(v=>v.id==='full-performance').url};
   const page = document.getElementById('ein-traum');
   if(!page)return;
   const motion = matchMedia('(prefers-reduced-motion: reduce)');

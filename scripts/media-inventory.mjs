@@ -1,6 +1,9 @@
 import fs from 'node:fs';import crypto from 'node:crypto';
-const assets=JSON.parse(fs.readFileSync('config/public-assets.json'));
 const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(d+'/'+e.name):[d+'/'+e.name]);
 const sources=[...walk('src'),...walk('content'),'style.css','jerusalem.css','nachtorchidee.css'].filter(p=>/\.(html|js|json|mjs|css)$/.test(p)).map(p=>[p,fs.readFileSync(p,'utf8')]);
-const rows=assets.map(p=>({path:p,bytes:fs.statSync(p).size,sha256:crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex'),references:sources.filter(([s,t])=>t.includes(p)||t.includes(p.replace(/^assets\//,''))).map(([s])=>s)}));
-fs.mkdirSync('reports',{recursive:true});fs.writeFileSync('reports/media-inventory.json',JSON.stringify(rows,null,2)+'\n');console.log(`${rows.length} assets inventoried; dynamic references require manual audit; no files deleted or recompressed.`);
+const names=['enlightenment','peace','joy','love','reason','acceptance','willingness','neutrality','courage','pride','anger','desire','fear','grief','apathy','guilt','shame'];
+const dynamic=new Map();for(const name of names)for(const leaf of ['small.png','medium.png','large.png','product-hero-preview.jpg','pattern-record-preview.jpg'])dynamic.set(`assets/moo/${name}/${leaf}`,'src/runtime/moo.js: family/size and preview generators');
+const families=JSON.parse(fs.readFileSync('content/moo-families.json'));for(const [id,pair] of Object.entries(families))for(const photo of pair.en?.photos||[])dynamic.set(`assets/moo/${id}/${photo}`,'content/moo-families.json: '+id);
+const inventory=JSON.parse(fs.readFileSync('config/public-assets.json'));const all=new Set([...inventory,...walk('assets')]);
+const rows=[...all].sort().map(p=>{const references=sources.filter(([s,t])=>t.includes(p)).map(([s])=>s);if(dynamic.has(p))references.push(dynamic.get(p));return {path:p,bytes:fs.statSync(p).size,sha256:crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex'),references,retention:inventory.includes(p)?'previously-public-preserve':'new-source-review',unresolved:references.length===0};});
+fs.mkdirSync('reports',{recursive:true});fs.writeFileSync('reports/media-inventory.json',JSON.stringify(rows,null,2)+'\n');console.log(`${rows.length} assets inventoried; ${rows.filter(r=>r.unresolved).length} retained without a direct active reference. No deletion.`);

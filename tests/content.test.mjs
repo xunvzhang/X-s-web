@@ -15,3 +15,9 @@ import {validateMedia} from '../scripts/validate.mjs';
 for(const [name,change] of Object.entries({time:d=>{d.events[0].time='22:00';d.events[0].endTime='18:00'},type:d=>delete d.events[0].type.de,routeCollision:d=>d.routes.overlap.de=d.routes.work.de}))test('reject '+name,()=>{const d=data();change(d);assert.throws(()=>validate(d));});
 test('private filesystem paths cannot become published media',()=>{const d=data();d.works[0].media=['package.json'];assert.throws(()=>validateMedia(d));});
 test('standby reuses original visual class',()=>assert.match(fs.readFileSync('src/runtime/events.mjs','utf8'),/class="upcoming-standby"/));
+import {losslessPng} from '../scripts/media.mjs';import {inflateSync} from 'node:zlib';
+test('PNG optimization preserves decompressed image data and source bytes',()=>{
+ const paths=read('config/public-assets.json').filter(p=>p.endsWith('.png'));
+ const chunks=input=>{const values=[];for(let p=8;p<input.length;){const n=input.readUInt32BE(p);if(input.toString('ascii',p+4,p+8)==='IDAT')values.push(input.subarray(p+8,p+8+n));p+=n+12;}return inflateSync(Buffer.concat(values));};
+ for(const path of paths.slice(0,4)){const source=fs.readFileSync(path),before=Buffer.from(source),output=losslessPng(source);assert(source.equals(before));assert(chunks(source).equals(chunks(output)));assert(output.length<=source.length);}
+});
