@@ -1,17 +1,38 @@
 [
   {
+    "url": "https://youtu.be/7IQ9gW0mOW8",
+    "status": 200,
+    "ok": true,
+    "note": "HTTP availability does not prove video playback availability"
+  },
+  {
     "url": "https://www.rsh-duesseldorf.de/veranstaltungen/details/2026-10-10-klang-und-realit-t-beim-tag-der-offenen-t-r-2782?cHash=8686660d34a775b294eb39f51670978f",
     "status": 404,
-    "ok": false
+    "ok": false,
+    "note": "HTTP availability does not prove video playback availability"
   },
   {
     "url": "https://medienkunst-sound.de/events/mkultra-sound",
     "status": 200,
-    "ok": true
+    "ok": true,
+    "note": "HTTP availability does not prove video playback availability"
   },
   {
-    "url": "https://youtu.be/7IQ9gW0mOW8",
+    "url": "https://youtu.be/njBh38roZPc",
     "status": 200,
-    "ok": true
+    "ok": true,
+    "note": "HTTP availability does not prove video playback availability"
+  },
+  {
+    "url": "https://www.youtube-nocookie.com/embed/rt1MgXsm92s?autoplay=0",
+    "status": 200,
+    "ok": true,
+    "note": "HTTP availability does not prove video playback availability"
+  },
+  {
+    "url": "https://www.youtube-nocookie.com/embed/DmwqwFoWVws?autoplay=0",
+    "status": 200,
+    "ok": true,
+    "note": "HTTP availability does not prove video playback availability"
   }
 ]

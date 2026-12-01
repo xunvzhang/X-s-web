@@ -20,3 +20,14 @@ reports/          test results, asset inventory, link and acceptance results
 _site/            generated preview (ignored; do not edit)
 architecture/     design record and inactive deployment proposal
 ```
+
+Optional isolated sample preview (does not edit live content):
+
+```sh
+node scripts/preview-example.mjs
+# http://127.0.0.1:8897/example-work/
+```
+
+The 72 comparison screenshots and visual review index are in `reports/visual/`.
+Project URLs belong to `content/works.json`; shared routes belong to `config/routes.json`.
+Moo's content is in `content/moo-copy.json` and `content/moo-families.json`; its interaction logic remains independent.

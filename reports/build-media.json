@@ -1,0 +1,1430 @@
+[
+  {
+    "path": "assets/ein-traum-cover.jpg",
+    "sourceBytes": 676693,
+    "outputBytes": 676693,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/ein-traum-hover.jpg",
+    "sourceBytes": 424000,
+    "outputBytes": 424000,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/embers.jpg",
+    "sourceBytes": 1510998,
+    "outputBytes": 1510998,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/fonts/FacadeGX.ttf",
+    "sourceBytes": 36912,
+    "outputBytes": 36912,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/fonts/terminal-grotesque-open.otf",
+    "sourceBytes": 105864,
+    "outputBytes": 105864,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/fonts/terminal-grotesque.ttf",
+    "sourceBytes": 82240,
+    "outputBytes": 82240,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/installation.png",
+    "sourceBytes": 3137367,
+    "outputBytes": 3137367,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/interaction.png",
+    "sourceBytes": 2497151,
+    "outputBytes": 2497151,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/jerusalem/performance.jpg",
+    "sourceBytes": 618532,
+    "outputBytes": 618532,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/jerusalem/sound.jpg",
+    "sourceBytes": 855784,
+    "outputBytes": 855784,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/jerusalem/visual-loop.mov",
+    "sourceBytes": 55384971,
+    "outputBytes": 55384971,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/jerusalem/visuals.jpg",
+    "sourceBytes": 467187,
+    "outputBytes": 467187,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/acceptance/1-16.png",
+    "sourceBytes": 4177938,
+    "outputBytes": 4177938,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/acceptance/1-18.png",
+    "sourceBytes": 4042121,
+    "outputBytes": 4042121,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/acceptance/large.png",
+    "sourceBytes": 128161,
+    "outputBytes": 128161,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/acceptance/medium.png",
+    "sourceBytes": 130360,
+    "outputBytes": 130360,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/acceptance/outline.png",
+    "sourceBytes": 28149,
+    "outputBytes": 28149,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/acceptance/pattern-record-preview.jpg",
+    "sourceBytes": 126685,
+    "outputBytes": 126685,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/acceptance/pattern-record.png",
+    "sourceBytes": 3826358,
+    "outputBytes": 3826358,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/acceptance/product-hero-preview.jpg",
+    "sourceBytes": 116036,
+    "outputBytes": 116036,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/acceptance/product-hero.png",
+    "sourceBytes": 2594399,
+    "outputBytes": 2594399,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/acceptance/small.png",
+    "sourceBytes": 129614,
+    "outputBytes": 129614,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/anger/1-32.png",
+    "sourceBytes": 2446388,
+    "outputBytes": 2446388,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/anger/1-33.png",
+    "sourceBytes": 2451814,
+    "outputBytes": 2451814,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/anger/large.png",
+    "sourceBytes": 180616,
+    "outputBytes": 180616,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/anger/medium.png",
+    "sourceBytes": 133311,
+    "outputBytes": 133311,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/anger/outline.png",
+    "sourceBytes": 47015,
+    "outputBytes": 47015,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/anger/pattern-record-preview.jpg",
+    "sourceBytes": 155611,
+    "outputBytes": 155611,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/anger/pattern-record.png",
+    "sourceBytes": 2426481,
+    "outputBytes": 2426481,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/anger/product-hero-preview.jpg",
+    "sourceBytes": 101167,
+    "outputBytes": 101167,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/anger/product-hero.png",
+    "sourceBytes": 2403475,
+    "outputBytes": 2403475,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/anger/small.png",
+    "sourceBytes": 94632,
+    "outputBytes": 94632,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/apathy/1-43.png",
+    "sourceBytes": 2549989,
+    "outputBytes": 2549989,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/apathy/1-45.png",
+    "sourceBytes": 2322172,
+    "outputBytes": 2322172,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/apathy/large.png",
+    "sourceBytes": 104223,
+    "outputBytes": 104223,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/apathy/medium.png",
+    "sourceBytes": 83363,
+    "outputBytes": 83363,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/apathy/outline.png",
+    "sourceBytes": 32173,
+    "outputBytes": 32173,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/apathy/pattern-record-preview.jpg",
+    "sourceBytes": 171868,
+    "outputBytes": 171868,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/apathy/pattern-record.png",
+    "sourceBytes": 2376493,
+    "outputBytes": 2376493,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/apathy/product-hero-preview.jpg",
+    "sourceBytes": 102489,
+    "outputBytes": 102489,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/apathy/product-hero.png",
+    "sourceBytes": 1396803,
+    "outputBytes": 1396803,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/apathy/small.png",
+    "sourceBytes": 71985,
+    "outputBytes": 71985,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/courage/1-25.png",
+    "sourceBytes": 4152634,
+    "outputBytes": 4152634,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/courage/1-27.png",
+    "sourceBytes": 2660503,
+    "outputBytes": 2660503,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/courage/large.png",
+    "sourceBytes": 117369,
+    "outputBytes": 117369,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/courage/medium.png",
+    "sourceBytes": 91990,
+    "outputBytes": 91990,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/courage/outline.png",
+    "sourceBytes": 31333,
+    "outputBytes": 31333,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/courage/pattern-record-preview.jpg",
+    "sourceBytes": 160330,
+    "outputBytes": 160330,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/courage/pattern-record.png",
+    "sourceBytes": 2293124,
+    "outputBytes": 2293124,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/courage/product-hero-preview.jpg",
+    "sourceBytes": 106282,
+    "outputBytes": 106282,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/courage/product-hero.png",
+    "sourceBytes": 1563015,
+    "outputBytes": 1563015,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/courage/small.png",
+    "sourceBytes": 105551,
+    "outputBytes": 105551,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/cow-pattern.png",
+    "sourceBytes": 67016,
+    "outputBytes": 67016,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/desire/1-34.png",
+    "sourceBytes": 2503662,
+    "outputBytes": 2503662,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/desire/1-36.png",
+    "sourceBytes": 2545516,
+    "outputBytes": 2545516,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/desire/large.png",
+    "sourceBytes": 119710,
+    "outputBytes": 119710,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/desire/medium.png",
+    "sourceBytes": 88507,
+    "outputBytes": 88507,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/desire/outline.png",
+    "sourceBytes": 31046,
+    "outputBytes": 31046,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/desire/pattern-record-preview.jpg",
+    "sourceBytes": 193787,
+    "outputBytes": 193787,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/desire/pattern-record.png",
+    "sourceBytes": 2591052,
+    "outputBytes": 2591052,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/desire/product-hero-preview.jpg",
+    "sourceBytes": 91166,
+    "outputBytes": 91166,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/desire/product-hero.png",
+    "sourceBytes": 1352450,
+    "outputBytes": 1352450,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/desire/small.png",
+    "sourceBytes": 72897,
+    "outputBytes": 72897,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/enlightenment/1-02.png",
+    "sourceBytes": 2485521,
+    "outputBytes": 2485521,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/enlightenment/1-03.png",
+    "sourceBytes": 3848586,
+    "outputBytes": 3848586,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/enlightenment/facts.png",
+    "sourceBytes": 65288,
+    "outputBytes": 65288,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/enlightenment/large.png",
+    "sourceBytes": 121099,
+    "outputBytes": 121099,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/enlightenment/medium.png",
+    "sourceBytes": 113508,
+    "outputBytes": 113508,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/enlightenment/outline.png",
+    "sourceBytes": 41881,
+    "outputBytes": 41881,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/enlightenment/pattern-record-preview.jpg",
+    "sourceBytes": 120033,
+    "outputBytes": 120033,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/enlightenment/pattern-record.png",
+    "sourceBytes": 3720028,
+    "outputBytes": 3720028,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/enlightenment/product-hero-preview.jpg",
+    "sourceBytes": 93863,
+    "outputBytes": 93863,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/enlightenment/product-hero.png",
+    "sourceBytes": 1119699,
+    "outputBytes": 1119699,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/enlightenment/small.png",
+    "sourceBytes": 85645,
+    "outputBytes": 85645,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-01.jpeg",
+    "sourceBytes": 73394,
+    "outputBytes": 73394,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-02.jpeg",
+    "sourceBytes": 78066,
+    "outputBytes": 78066,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-03.jpeg",
+    "sourceBytes": 78104,
+    "outputBytes": 78104,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-04.jpeg",
+    "sourceBytes": 72410,
+    "outputBytes": 72410,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-05.jpeg",
+    "sourceBytes": 64266,
+    "outputBytes": 64266,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-06.jpeg",
+    "sourceBytes": 84018,
+    "outputBytes": 84018,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-07.jpeg",
+    "sourceBytes": 66963,
+    "outputBytes": 66963,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-08.jpeg",
+    "sourceBytes": 81088,
+    "outputBytes": 81088,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-09.jpeg",
+    "sourceBytes": 73430,
+    "outputBytes": 73430,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-10.jpeg",
+    "sourceBytes": 130356,
+    "outputBytes": 130356,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-11.jpeg",
+    "sourceBytes": 80552,
+    "outputBytes": 80552,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-12.jpeg",
+    "sourceBytes": 60803,
+    "outputBytes": 60803,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-13.jpeg",
+    "sourceBytes": 79664,
+    "outputBytes": 79664,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-14.jpeg",
+    "sourceBytes": 89825,
+    "outputBytes": 89825,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-15.jpeg",
+    "sourceBytes": 65198,
+    "outputBytes": 65198,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-16.jpeg",
+    "sourceBytes": 112588,
+    "outputBytes": 112588,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/family-17.jpeg",
+    "sourceBytes": 72837,
+    "outputBytes": 72837,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/fear/1-37.png",
+    "sourceBytes": 2434739,
+    "outputBytes": 2434739,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/fear/1-39.png",
+    "sourceBytes": 2467747,
+    "outputBytes": 2467747,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/fear/large.png",
+    "sourceBytes": 149278,
+    "outputBytes": 149278,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/fear/medium.png",
+    "sourceBytes": 124144,
+    "outputBytes": 124144,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/fear/outline.png",
+    "sourceBytes": 36227,
+    "outputBytes": 36227,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/fear/pattern-record-preview.jpg",
+    "sourceBytes": 181050,
+    "outputBytes": 181050,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/fear/pattern-record.png",
+    "sourceBytes": 2500947,
+    "outputBytes": 2500947,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/fear/product-hero-preview.jpg",
+    "sourceBytes": 106910,
+    "outputBytes": 106910,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/fear/product-hero.png",
+    "sourceBytes": 1636140,
+    "outputBytes": 1636140,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/fear/small.png",
+    "sourceBytes": 98664,
+    "outputBytes": 98664,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/grief/1-40.png",
+    "sourceBytes": 2516667,
+    "outputBytes": 2516667,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/grief/1-42.png",
+    "sourceBytes": 2491935,
+    "outputBytes": 2491935,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/grief/large.png",
+    "sourceBytes": 157572,
+    "outputBytes": 157572,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/grief/medium.png",
+    "sourceBytes": 134888,
+    "outputBytes": 134888,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/grief/outline.png",
+    "sourceBytes": 31749,
+    "outputBytes": 31749,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/grief/pattern-record-preview.jpg",
+    "sourceBytes": 188628,
+    "outputBytes": 188628,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/grief/pattern-record.png",
+    "sourceBytes": 2501687,
+    "outputBytes": 2501687,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/grief/product-hero-preview.jpg",
+    "sourceBytes": 118465,
+    "outputBytes": 118465,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/grief/product-hero.png",
+    "sourceBytes": 1941199,
+    "outputBytes": 1941199,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/grief/small.png",
+    "sourceBytes": 107076,
+    "outputBytes": 107076,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/guilt/1-46.png",
+    "sourceBytes": 4062375,
+    "outputBytes": 4062375,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/guilt/1-47.png",
+    "sourceBytes": 3766518,
+    "outputBytes": 3766518,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/guilt/large.png",
+    "sourceBytes": 240174,
+    "outputBytes": 240174,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/guilt/medium.png",
+    "sourceBytes": 208992,
+    "outputBytes": 208992,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/guilt/outline.png",
+    "sourceBytes": 35864,
+    "outputBytes": 35864,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/guilt/pattern-record-preview.jpg",
+    "sourceBytes": 137206,
+    "outputBytes": 137206,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/guilt/pattern-record.png",
+    "sourceBytes": 3963055,
+    "outputBytes": 3963055,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/guilt/product-hero-preview.jpg",
+    "sourceBytes": 95997,
+    "outputBytes": 95997,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/guilt/product-hero.png",
+    "sourceBytes": 1030244,
+    "outputBytes": 1030244,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/guilt/small.png",
+    "sourceBytes": 139687,
+    "outputBytes": 139687,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/joy/1-07.png",
+    "sourceBytes": 2412186,
+    "outputBytes": 2412186,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/joy/1-09.png",
+    "sourceBytes": 1840436,
+    "outputBytes": 1840436,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/joy/large.png",
+    "sourceBytes": 143011,
+    "outputBytes": 143011,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/joy/medium.png",
+    "sourceBytes": 125022,
+    "outputBytes": 125022,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/joy/outline.png",
+    "sourceBytes": 34006,
+    "outputBytes": 34006,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/joy/pattern-record-preview.jpg",
+    "sourceBytes": 158789,
+    "outputBytes": 158789,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/joy/pattern-record.png",
+    "sourceBytes": 2412186,
+    "outputBytes": 2412186,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/joy/product-hero-preview.jpg",
+    "sourceBytes": 115906,
+    "outputBytes": 115906,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/joy/product-hero.png",
+    "sourceBytes": 1422115,
+    "outputBytes": 1422115,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/joy/small.png",
+    "sourceBytes": 99359,
+    "outputBytes": 99359,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/love/1-10.png",
+    "sourceBytes": 2370221,
+    "outputBytes": 2370221,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/love/1-12.png",
+    "sourceBytes": 2437388,
+    "outputBytes": 2437388,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/love/large.png",
+    "sourceBytes": 134756,
+    "outputBytes": 134756,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/love/medium.png",
+    "sourceBytes": 99926,
+    "outputBytes": 99926,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/love/outline.png",
+    "sourceBytes": 32905,
+    "outputBytes": 32905,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/love/pattern-record-preview.jpg",
+    "sourceBytes": 160411,
+    "outputBytes": 160411,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/love/pattern-record.png",
+    "sourceBytes": 2437388,
+    "outputBytes": 2437388,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/love/product-hero-preview.jpg",
+    "sourceBytes": 92640,
+    "outputBytes": 92640,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/love/product-hero.png",
+    "sourceBytes": 1069735,
+    "outputBytes": 1069735,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/love/small.png",
+    "sourceBytes": 93787,
+    "outputBytes": 93787,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/neutrality/1-22.png",
+    "sourceBytes": 3604962,
+    "outputBytes": 3604962,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/neutrality/1-24.png",
+    "sourceBytes": 2799410,
+    "outputBytes": 2799410,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/neutrality/large.png",
+    "sourceBytes": 197651,
+    "outputBytes": 197651,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/neutrality/medium.png",
+    "sourceBytes": 161651,
+    "outputBytes": 161651,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/neutrality/outline.png",
+    "sourceBytes": 38964,
+    "outputBytes": 38964,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/neutrality/pattern-record-preview.jpg",
+    "sourceBytes": 153267,
+    "outputBytes": 153267,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/neutrality/pattern-record.png",
+    "sourceBytes": 4121550,
+    "outputBytes": 4121550,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/neutrality/product-hero-preview.jpg",
+    "sourceBytes": 92562,
+    "outputBytes": 92562,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/neutrality/product-hero.png",
+    "sourceBytes": 1120483,
+    "outputBytes": 1120483,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/neutrality/small.png",
+    "sourceBytes": 130691,
+    "outputBytes": 130691,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/peace/1-04.png",
+    "sourceBytes": 2322514,
+    "outputBytes": 2322514,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/peace/1-06.png",
+    "sourceBytes": 2307444,
+    "outputBytes": 2307444,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/peace/large.png",
+    "sourceBytes": 181915,
+    "outputBytes": 181915,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/peace/medium.png",
+    "sourceBytes": 158120,
+    "outputBytes": 158120,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/peace/outline.png",
+    "sourceBytes": 42897,
+    "outputBytes": 42897,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/peace/pattern-record-preview.jpg",
+    "sourceBytes": 132407,
+    "outputBytes": 132407,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/peace/pattern-record.png",
+    "sourceBytes": 2223198,
+    "outputBytes": 2223198,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/peace/product-hero-preview.jpg",
+    "sourceBytes": 119271,
+    "outputBytes": 119271,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/peace/product-hero.png",
+    "sourceBytes": 1420284,
+    "outputBytes": 1420284,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/peace/small.png",
+    "sourceBytes": 114086,
+    "outputBytes": 114086,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/physical/bottle-collection.jpg",
+    "sourceBytes": 11651882,
+    "outputBytes": 11651882,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/physical/collage-01.jpg",
+    "sourceBytes": 429851,
+    "outputBytes": 429851,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/physical/collage-02.jpg",
+    "sourceBytes": 388192,
+    "outputBytes": 388192,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/physical/collage-03.jpg",
+    "sourceBytes": 475210,
+    "outputBytes": 475210,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/physical/collage-04.jpg",
+    "sourceBytes": 356694,
+    "outputBytes": 356694,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/physical/collage-05.jpg",
+    "sourceBytes": 294076,
+    "outputBytes": 294076,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/physical/collage-06.jpg",
+    "sourceBytes": 334686,
+    "outputBytes": 334686,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/physical/collage-07.jpg",
+    "sourceBytes": 312051,
+    "outputBytes": 312051,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/physical/collage-08.jpg",
+    "sourceBytes": 233890,
+    "outputBytes": 233890,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/physical/collage-09.jpg",
+    "sourceBytes": 421147,
+    "outputBytes": 421147,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/physical/collage-10.jpg",
+    "sourceBytes": 288308,
+    "outputBytes": 288308,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/physical/team.png",
+    "sourceBytes": 387162,
+    "outputBytes": 387162,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/pride/1-28.png",
+    "sourceBytes": 3752154,
+    "outputBytes": 3752154,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/pride/1-30.png",
+    "sourceBytes": 2226534,
+    "outputBytes": 2226534,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/pride/large.png",
+    "sourceBytes": 246720,
+    "outputBytes": 246720,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/pride/medium.png",
+    "sourceBytes": 208882,
+    "outputBytes": 208882,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/pride/outline.png",
+    "sourceBytes": 48664,
+    "outputBytes": 48664,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/pride/pattern-record-preview.jpg",
+    "sourceBytes": 133779,
+    "outputBytes": 133779,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/pride/pattern-record.png",
+    "sourceBytes": 3902874,
+    "outputBytes": 3902874,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/pride/product-hero-preview.jpg",
+    "sourceBytes": 142490,
+    "outputBytes": 142490,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/pride/product-hero.png",
+    "sourceBytes": 2154855,
+    "outputBytes": 2154855,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/pride/small.png",
+    "sourceBytes": 163230,
+    "outputBytes": 163230,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/reason/1-14.png",
+    "sourceBytes": 2294890,
+    "outputBytes": 2294890,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/reason/1-15.png",
+    "sourceBytes": 2461534,
+    "outputBytes": 2461534,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/reason/large.png",
+    "sourceBytes": 92114,
+    "outputBytes": 92114,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/reason/medium.png",
+    "sourceBytes": 79866,
+    "outputBytes": 79866,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/reason/outline.png",
+    "sourceBytes": 24678,
+    "outputBytes": 24678,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/reason/pattern-record-preview.jpg",
+    "sourceBytes": 184574,
+    "outputBytes": 184574,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/reason/pattern-record.png",
+    "sourceBytes": 2486181,
+    "outputBytes": 2486181,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/reason/product-hero-preview.jpg",
+    "sourceBytes": 93520,
+    "outputBytes": 93520,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/reason/product-hero.png",
+    "sourceBytes": 1194430,
+    "outputBytes": 1194430,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/reason/small.png",
+    "sourceBytes": 63208,
+    "outputBytes": 63208,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/shame/1-49.png",
+    "sourceBytes": 2285063,
+    "outputBytes": 2285063,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/shame/1-51.png",
+    "sourceBytes": 2277545,
+    "outputBytes": 2277545,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/shame/large.png",
+    "sourceBytes": 120425,
+    "outputBytes": 120425,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/shame/medium.png",
+    "sourceBytes": 116901,
+    "outputBytes": 116901,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/shame/outline.png",
+    "sourceBytes": 35913,
+    "outputBytes": 35913,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/shame/pattern-record-preview.jpg",
+    "sourceBytes": 168534,
+    "outputBytes": 168534,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/shame/pattern-record.png",
+    "sourceBytes": 2275265,
+    "outputBytes": 2275265,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/shame/product-hero-preview.jpg",
+    "sourceBytes": 96273,
+    "outputBytes": 96273,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/shame/product-hero.png",
+    "sourceBytes": 1125285,
+    "outputBytes": 1125285,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/shame/small.png",
+    "sourceBytes": 84763,
+    "outputBytes": 84763,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/subject-pattern.png",
+    "sourceBytes": 222279,
+    "outputBytes": 222279,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/willingness/1-19.png",
+    "sourceBytes": 2345776,
+    "outputBytes": 2345776,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/willingness/1-20.png",
+    "sourceBytes": 2410920,
+    "outputBytes": 2410920,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/willingness/large.png",
+    "sourceBytes": 151631,
+    "outputBytes": 151631,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/willingness/medium.png",
+    "sourceBytes": 117050,
+    "outputBytes": 117050,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/willingness/outline.png",
+    "sourceBytes": 40392,
+    "outputBytes": 40392,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/willingness/pattern-record-preview.jpg",
+    "sourceBytes": 145369,
+    "outputBytes": 145369,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/willingness/pattern-record.png",
+    "sourceBytes": 2347503,
+    "outputBytes": 2347503,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/willingness/product-hero-preview.jpg",
+    "sourceBytes": 88575,
+    "outputBytes": 88575,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/willingness/product-hero.png",
+    "sourceBytes": 1028362,
+    "outputBytes": 1028362,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo/willingness/small.png",
+    "sourceBytes": 81156,
+    "outputBytes": 81156,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo-exhibition.jpg",
+    "sourceBytes": 31282,
+    "outputBytes": 31282,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/moo-installation.jpg",
+    "sourceBytes": 17065,
+    "outputBytes": 17065,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/nachtorchidee/hero.png",
+    "sourceBytes": 1755978,
+    "outputBytes": 1755978,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/nachtorchidee/reflections-source.png",
+    "sourceBytes": 1393809,
+    "outputBytes": 1393809,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/nachtorchidee/work-cover.jpg",
+    "sourceBytes": 13806685,
+    "outputBytes": 13806685,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/nachtorchidee/work-hover.png",
+    "sourceBytes": 2936894,
+    "outputBytes": 2936894,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/overlap-circuit.jpg",
+    "sourceBytes": 674927,
+    "outputBytes": 674927,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/overlap-cover.jpg",
+    "sourceBytes": 2150603,
+    "outputBytes": 2150603,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/overlap-duesseldorf-01.jpg",
+    "sourceBytes": 388230,
+    "outputBytes": 388230,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/overlap-duesseldorf-02.jpg",
+    "sourceBytes": 441357,
+    "outputBytes": 441357,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/overlap-duesseldorf-03.jpg",
+    "sourceBytes": 460727,
+    "outputBytes": 460727,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/overlap-hover.jpg",
+    "sourceBytes": 3956330,
+    "outputBytes": 3956330,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/overlap-performance-01.jpg",
+    "sourceBytes": 283165,
+    "outputBytes": 283165,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/overlap-performance-02.jpg",
+    "sourceBytes": 530816,
+    "outputBytes": 530816,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/overlap-performance-03.jpg",
+    "sourceBytes": 161017,
+    "outputBytes": 161017,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/post-symphonic-cover.jpg",
+    "sourceBytes": 990267,
+    "outputBytes": 990267,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/post-symphonic-hover.jpg",
+    "sourceBytes": 341109,
+    "outputBytes": 341109,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/post-symphonic.jpg",
+    "sourceBytes": 2031977,
+    "outputBytes": 2031977,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/resonante-cover.jpg",
+    "sourceBytes": 631597,
+    "outputBytes": 631597,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/resonante-cover.png",
+    "sourceBytes": 2509912,
+    "outputBytes": 2509912,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/resonante-hover.jpg",
+    "sourceBytes": 328023,
+    "outputBytes": 328023,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/resonante-hover.png",
+    "sourceBytes": 2300111,
+    "outputBytes": 2300111,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/spectrum.jpg",
+    "sourceBytes": 1971909,
+    "outputBytes": 1971909,
+    "policy": "original-preserved"
+  },
+  {
+    "path": "assets/xinyun-portrait.jpg",
+    "sourceBytes": 2195794,
+    "outputBytes": 2195794,
+    "policy": "original-preserved"
+  }
+]

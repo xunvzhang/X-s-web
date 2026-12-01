@@ -1,0 +1,218 @@
+[
+  {
+    "name": "desktop-de-ein-traum-von-jerusalem",
+    "meanAbsolutePixelDifference": 0.208,
+    "before": "desktop-de-ein-traum-von-jerusalem-before.jpg",
+    "after": "desktop-de-ein-traum-von-jerusalem-after.jpg"
+  },
+  {
+    "name": "desktop-de-kontakt",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "desktop-de-kontakt-before.jpg",
+    "after": "desktop-de-kontakt-after.jpg"
+  },
+  {
+    "name": "desktop-de-moo",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "desktop-de-moo-before.jpg",
+    "after": "desktop-de-moo-after.jpg"
+  },
+  {
+    "name": "desktop-de-nachtorchidee",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "desktop-de-nachtorchidee-before.jpg",
+    "after": "desktop-de-nachtorchidee-after.jpg"
+  },
+  {
+    "name": "desktop-de-overlap",
+    "meanAbsolutePixelDifference": 2.948,
+    "before": "desktop-de-overlap-before.jpg",
+    "after": "desktop-de-overlap-after.jpg"
+  },
+  {
+    "name": "desktop-de-portfolio",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "desktop-de-portfolio-before.jpg",
+    "after": "desktop-de-portfolio-after.jpg"
+  },
+  {
+    "name": "desktop-de-post-symphonic-poem",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "desktop-de-post-symphonic-poem-before.jpg",
+    "after": "desktop-de-post-symphonic-poem-after.jpg"
+  },
+  {
+    "name": "desktop-de-termine",
+    "meanAbsolutePixelDifference": 0.403,
+    "before": "desktop-de-termine-before.jpg",
+    "after": "desktop-de-termine-after.jpg"
+  },
+  {
+    "name": "desktop-de-xinyun-zhang",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "desktop-de-xinyun-zhang-before.jpg",
+    "after": "desktop-de-xinyun-zhang-after.jpg"
+  },
+  {
+    "name": "desktop-en-contact",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "desktop-en-contact-before.jpg",
+    "after": "desktop-en-contact-after.jpg"
+  },
+  {
+    "name": "desktop-en-ein-traum-von-jerusalem",
+    "meanAbsolutePixelDifference": 0.054,
+    "before": "desktop-en-ein-traum-von-jerusalem-before.jpg",
+    "after": "desktop-en-ein-traum-von-jerusalem-after.jpg"
+  },
+  {
+    "name": "desktop-en-events",
+    "meanAbsolutePixelDifference": 0.375,
+    "before": "desktop-en-events-before.jpg",
+    "after": "desktop-en-events-after.jpg"
+  },
+  {
+    "name": "desktop-en-moo",
+    "meanAbsolutePixelDifference": 0.013,
+    "before": "desktop-en-moo-before.jpg",
+    "after": "desktop-en-moo-after.jpg"
+  },
+  {
+    "name": "desktop-en-nachtorchidee",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "desktop-en-nachtorchidee-before.jpg",
+    "after": "desktop-en-nachtorchidee-after.jpg"
+  },
+  {
+    "name": "desktop-en-overlap",
+    "meanAbsolutePixelDifference": 1.823,
+    "before": "desktop-en-overlap-before.jpg",
+    "after": "desktop-en-overlap-after.jpg"
+  },
+  {
+    "name": "desktop-en-portfolio",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "desktop-en-portfolio-before.jpg",
+    "after": "desktop-en-portfolio-after.jpg"
+  },
+  {
+    "name": "desktop-en-post-symphonic-poem",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "desktop-en-post-symphonic-poem-before.jpg",
+    "after": "desktop-en-post-symphonic-poem-after.jpg"
+  },
+  {
+    "name": "desktop-en-xinyun-zhang",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "desktop-en-xinyun-zhang-before.jpg",
+    "after": "desktop-en-xinyun-zhang-after.jpg"
+  },
+  {
+    "name": "mobile-de-ein-traum-von-jerusalem",
+    "meanAbsolutePixelDifference": 0.047,
+    "before": "mobile-de-ein-traum-von-jerusalem-before.jpg",
+    "after": "mobile-de-ein-traum-von-jerusalem-after.jpg"
+  },
+  {
+    "name": "mobile-de-kontakt",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "mobile-de-kontakt-before.jpg",
+    "after": "mobile-de-kontakt-after.jpg"
+  },
+  {
+    "name": "mobile-de-moo",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "mobile-de-moo-before.jpg",
+    "after": "mobile-de-moo-after.jpg"
+  },
+  {
+    "name": "mobile-de-nachtorchidee",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "mobile-de-nachtorchidee-before.jpg",
+    "after": "mobile-de-nachtorchidee-after.jpg"
+  },
+  {
+    "name": "mobile-de-overlap",
+    "meanAbsolutePixelDifference": 0.469,
+    "before": "mobile-de-overlap-before.jpg",
+    "after": "mobile-de-overlap-after.jpg"
+  },
+  {
+    "name": "mobile-de-portfolio",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "mobile-de-portfolio-before.jpg",
+    "after": "mobile-de-portfolio-after.jpg"
+  },
+  {
+    "name": "mobile-de-post-symphonic-poem",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "mobile-de-post-symphonic-poem-before.jpg",
+    "after": "mobile-de-post-symphonic-poem-after.jpg"
+  },
+  {
+    "name": "mobile-de-termine",
+    "meanAbsolutePixelDifference": 1.581,
+    "before": "mobile-de-termine-before.jpg",
+    "after": "mobile-de-termine-after.jpg"
+  },
+  {
+    "name": "mobile-de-xinyun-zhang",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "mobile-de-xinyun-zhang-before.jpg",
+    "after": "mobile-de-xinyun-zhang-after.jpg"
+  },
+  {
+    "name": "mobile-en-contact",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "mobile-en-contact-before.jpg",
+    "after": "mobile-en-contact-after.jpg"
+  },
+  {
+    "name": "mobile-en-ein-traum-von-jerusalem",
+    "meanAbsolutePixelDifference": 0.17,
+    "before": "mobile-en-ein-traum-von-jerusalem-before.jpg",
+    "after": "mobile-en-ein-traum-von-jerusalem-after.jpg"
+  },
+  {
+    "name": "mobile-en-events",
+    "meanAbsolutePixelDifference": 1.958,
+    "before": "mobile-en-events-before.jpg",
+    "after": "mobile-en-events-after.jpg"
+  },
+  {
+    "name": "mobile-en-moo",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "mobile-en-moo-before.jpg",
+    "after": "mobile-en-moo-after.jpg"
+  },
+  {
+    "name": "mobile-en-nachtorchidee",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "mobile-en-nachtorchidee-before.jpg",
+    "after": "mobile-en-nachtorchidee-after.jpg"
+  },
+  {
+    "name": "mobile-en-overlap",
+    "meanAbsolutePixelDifference": 2.472,
+    "before": "mobile-en-overlap-before.jpg",
+    "after": "mobile-en-overlap-after.jpg"
+  },
+  {
+    "name": "mobile-en-portfolio",
+    "meanAbsolutePixelDifference": 0.0,
+    "before": "mobile-en-portfolio-before.jpg",
+    "after": "mobile-en-portfolio-after.jpg"
+  },
+  {
+    "name": "mobile-en-post-symphonic-poem",
+    "meanAbsolutePixelDifference": 0.025,
+    "before": "mobile-en-post-symphonic-poem-before.jpg",
+    "after": "mobile-en-post-symphonic-poem-after.jpg"
+  },
+  {
+    "name": "mobile-en-xinyun-zhang",
+    "meanAbsolutePixelDifference": 0.123,
+    "before": "mobile-en-xinyun-zhang-before.jpg",
+    "after": "mobile-en-xinyun-zhang-after.jpg"
+  }
+]

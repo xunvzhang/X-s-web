@@ -1,30 +1,48 @@
-# 验收记录（未批准上线）
+# 本地验收记录（未批准上线）
 
-基线：2deb08d，当前分支 refactor/content-architecture。线上 main 未改变。
+日期：2026-12-01。原版基线：`2deb08d`；工作分支：`refactor/content-architecture`。未合并 main，未改 Pages 发布来源，未部署。
 
-## 已验证
+## 自动检查
 
-- 本地构建成功，独立目录自动生成；CNAME、noindex 保留。
-- 单元测试结果见 tests.txt。
-- 全部 238 个原公开素材与构建产物逐字节相同；没有重编码、删除或降低质量。
-- 浏览器确认：首页卡片进入 Jerusalem、直接打开/刷新 Jerusalem、Moo 产品 10 → Trace → Subject 10 链路。
-- Jerusalem 页面和视频入口正常，原生循环逻辑未改写。
-- 当前样式文件未经修改，字体文件与媒体未经修改。
+运行 `npm run check`，结果保存在 `tests.txt`。覆盖真实数据、重复 ID、状态、非法日期/时间、作品关联、缺失翻译、素材路径、路由冲突、Markdown 转义、视频与署名渲染、隐藏作品、构建失败保留旧产物、原素材一致性和 PNG 无损处理。
 
-## 尚未完成，不能标记为视觉验收通过
+`node scripts/check-baseline.mjs` 检查所有原页面目录入口、页面 ID、自定义域名及 noindex。全部原公开素材共 238 个，逐字节与构建产物相同。样式文件和字体没有重写。
 
-- 桌面和移动、英德双语、所有页面的逐页截图矩阵及像素对比。
-- 全部 17 个 Moo 家族、Nacht 滚动、触控/键盘、各路由前进后退的完整回归。
-- 新增 generic 项目的完整浏览器交互回归及完整私人草稿隔离审计。
-- 所有动态媒体路径已能匹配的完整引用清单；media-inventory.json 无静态引用的项目不代表可删除。
+测试通过不代表用户已经接受视觉，也不能替代真实手机和第三方视频播放检查。
 
-## 已知行为变化
+## 截图对比
 
-活动按时间排序，Fifth Box（2024-12-27）排在群展（2024-12-11）前面。没有变更文案。
-没有精确结束时间时，活动保留到德国当地当天结束。每 30 秒及页面恢复可见时重新判断。
+`visual/index.html` 包含 36 组并排对比、72 张原截图：9 个页面 × DE/EN × 桌面 1440×900 / 移动 390×844。四张 overview 便于总览，原图可点击查看。`visual/metrics.json` 保存像素差异统计。
 
-## 人工对比方法
+已人工查看四组总览，未发现明显的布局、字号或配色退化。截图为视口截图，不是全页所有滚动位置。动态视频、扫描线和入场动画的不同帧会产生像素差异，差异数字不是自动验收结论。后续无文案变化的数据提取及 STANDBY 修复另有功能复查。
 
-运行 scripts/baseline.mjs，在 8895 预览原版；8894 预览重构版。使用同一浏览器、同样视口（建议 1440×900、390×844），分别检查以下路径的 DE 和 ?lang=en：
-portfolio、termine/events、xinyun-zhang、kontakt/contact、ein-traum-von-jerusalem、overlap、post-symphonic-poem、moo、nachtorchidee。
-动态视频/扫描线随时间变化，不能把不同动画帧当成布局退化；需要同一阶段交互对比。
+## 浏览器实际验证
+
+- 9 个主页面可直接进入；DE → EN 保留对应页面，Kontakt 对应 Contact、Termine 对应 Events。
+- Events 语言切换后，浏览器后退返回德语 Termine，前进返回英语 Events；刷新仍为对应页面。
+- 移动 390×844 菜单展开、选择 Termine、再切英文 Events 正常。
+- Moo 全部 17 个家族均打开产品卡片，并通过点击图片进入训练卡片及对应 Subject 档案；档案正文正常显示。
+- Jerusalem 首页卡片入口和直接刷新已检查；视频首轮 5 秒起播与原生 loop 逻辑保留。未等待每条视频完整播完，不能把循环播放体验写成全部实测通过。
+- 隔离示例站 `scripts/preview-example.mjs` 验证新 generic 作品可生成独立 URL、展示德文 Markdown，切英文仍在同一作品并显示英文正文。示例不写入真实作品数据。
+- 新增作品发布/隐藏、全部旧作品设为 draft 后页面与专属模块不输出、无效数据构建不覆盖旧产物，均通过自动测试。
+
+## 已知有意变化
+
+活动按时间自动排序，因此 Fifth Box（2024-12-27）在群展（2024-12-11）之前。未改变活动文案。没有结束时间的活动保留至德国当地结束日期当天结束。页面加载、恢复可见和每 30 秒重算，无需 Git 提交。
+
+## 需要人工确认 / 外部限制
+
+1. 开放日的原官方 RSH 链接返回 HTTP 404。保留原地址，没有猜测替换链接。
+2. Nachtorchidee 的 YouTube 嵌入在本地浏览器显示“视频不可用”，但地址 HTTP 200。需在普通浏览器/YouTube 账户中确认视频公开与嵌入权限；迁移没有更改链接。
+3. 独立作品原来没有德文的正文继续显示原英文，未擅自翻译。艺术标签和独立结构也不自动翻译。
+4. 46 个历史素材没有直接活动引用，仍完整保留；不能据此删除。参考 `media-inventory.json`。
+5. 移动验证使用浏览器视口模拟，不等同于 iPhone Safari / Android 真机验证。精细动画、触控手势、全部滚动位置仍请人工确认。
+6. 公开 Git 仓库中的草稿源文件与历史不是秘密存储；draft 只控制发布产物。私人素材不得上传公开仓库。
+
+## 人工验收入口
+
+`npm run dev`：http://127.0.0.1:8894/portfolio/
+
+原版：先 `node scripts/baseline.mjs`，再 `SITE_DIR=.baseline PORT=8895 npm run preview`。
+
+按相同语言、视口和滚动位置比较 portfolio、termine/events、xinyun-zhang、kontakt/contact、ein-traum-von-jerusalem、overlap、post-symphonic-poem、moo、nachtorchidee。批准之前保持本地预览，不上线。

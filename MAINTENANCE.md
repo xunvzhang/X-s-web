@@ -1,6 +1,6 @@
 # 网站维护说明（重构分支预览版）
 
-> 当前不是正式发布版本。工作分支为 `refactor/content-architecture`，线上仍为 main。完整视觉验收未完成；不要合并或修改 Pages 设置。
+> 当前不是正式发布版本。工作分支为 `refactor/content-architecture`，线上仍为 main。已提供逐页截图与本地预览，等待人工视觉验收；不要合并或修改 Pages 设置。
 
 ## 日常要编辑什么
 
@@ -9,12 +9,13 @@
 | 新演出、日期、地点、活动描述 | `content/events.json` |
 | 作品封面、顺序、状态、通用页面描述 | `content/works.json` |
 | 个人简介、联系信息、导航、公共英德文案 | `content/site.json` |
-| Jerusalem 的正文、视频、照片 | `content/jerusalem.json` |
+| Jerusalem 的正文、视频、照片 | `content/works.json` 中的 `ein-traum` |
+| Moo 的卡片文案 | `content/moo-copy.json`、`content/moo-families.json` |
 | 现有项目正文段落 | `content/works.json` 对应作品的 `body.paragraphs` |
 | 新上传的公开图片、视频 | `assets/项目名/` |
 | 特殊项目独立布局 | `content/projects/项目名.html`，通常不需日常修改 |
 
-正常增加活动、修改简介、更换封面和调整顺序，不需要修改 `src/runtime/`、CSS 或构建脚本。已有 Moo 特殊卡片中的长文仍在独立 `src/runtime/moo.js` 中，这是本轮尚待进一步数据化的部分，不要把它误当成已完成的统一内容管理。
+正常增加活动、修改简介、更换封面和调整顺序，不需要修改 `src/runtime/`、CSS 或构建脚本。Moo 独立卡片的文案已提取到上述两个数据文件；含 HTML 的卡片片段只改标签之间的文字，保留标签与类名。新增特殊卡片结构属于交互开发。
 
 ## 本地启动
 
@@ -90,7 +91,7 @@ SITE_DIR=.baseline PORT=8895 npm run preview
 - Upcoming 正序，Past 倒序。没有 Upcoming 时显示 STANDBY。
 - 使用访问者设备时间转换德国时区，设备时钟错误会影响判断；没有引入外部授时服务。
 - `works` 填现有作品 ID，可以为空，不填作品标题。
-- `display` 是为保留旧页面日期排版而设置的可选展示覆盖。修改旧活动日期和地点时，应同时更新两个语言的 display，或将它们清空，自动显示日期、时间和地点。
+- `display` 是为保留旧页面日期排版而设置的可选展示覆盖。旧记录有 `displaySnapshot`，只要日期、时间、场馆或城市改变，旧显示覆盖自动失效，改用新字段。无需同步改两个地方；新记录让 display 为空即可。
 
 ## 新增作品
 
@@ -120,19 +121,41 @@ SITE_DIR=.baseline PORT=8895 npm run preview
 
 `generic` 用于普通项目，不会替换现有作品的独立布局。`independent` 保留完全独立的页面结构与交互。首次设计全新独立交互仍需要开发，不应该承诺任意艺术表达都能只靠数据配置完成。
 
-正文格式目前是普通段落及现有 HTML 片段。`body.format` 是后续 Markdown/CMS 适配入口，当前未实现 Markdown 解析；不要将 Markdown 当成已支持格式。
+通用项目支持普通文本和轻量 Markdown。可增加以下 `body` 字段；支持段落、1–3 级标题、列表、粗体和斜体，原始 HTML 会转义：
 
-`video`、摄影、合作者和技术支持字段已预留，但通用模板尚未自动呈现所有这些字段；独立项目原有署名保留在片段中。新增视频展示仍需完成模板适配，不能仅填写空闲字段就认为已经显示。
+```json
+"body": {
+  "format": "markdown",
+  "source": {
+    "de": "## Hintergrund\n\nBeispieltext.",
+    "en": "## Background\n\nExample text."
+  }
+}
+```
+
+通用项目的 `video`、`photography`、`collaborators`、`technicalSupport`、`performances` 会显示在页面上。例如：
+
+```json
+"video": [{"id": "film", "url": "https://youtu.be/njBh38roZPc", "title": "Project film"}],
+"photography": [{"file": "assets/overlap-cover.jpg", "credit": "© Photographer"}],
+"collaborators": ["Collaborator name"],
+"technicalSupport": ["Support name"],
+"performances": ["2027 · Venue · City"]
+```
+
+以上只是维护示例，不会自动加入真实作品。作品 URL 在该作品 `url.de/en` 中管理；共用页面的路由在 `config/routes.json`。不要随意改已公开 URL，避免外部旧链接失效。
+
+独立项目仍使用自己的 HTML 与交互模块。扩展时可设置 `module.css`、`module.js`，文件放在 `src/projects/项目名/`，构建会自动载入。这是新增艺术表达的开发入口，不影响现有作品。
 
 ## 换图片与视频
 
 在 GitHub 的 `assets/项目名/` 上传可公开文件，名称建议小写英文字母、数字、短横线，不用空格。修改作品的 `cover` 和 `hover`。通用封面和 Hover 会自动进入构建产物。其他新增项目素材列入作品 `media` 数组。
 
-Jerusalem 的 `visualVideo` 与 `youtubeUrl` 在 `content/jerusalem.json` 中。其首轮 5 秒起播及后续自然循环逻辑保留在独立模块，日常只换链接，不修改播放代码。
+独立项目的视频统一在 `content/works.json` 对应作品的 `video` 中，保留原来的 `id`，只替换 `url`。Jerusalem 的 `visual-loop` 是本地循环视频，`full-performance` 是完整演出链接；首轮 5 秒起播及后续自然循环保留在独立模块中。其他视频也保留原来的自动播放设置。
 
-现有其他独立项目的视频链接仍在对应 `content/projects/*.html` 中；统一视频字段映射尚未全部完成。
+摄影路径与署名在作品 `photography` 中。原素材不删除、不覆盖；替换时用新文件名。既有 238 个公开素材逐字节保留，现有预览缩略图继续复用。新 PNG 只做无损压缩，解压后的图像数据必须一致，不会自动缩小图片或降低视频质量。报告在 `reports/build-media.json`。如需额外缩略图尺寸或有损压缩，需要另行确认画质。
 
-原素材不删除、不覆盖；替换时使用新文件名。构建当前逐字节复制素材，没有有损压缩。完整的动态引用审核完成前，不实施自动清理。原始摄影署名要和对应作品一起保留。
+`reports/media-inventory.json` 包含全部素材的大小、校验值、静态和已展开动态引用。没有找到直接引用的文件仍保留，不把它们自动视为可删除文件。
 
 ## 顺序、隐藏与重新发布
 
@@ -148,9 +171,9 @@ Jerusalem 的 `visualVideo` 与 `youtubeUrl` 在 `content/jerusalem.json` 中。
 
 每个双语字段包含 `de` 与 `en`。不懂或未确认的翻译不要编写；现有两种语言中原本相同的专业术语和英文项目正文按原样保留。
 
-简介在 `content/site.json` 的 `about.de`、`about.en`，各有三段。联系信息在同一文件的 `contact`。导航在 `navigation`。
+简介在 `content/site.json` 的 `about.de`、`about.en`，可按段落编辑。联系信息在同一文件的 `contact`。导航在 `navigation`。
 
-独立项目 `body.paragraphs` 的语言切换绑定尚未全部实现；当前使用既有英文正文，符合原显示内容，但不能承诺改 de 字段后所有独立模块都会同步显示。
+独立项目正文段落在 `body.paragraphs`，英德字段已绑定语言切换。原来没有德文版本的段落，两种语言保留相同原文。独立页面中的固定艺术标签、特殊卡片结构仍保留在对应 HTML 片段，不自动翻译。
 
 ## 校验与失败恢复
 
@@ -177,6 +200,8 @@ npm run check
 
 重构前完整备份是 `backup/pre-architecture-2026-11-30`，对应 `2deb08d`。在正式迁移发布方式后回滚旧站，不仅要恢复旧代码，还要恢复原 Pages 分支根目录发布设置；这属于正式部署操作，需批准。重构期间线上未改变，无需回滚线上。
 
-## 尚未完成的验收
+## 如何看预览与验收结果
 
-请查看 `reports/ACCEPTANCE.md`。当前不能宣称已经完成全站移动端、双语逐页截图对比，也不能宣称所有旧交互和私人草稿处理已完全验收。
+打开 `reports/visual/index.html`，可以并排看 9 个页面、两种语言、桌面与移动尺寸的 36 组对比（72 张原截图）。完整记录在 `reports/ACCEPTANCE.md`；截图是视口截图，不等于每个动画帧和所有滚动位置已验证。
+
+本地 `npm run check` 成功不代表已经上线。在 GitHub 的 Actions 查看验证工作流是否绿色，可下载 `portfolio-preview` 产物；正式启用部署以后，还需要确认部署任务成功，并在自定义域名刷新核对内容。当前分支不会部署。

@@ -1,22 +1,30 @@
-✔ examples build as published; draft excluded; invalid build preserves previous output (1212.388791ms)
-✔ real content is valid (1.792834ms)
-✔ reject duplicate (0.463666ms)
-✔ reject status (0.276625ms)
-✔ reject date (0.606875ms)
-✔ reject relationship (0.256666ms)
-✔ reject translation (0.2215ms)
-✔ reject asset (0.218ms)
-✔ reject path (0.233417ms)
-✔ Germany winter and summer offset (10.98775ms)
-✔ event stays upcoming until German local day ends (0.833958ms)
-✔ draft excluded and multi-day event retained (0.291709ms)
-✔ real generated entries match and privacy retained (3.430875ms)
-✔ source media remain byte-identical (263.138959ms)
-ℹ tests 14
+✔ examples build as published; draft excluded; invalid build preserves previous output (1558.804375ms)
+✔ real content is valid (3.912042ms)
+✔ reject duplicate (0.543125ms)
+✔ reject status (0.337375ms)
+✔ reject date (0.31575ms)
+✔ reject relationship (0.623208ms)
+✔ reject translation (0.409ms)
+✔ reject asset (0.3425ms)
+✔ reject path (0.32175ms)
+✔ Germany winter and summer offset (41.0405ms)
+✔ event stays upcoming until German local day ends (12.522042ms)
+✔ draft excluded and multi-day event retained (0.874ms)
+✔ real generated entries match and privacy retained (6.41625ms)
+✔ source media remain byte-identical (450.092917ms)
+✔ Markdown extension escapes HTML and supports paragraphs, headings and lists (0.616ms)
+✔ generic supports video and credits without automatic playback (1.483125ms)
+✔ reject time (1.173125ms)
+✔ reject type (0.415333ms)
+✔ reject routeCollision (0.292459ms)
+✔ private filesystem paths cannot become published media (0.6165ms)
+✔ standby reuses original visual class (0.847916ms)
+✔ PNG optimization preserves decompressed image data and source bytes (14341.799541ms)
+ℹ tests 22
 ℹ suites 0
-ℹ pass 14
+ℹ pass 22
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 1251.1395
+ℹ duration_ms 14962.020167
