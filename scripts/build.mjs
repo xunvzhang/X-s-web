@@ -36,6 +36,9 @@ for(const w of publicWorks)for(const file of [...(w.module?.css||[]),...(w.modul
 fs.writeFileSync(staging+'/data.js','window.PORTFOLIO_DATA='+JSON.stringify(published).replaceAll('<','\\u003c')+';');
 fs.writeFileSync(staging+'/index.html',html);
 for(const route of Object.values(published.routes))for(const slug of new Set(Object.values(route))){fs.mkdirSync(staging+'/'+slug,{recursive:true});fs.writeFileSync(staging+'/'+slug+'/index.html',html);}
+const sitemapPaths=new Set(['',...Object.values(published.routes).flatMap(r=>Object.values(r))]);
+fs.writeFileSync(staging+'/robots.txt','User-agent: *\nAllow: /\nSitemap: https://xinyunzhang.de/sitemap.xml\n');
+fs.writeFileSync(staging+'/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[...sitemapPaths].map(slug=>'<url><loc>https://xinyunzhang.de/'+(slug?slug+'/':'')+'</loc></url>').join('')+'</urlset>');
 // Preserve only the previously public asset inventory plus explicitly registered published media.
 const originals=new Set(json('config/public-assets.json'));const assets=new Set(originals);
 const referenceText=[html,JSON.stringify(published),...fs.readdirSync('src/runtime').map(f=>read('src/runtime/'+f)),...publicWorks.flatMap(w=>[...(w.module?.css||[]),...(w.module?.js||[])].map(read))].join('\n');

@@ -1,7 +1,7 @@
 name: Validate portfolio (no deployment)
 on:
   push:
-    branches: [refactor/content-architecture]
+    branches: [refactor/content-architecture, main]
   pull_request:
   workflow_dispatch:
 permissions:

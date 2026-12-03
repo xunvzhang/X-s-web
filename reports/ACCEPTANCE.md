@@ -1,3 +1,5 @@
+> 2026-12-03 更新：用户已批准正式上线及开放 Google 收录。此次启用 `.github/workflows/deploy.yml`；下文“禁止部署／未批准上线／保留 noindex”均为此前验收阶段的历史记录。今后 main 提交通过构建与测试后自动部署，收录设置为 index, follow，并生成 robots.txt 与 sitemap.xml。
+
 # 本地验收记录（未批准上线）
 
 日期：2026-12-01。原版基线：`2deb08d`；工作分支：`refactor/content-architecture`。未合并 main，未改 Pages 发布来源，未部署。
