@@ -1,11 +1,14 @@
+// Accept old shared links, then keep language preference outside the address.
+function preferredLanguage(){const u=new URL(location.href);const old=u.searchParams.get('lang');let saved='';try{saved=localStorage.getItem('portfolio-language')||'';}catch{}const slug=u.pathname.replace(/^\/|\/$/g,'');const route=Object.values(window.PORTFOLIO_DATA.routes).find(r=>r.de!==r.en&&(r.de===slug||r.en===slug));const selected=['de','en'].includes(old)?old:route?(route.en===slug?'en':'de'):saved==='en'?'en':'de';try{localStorage.setItem('portfolio-language',selected);}catch{}if(u.searchParams.has('lang')){u.searchParams.delete('lang');history.replaceState(null,'',u.pathname+u.search+u.hash);}return selected;}
+const selectedLanguage=preferredLanguage();
 const pagePaths=Object.fromEntries(Object.entries(window.PORTFOLIO_DATA.routes).map(([id,r])=>[id,r.de]));
 function routeFromPath(){const slug=location.pathname.replace(/^\/|\/$/g,'');return Object.keys(window.PORTFOLIO_DATA.routes).find(id=>Object.values(window.PORTFOLIO_DATA.routes[id]).includes(slug))||'work'}
-function routeUrl(id){const lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'de';return '/'+window.PORTFOLIO_DATA.routes[id][lang]+'/'+location.search}
+function routeUrl(id){const lang=selectedLanguage;return '/'+window.PORTFOLIO_DATA.routes[id][lang]+'/'+location.search}
 const $=s=>document.querySelector(s),reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const loader=$('.site-loader'),loaderStarted=performance.now();let loaderHidden=false;
 function hideLoader(){if(loaderHidden)return;loaderHidden=true;const wait=Math.max(0,620-(performance.now()-loaderStarted));setTimeout(()=>{loader?.classList.add('is-ready');setTimeout(()=>loader?.remove(),480)},wait)}
 if(document.readyState==='complete')hideLoader();else addEventListener('load',hideLoader,{once:true});setTimeout(hideLoader,1300);
-let currentLang=new URLSearchParams(location.search).get('lang')==='en'?'en':'de';
+let currentLang=selectedLanguage;
 const workView=$('#work-view'),about=$('#about'),imprint=$('#imprint'),overlapPage=$('#overlap'),mooPage=$('#moo'),signature=$('.signature'),menu=$('#site-menu'),menuButton=$('.menu-toggle'),progress=$('.reading-progress'),seek=$('#page-progress');let aboutMode=false,pageMode='work',pendingTarget=null;
 function updateState(){
   let current=pageMode;

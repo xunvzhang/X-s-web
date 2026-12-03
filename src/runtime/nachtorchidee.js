@@ -4,7 +4,7 @@
   const film = page.querySelector('.nacht-video iframe');
   function syncFilm() {
     if (page.hidden) film.removeAttribute('src');
-    else if (!film.getAttribute('src')) film.src = film.dataset.src;
+    else if (!film.getAttribute('src')) {const match=film.dataset.src.match(/(?:youtu\.be\/|[?&]v=|\/embed\/)([\w-]{11})/);film.src=match?'https://www.youtube-nocookie.com/embed/'+match[1]+'?autoplay=0':film.dataset.src;}
   }
   new MutationObserver(syncFilm).observe(page, {attributes:true, attributeFilter:['hidden']});
   syncFilm();

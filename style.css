@@ -746,7 +746,7 @@ footer{display:grid;grid-template-columns:1fr auto auto;align-items:end;gap:20px
 .moo-credits h3{font-size:12px;font-weight:600;letter-spacing:.06em;margin:0 0 16px}
 .moo-credits p{font-size:14px;line-height:1.7;margin:0}
 @media(max-width:650px){.moo-about{padding:30px 7vw 65px}.moo-about-copy{font-size:14px}.moo-credits{grid-template-columns:1fr;gap:30px;margin-top:36px}}
-.moo-collage{position:relative;height:130vw;margin:0 calc(-1 * var(--moo-gutter));background:#aaa;overflow:hidden}
+.moo-collage{position:relative;height:130vw;margin:0 calc(-1 * var(--moo-gutter));background:transparent;overflow:hidden}
 .moo-collage img{position:absolute;display:block;height:auto;max-width:none;border:0}
 .moo-collage .collage-a{left:0;top:12vw;width:31%}
 .moo-collage .collage-b{left:37%;top:3vw;width:16%}
@@ -891,3 +891,6 @@ body:is(.overlap-view,.post-view,.jerusalem-view)>footer{background-color:rgb(8 
 @media(forced-colors:active){
  .signature>span,#jerusalem-title,#overlap-title,#post-title,#nacht-title,.activities .section-top h2{background:none;color:CanvasText;-webkit-text-fill-color:CanvasText}
 }
+
+/* Continue the physical collection surface through the collage. */
+body.moo-view .moo-collage{background-color:rgba(var(--physical-gray,0),var(--physical-gray,0),var(--physical-gray,0),.88);background-image:var(--dark-scanlines);background-attachment:fixed}

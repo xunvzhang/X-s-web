@@ -46,3 +46,9 @@
 原版：先 `node scripts/baseline.mjs`，再 `SITE_DIR=.baseline PORT=8895 npm run preview`。
 
 按相同语言、视口和滚动位置比较 portfolio、termine/events、xinyun-zhang、kontakt/contact、ein-traum-von-jerusalem、overlap、post-symphonic-poem、moo、nachtorchidee。批准之前保持本地预览，不上线。
+
+## 2026-12-03 人工验收反馈修订
+
+用户确认日期排序。已替换开放日链接（新地址 HTTP 200），活动改为同组 details 单项展开；Moo 拼贴沿用 physical-stage 的动态背景颜色、透明度及扫描线。Nachtorchidee 使用用户给出的短链接，运行时转换为嵌入地址并明确 Referrer Policy；视频 ID 未变，尚不能保证外部播放限制解除。
+
+语言地址取消 lang 参数，浏览器保存选择；兼容旧链接并清除参数。首次默认德语，独立英语路径 events/contact 仍识别为英语。此前截图与语言 URL 测试记录为修订前基线，此次反馈需重新人工查看。

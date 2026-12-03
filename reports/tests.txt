@@ -1,25 +1,25 @@
-✔ examples build as published; draft excluded; invalid build preserves previous output (1625.532375ms)
-✔ real content is valid (2.679125ms)
-✔ reject duplicate (0.469792ms)
-✔ reject status (0.483458ms)
-✔ reject date (0.366042ms)
-✔ reject relationship (0.314084ms)
-✔ reject translation (0.334542ms)
-✔ reject asset (0.317708ms)
-✔ reject path (0.282083ms)
-✔ Germany winter and summer offset (30.028083ms)
-✔ event stays upcoming until German local day ends (6.723208ms)
-✔ draft excluded and multi-day event retained (0.524125ms)
-✔ real generated entries match and privacy retained (2.0445ms)
-✔ source media remain byte-identical (312.036625ms)
-✔ Markdown extension escapes HTML and supports paragraphs, headings and lists (1.875083ms)
-✔ generic supports video and credits without automatic playback (0.226167ms)
-✔ reject time (4.408125ms)
-✔ reject type (0.528042ms)
-✔ reject routeCollision (0.289875ms)
-✔ private filesystem paths cannot become published media (0.377208ms)
-✔ standby reuses original visual class (0.099083ms)
-✔ PNG optimization preserves decompressed image data and source bytes (13946.659625ms)
+✔ examples build as published; draft excluded; invalid build preserves previous output (1505.09775ms)
+✔ real content is valid (4.285542ms)
+✔ reject duplicate (0.660042ms)
+✔ reject status (0.42625ms)
+✔ reject date (0.388083ms)
+✔ reject relationship (0.385292ms)
+✔ reject translation (0.396917ms)
+✔ reject asset (0.392917ms)
+✔ reject path (0.396625ms)
+✔ Germany winter and summer offset (15.291917ms)
+✔ event stays upcoming until German local day ends (1.432292ms)
+✔ draft excluded and multi-day event retained (0.531416ms)
+✔ real generated entries match and privacy retained (4.816916ms)
+✔ source media remain byte-identical (241.35925ms)
+✔ Markdown extension escapes HTML and supports paragraphs, headings and lists (0.706625ms)
+✔ generic supports video and credits without automatic playback (0.286625ms)
+✔ reject time (0.817125ms)
+✔ reject type (0.458458ms)
+✔ reject routeCollision (0.374042ms)
+✔ private filesystem paths cannot become published media (0.480875ms)
+✔ standby reuses original visual class (0.196917ms)
+✔ PNG optimization preserves decompressed image data and source bytes (19696.926333ms)
 ℹ tests 22
 ℹ suites 0
 ℹ pass 22
@@ -27,4 +27,4 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 14368.784708
+ℹ duration_ms 20045.109875

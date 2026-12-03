@@ -1,6 +1,6 @@
 (() => {
  const data=window.PORTFOLIO_DATA;
- const lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'de';
+ const lang=selectedLanguage;
  const tr=value=>typeof value==='string'?value:value[lang];
  const put=(selector,value)=>document.querySelectorAll(selector).forEach(e=>e.textContent=tr(value));
  document.documentElement.lang=lang;
@@ -19,9 +19,9 @@
  document.querySelectorAll('.project-preview').forEach(card=>{const w=data.works.find(w=>w.id===card.dataset.workId);if(w){put.call(null,`[data-work-id="${w.id}"] .project-category`,w.category);}});
  document.querySelectorAll('.language-switch [data-lang]').forEach(link=>{
   link.setAttribute('aria-current',String(link.dataset.lang===lang));
-  const destination=()=>{const u=new URL(location.href);u.searchParams.set('lang',link.dataset.lang);const id=routeFromPath();u.pathname='/'+data.routes[id][link.dataset.lang]+'/';return u;};
+  const destination=()=>{const u=new URL(location.href);u.searchParams.delete('lang');const id=routeFromPath();u.pathname='/'+data.routes[id][link.dataset.lang]+'/';return u;};
   link.href=destination().href;
-  link.addEventListener('click',e=>{e.preventDefault();sessionStorage.setItem('language-scroll',JSON.stringify({route:routeFromPath(),y:scrollY}));location.assign(destination());});
+  link.addEventListener('click',e=>{e.preventDefault();try{localStorage.setItem('portfolio-language',link.dataset.lang);}catch{}sessionStorage.setItem('language-scroll',JSON.stringify({route:routeFromPath(),y:scrollY}));location.assign(destination());});
  });
  addEventListener('load',()=>{try{const raw=sessionStorage.getItem('language-scroll');sessionStorage.removeItem('language-scroll');const saved=JSON.parse(raw);if(saved?.route===routeFromPath())requestAnimationFrame(()=>requestAnimationFrame(()=>scrollTo({top:saved.y,behavior:'instant'})));}catch{}});
 })();
