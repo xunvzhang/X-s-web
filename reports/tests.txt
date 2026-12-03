@@ -1,1 +1,30 @@
 ✔ examples build as published; draft excluded; invalid build preserves previous output (2198.484167ms)
+✔ real content is valid (10.564917ms)
+✔ reject duplicate (0.719541ms)
+✔ reject status (0.426709ms)
+✔ reject date (0.39175ms)
+✔ reject relationship (0.401584ms)
+✔ reject translation (0.437875ms)
+✔ reject asset (0.423625ms)
+✔ reject path (0.383666ms)
+✔ Germany winter and summer offset (15.30925ms)
+✔ event stays upcoming until German local day ends (1.338625ms)
+✔ draft excluded and multi-day event retained (0.506417ms)
+✔ real generated entries match and privacy retained (4.392541ms)
+✔ source media remain byte-identical (743.602333ms)
+✔ Markdown extension escapes HTML and supports paragraphs, headings and lists (1.213459ms)
+✔ generic supports video and credits without automatic playback (0.289834ms)
+✔ reject time (2.131ms)
+✔ reject type (1.684375ms)
+✔ reject routeCollision (1.346958ms)
+✔ private filesystem paths cannot become published media (1.236042ms)
+✔ standby reuses original visual class (0.476833ms)
+✔ PNG optimization preserves decompressed image data and source bytes (19714.517208ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 20576.039542
