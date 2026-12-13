@@ -4,7 +4,7 @@
   const stage = page.querySelector('.poem-stage');
   const title = page.querySelector('#post-title');
   const buttons = [...stage.querySelectorAll('button')];
-  const files = window.PORTFOLIO_DATA.works.find(w => w.id === page.id).media;
+  const {media: files, imageVariants = {}} = window.PORTFOLIO_DATA.works.find(w => w.id === page.id);
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let active, frame, last, flight;
   const clamp = t => Math.max(0, Math.min(1, t));
@@ -21,12 +21,38 @@
     active = flight = null;
   }
 
+  function prepareImages() {
+    buttons.forEach((button, i) => {
+      const img = button.querySelector('img');
+      if (img.hasAttribute('src')) return;
+      const original = files[i];
+      const variants = Object.entries(imageVariants[original] || {});
+      // Reserve the layout, but never paint partially decoded scan rows.
+      img.style.visibility = 'hidden';
+      img.onload = async () => {
+        try { await img.decode(); } catch { /* A resize may change currentSrc. */ }
+        if (img.complete && img.naturalWidth) img.style.visibility = '';
+      };
+      img.onerror = () => {
+        img.onerror = null;
+        img.removeAttribute('srcset');
+        img.src = original;
+      };
+      if (variants.length) {
+        img.sizes = '(max-aspect-ratio: 4/5) 33vw, 30vw';
+        img.srcset = variants.map(([width, url]) => url + ' ' + width + 'w').join(', ');
+      }
+      img.src = original;
+    });
+  }
+
+  const card = document.querySelector('[data-work-id="post-symphonic"]');
+  for (const event of ['pointerenter', 'focusin', 'pointerdown']) {
+    card?.addEventListener(event, prepareImages, {once:true, passive:true});
+  }
   function sync() {
     if (page.hidden) return reset();
-    buttons.forEach((b, i) => {
-      const img = b.querySelector('img');
-      if (!img.hasAttribute('src')) img.src = files[i];
-    });
+    prepareImages();
   }
 
   // The unperturbed surface is the full image. Only moving cells are

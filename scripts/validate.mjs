@@ -34,6 +34,13 @@ export function validateMedia(d){
  for(const w of d.works){
   if(!['generic','independent'].includes(w.template))throw Error(w.id+': unsupported template');
   for(const file of w.media||[])local(file);
+  for(const [source, sizes] of Object.entries(w.imageVariants || {})){
+    if(!w.media?.includes(source))throw Error(w.id+': unknown image '+source);
+    for(const [width, file] of Object.entries(sizes)){
+      if(!/^[1-9]\d*$/.test(width))throw Error(w.id+': invalid image width');
+      local(file);
+    }
+  }
   for(const file of [...(w.module?.css||[]),...(w.module?.js||[])]){if(!/^src\/projects\/[^?#]+\.(css|js)$/.test(file))throw Error('Project modules must be under src/projects: '+file);local(file,true);}
   for(const photo of w.photography||[])if(photo.file)local(photo.file);
   const videoIds=new Set();for(const video of w.video||[]){if(videoIds.has(video.id))throw Error(w.id+': duplicate video id');videoIds.add(video.id);if(!video.id||!video.url)throw Error(w.id+': video requires id and url');if(!/^https?:\/\//.test(video.url))local(video.url);}

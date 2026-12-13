@@ -1434,15 +1434,69 @@
     "policy": "lossless-only"
   },
   {
+    "path": "assets/post-symphonic/camel-384.webp",
+    "sourceBytes": 123348,
+    "outputBytes": 123348,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/post-symphonic/camel-640.webp",
+    "sourceBytes": 323804,
+    "outputBytes": 323804,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/post-symphonic/camel-1024.webp",
+    "sourceBytes": 760028,
+    "outputBytes": 760028,
+    "policy": "lossless-only"
+  },
+  {
     "path": "assets/post-symphonic/lion2.png",
     "sourceBytes": 4947774,
     "outputBytes": 4584256,
     "policy": "lossless-only"
   },
   {
+    "path": "assets/post-symphonic/lion2-384.webp",
+    "sourceBytes": 106408,
+    "outputBytes": 106408,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/post-symphonic/lion2-640.webp",
+    "sourceBytes": 293292,
+    "outputBytes": 293292,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/post-symphonic/lion2-1024.webp",
+    "sourceBytes": 679726,
+    "outputBytes": 679726,
+    "policy": "lossless-only"
+  },
+  {
     "path": "assets/post-symphonic/child.png",
     "sourceBytes": 3525145,
     "outputBytes": 3363490,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/post-symphonic/child-384.webp",
+    "sourceBytes": 64076,
+    "outputBytes": 64076,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/post-symphonic/child-640.webp",
+    "sourceBytes": 178322,
+    "outputBytes": 178322,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/post-symphonic/child-1024.webp",
+    "sourceBytes": 455578,
+    "outputBytes": 455578,
     "policy": "lossless-only"
   }
 ]

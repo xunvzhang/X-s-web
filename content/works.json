@@ -249,6 +249,23 @@
         "src/projects/post-symphonic/particles.js"
       ]
     },
+    "imageVariants": {
+      "assets/post-symphonic/camel.png": {
+        "384": "assets/post-symphonic/camel-384.webp",
+        "640": "assets/post-symphonic/camel-640.webp",
+        "1024": "assets/post-symphonic/camel-1024.webp"
+      },
+      "assets/post-symphonic/lion2.png": {
+        "384": "assets/post-symphonic/lion2-384.webp",
+        "640": "assets/post-symphonic/lion2-640.webp",
+        "1024": "assets/post-symphonic/lion2-1024.webp"
+      },
+      "assets/post-symphonic/child.png": {
+        "384": "assets/post-symphonic/child-384.webp",
+        "640": "assets/post-symphonic/child-640.webp",
+        "1024": "assets/post-symphonic/child-1024.webp"
+      }
+    },
     "media": [
       "assets/post-symphonic/camel.png",
       "assets/post-symphonic/lion2.png",

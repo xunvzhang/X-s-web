@@ -17,8 +17,8 @@
 | [Ein Traum von Jerusalem](works.json#L3) | `description` 是页面加载后显示的介绍。下方 `paragraphs` 最后三段是初始页面的同一份文字，修改时两处保持一致。 |
 | [Overlap](works.json#L111) | `body` → `paragraphs`，依次为介绍、演出记录和技术支持 |
 | [Post-Symphonic Poem](works.json#L198) | `body` → `paragraphs`，视频下方的两段介绍 |
-| [Moo(?)](works.json#L259) | `body` → `paragraphs`，介绍与团队署名。互动卡片另见 [卡片文字](https://github.com/xunvzhang/X-s-web/edit/main/content/moo-copy.json) 和 [系列与追溯档案](https://github.com/xunvzhang/X-s-web/edit/main/content/moo-families.json)。 |
-| [Nachtorchidee](works.json#L326) | `body` → `paragraphs`，目前只有摄影占位文字 |
+| [Moo(?)](works.json#L276) | `body` → `paragraphs`，介绍与团队署名。互动卡片另见 [卡片文字](https://github.com/xunvzhang/X-s-web/edit/main/content/moo-copy.json) 和 [系列与追溯档案](https://github.com/xunvzhang/X-s-web/edit/main/content/moo-families.json)。 |
+| [Nachtorchidee](works.json#L343) | `body` → `paragraphs`，目前只有摄影占位文字 |
 
 部分固定小标题和图注仍在 [projects](projects/) 里的同名文件，例如 Overlap 的照片日期和 Post-Symphonic Poem 的 Camel、Lion、Child。只改标签之间的文字，保留双花括号里的占位符。
 
