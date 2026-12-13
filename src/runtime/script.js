@@ -31,7 +31,7 @@ document.querySelectorAll('.language-switch button').forEach(button=>button.oncl
 // Vertical scrolling drives the horizontal reel while the white field drifts through project tints.
 function collectionAtmosphere(){const work=$('#work'),intro=$('.work-intro'),track=$('.project-grid');if(pageMode==='about'||pageMode==='imprint'||pageMode==='overlap'||pageMode==='moo'){document.body.style.setProperty('--background',pageMode==='overlap'?'#030307':pageMode==='imprint'?'#dceff3':pageMode==='moo'?'#f6f5f1':'#fafaf7');document.body.style.setProperty('--ink',pageMode==='overlap'?'#e9f8ff':'#111310');document.documentElement.style.setProperty('--scanline',pageMode==='overlap'?'#71dfff0c':'#68705a12');return}const distance=Math.max(innerWidth*1.15,track.scrollWidth-innerWidth+innerWidth*.22);work.style.setProperty('--track-distance',distance+'px');const stageTop=work.offsetTop+parseFloat(getComputedStyle(work).paddingTop)+intro.offsetHeight;const p=Math.max(0,Math.min(1,(scrollY-stageTop)/Math.max(1,distance)));track.style.setProperty('--track-x',(-distance*p)+'px');const tones=[[250,250,247],[246,249,249],[237,246,247],[225,240,243],[211,233,238],[224,242,245]],scaled=p*(tones.length-1),i=Math.min(tones.length-2,Math.floor(scaled));let t=scaled-i;t=t*t*(3-2*t);const bg=tones[i].map((v,j)=>Math.round(v+(tones[i+1][j]-v)*t));document.body.style.setProperty('--background',`rgb(${bg})`);document.body.style.setProperty('--ink','#111310');document.documentElement.style.setProperty('--scanline',p>.56?'#ffffff80':'#68705a12')}
 let atmosphereFrame=false;function requestAtmosphere(){if(atmosphereFrame)return;atmosphereFrame=true;requestAnimationFrame(()=>{collectionAtmosphere();atmosphereFrame=false})}addEventListener('scroll',requestAtmosphere,{passive:true});addEventListener('resize',requestAtmosphere);addEventListener('popstate',requestAtmosphere);document.addEventListener('click',requestAtmosphere);document.fonts.ready.then(requestAtmosphere);requestAtmosphere();
-// Background-only scanlines. One renderer, two existing section palettes.
+// Background-only scanlines. Share the pointer field across the home and project backgrounds.
 (() => {
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const fine = matchMedia('(pointer: fine)');
@@ -45,6 +45,43 @@ let atmosphereFrame=false;function requestAtmosphere(){if(atmosphereFrame)return
   });
   if (sections.some(item => !item.ctx)) return;
   document.body.classList.add('interactive-lines-ready');
+  // Keep the original fixed gradients at rest. Only visible dark surfaces
+  // need a drawing buffer while the field is moving.
+  const surfaces = document.querySelectorAll(
+    '.post-page,.overlap-page,.jerusalem-page,.nacht-page,.moo-subject-pattern,' +
+    '.moo-physical,.moo-physical-stage,.moo-collage,.moo-detail,body>footer'
+  );
+  const layers = new Map();
+  function projectLayers(moving) {
+    const visible = [];
+    for (const section of surfaces) {
+      const rect = moving && section.getBoundingClientRect();
+      let layer = layers.get(section);
+      if (!rect || !rect.width || rect.bottom <= 0 || rect.top >= innerHeight ||
+          !getComputedStyle(section).getPropertyValue('--project-lines').trim()) {
+        if (layer) {
+          section.classList.remove('moving-lines');
+          layer.canvas.remove();
+          layer.canvas.width = 0;
+          layers.delete(section);
+        }
+        continue;
+      }
+      if (!layer) {
+        const canvas = document.createElement('canvas');
+        const ctx = canvas.getContext('2d');
+        if (!ctx) continue;
+        canvas.className = 'interactive-scanlines';
+        canvas.setAttribute('aria-hidden', 'true');
+        section.append(canvas);
+        section.classList.add('moving-lines');
+        layer = {section, canvas, ctx, dark:true};
+        layers.set(section, layer);
+      }
+      visible.push(layer);
+    }
+    return visible;
+  }
   let frame = 0, lastTime = 0, lastPointer = null, lastScroll = scrollY;
   let field = {x: innerWidth / 2, y: innerHeight / 2, strength: 0, phase: 0};
   function requestDraw() { if (!frame) frame = requestAnimationFrame(draw); }
@@ -56,27 +93,28 @@ let atmosphereFrame=false;function requestAtmosphere(){if(atmosphereFrame)return
     if (motion.matches || !fine.matches || document.hidden) field.strength = 0;
     field.phase += dt * .002;
     const active = !document.getElementById('work-view').hidden;
-    for (const {section, canvas, ctx} of sections) {
-      if (!active) continue;
+    const projects = projectLayers(!active && field.strength > .015);
+    for (const {section, canvas, ctx, dark} of active ? sections : projects) {
       const rect = section.getBoundingClientRect();
       const top = Math.max(0, rect.top), bottom = Math.min(innerHeight, rect.bottom);
       if (bottom <= top) continue;
-      const width = Math.ceil(rect.width), height = Math.ceil(bottom - top);
+      const width = dark ? section.clientWidth : Math.ceil(rect.width), height = Math.ceil(bottom - top);
       const dpr = Math.min(devicePixelRatio || 1, 2);
       if (canvas.width !== Math.round(width*dpr) || canvas.height !== Math.round(height*dpr)) {
         canvas.width = Math.round(width*dpr); canvas.height = Math.round(height*dpr);
       }
-      canvas.style.top = `${top - rect.top}px`;
+      canvas.style.top = `${top - rect.top + section.scrollTop - section.clientTop}px`;
       canvas.style.width = `${width}px`; canvas.style.height = `${height}px`;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, width, height);
       // Match the former 7px gradient spacing and its .28 opacity.
       const color = getComputedStyle(document.documentElement).getPropertyValue('--scanline').trim() || '#68705a12';
-      ctx.strokeStyle = color; ctx.globalAlpha = section.id === 'work' ? .28 * .93 + (1 - .28 * .93) * .14 : .28; ctx.lineWidth = 1;
+      ctx.strokeStyle = dark ? '#fff' : color;
+      ctx.globalAlpha = dark ? .035 : section.id === 'work' ? .28 * .93 + (1 - .28 * .93) * .14 : .28; ctx.lineWidth = 1;
       ctx.beginPath();
       for (let y = -7; y < height + 7; y += 7) {
         const screenY = y + top;
-        const base = y + ((innerHeight - top) % 7) + .5;
+        const base = y + ((innerHeight - top) % 7) + (dark ? -.5 : .5);
         const row = Math.round((base + top) / 7);
         const wavelength = 48 + 14 * Math.sin(row * .73);
         const rowPhase = row * 1.37;
@@ -93,7 +131,7 @@ let atmosphereFrame=false;function requestAtmosphere(){if(atmosphereFrame)return
       }
       ctx.stroke();
     }
-    if (active && field.strength > .015) requestDraw();
+    if ((active || projects.length) && field.strength > .015) requestDraw();
     else {field.strength = 0; lastTime = 0;}
   }
   addEventListener('pointermove', event => {
@@ -112,6 +150,12 @@ let atmosphereFrame=false;function requestAtmosphere(){if(atmosphereFrame)return
     lastScroll = scrollY; requestDraw();
   }, {passive: true});
   addEventListener('resize', requestDraw);
+  const detail = document.querySelector('.moo-detail');
+  if (detail) {
+    detail.addEventListener('scroll', requestDraw, {passive:true});
+    new MutationObserver(requestDraw).observe(detail, {attributes:true, attributeFilter:['open','data-trace']});
+  }
+  new MutationObserver(requestDraw).observe(document.body, {attributes:true, attributeFilter:['class']});
   document.addEventListener('visibilitychange', () => {lastPointer = null; field.strength = 0; requestDraw();});
   motion.addEventListener('change', requestDraw);
   new MutationObserver(requestDraw).observe(document.getElementById('work-view'), {attributes:true, attributeFilter:['hidden']});
