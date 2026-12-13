@@ -1,3 +1,4 @@
+import {searchPages,renderEntry} from './search.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {validate,validateMedia} from './validate.mjs';
@@ -17,15 +18,15 @@ const card=w=>{
  s=s.replace(/aria-label="[^"]*"/,`aria-label="View ${esc(w.title)}"`);
  s=s.replace('class="project-preview"',`class="project-preview" data-work-id="${w.id}"`);
  for(const key of ['title','category','cover','hover'])s=s.replaceAll('{{'+key+'}}',esc(key==='category'?w.category.en:w[key]));
- return s;
+ return s.replace('<button class="project-preview"', '<a class="project-preview"').replace('</button>','</a>');
 };
 let html=read('src/templates/index.html').replace('{{WORK_CARDS}}',publicWorks.filter(w=>w.status==='published').sort((a,b)=>a.order-b.order).map(card).join('\n'));
 html=html.replace('{{ABOUT_PARAGRAPHS}}',d.site.about.en.map(p=>'<p>'+esc(p)+'</p>').join('\n'));
 html=html.replace('{{CONTACT_SECTIONS}}',d.site.contact.sections.map((row,i)=>'<section><h2>'+esc(row.heading.en)+'</h2><p>'+(i===0?'<a href="mailto:'+esc(d.site.contact.email)+'">'+esc(d.site.contact.email)+'</a><br>':'')+esc(row.text.en)+'</p></section>').join('\n'));
 for(const w of d.works){let section='';if(w.status!=='draft')section=w.template==='independent'?read(w.body.file).replaceAll('{{TITLE}}',esc(w.title.toUpperCase())).replace(/\{\{VIDEO:([^}]+)\}\}/g,(_,id)=>esc(w.video.find(v=>v.id===id).url)).replace(/\{\{PHOTO:(\d+):(file|credit)\}\}/g,(_,i,key)=>esc(w.photography[i][key])).replace(/\{\{BODY:(\d+)\}\}/g,(_,i)=>w.body.paragraphs[i].en).replace(/<p(?=\s|>)([^>]*)>([\s\S]*?)<\/p>/g,(()=>{let i=0;return (_,attrs,body)=>'<p'+attrs+' data-body-work="'+w.id+'" data-body-index="'+(i++)+'">'+body+'</p>';})()):renderGeneric(w);html=html.replace('{{PROJECT:'+w.id+'}}',section);if(section&&!read('src/templates/index.html').includes('{{PROJECT:'+w.id+'}}'))html=html.replace('</main>',section+'\n</main>');}
-html=html.replace('<script src="script.js', '<script src="data.js"></script>\n<script src="script.js');
+html=html.replace('<script src="script.js', '<script src="data.js?v=20261213routes"></script>\n<script src="script.js');
 for(const w of publicWorks){for(const css of w.module?.css||[])html=html.replace('</head>',`<link rel="stylesheet" href="${esc(css)}"></head>`);for(const js of w.module?.js||[])html=html.replace('</body>',`<script src="${esc(js)}"></script></body>`);}
-html=html.replace('</body>','<script src="content-runtime.js"></script>\n<script type="module" src="events.mjs"></script>\n</body>');
+html=html.replace('</body>','<script src="content-runtime.js?v=20261213routes"></script>\n<script type="module" src="events.mjs"></script>\n</body>');
 if(/\{\{/.test(html))throw Error('Unresolved template token');
 const projectModules={'moo.js':'moo','jerusalem.js':'ein-traum','nachtorchidee.js':'nachtorchidee'};
 for(const [file,id] of Object.entries(projectModules))if(!publicWorks.some(w=>w.id===id))html=html.replace(new RegExp('<script src="'+file+'[^"]*">[\\s\\S]*?<\/script>','g'),'');
@@ -33,10 +34,18 @@ const staging='_site-next';fs.rmSync(staging,{recursive:true,force:true});fs.mkd
 for(const file of ['style.css','jerusalem.css','nachtorchidee.css','CNAME','.nojekyll'])fs.copyFileSync(file,path.join(staging,file));
 for(const file of fs.readdirSync('src/runtime').filter(f=>!projectModules[f]||publicWorks.some(w=>w.id===projectModules[f])))fs.copyFileSync('src/runtime/'+file,path.join(staging,file));
 for(const w of publicWorks)for(const file of [...(w.module?.css||[]),...(w.module?.js||[])]){fs.mkdirSync(path.dirname(staging+'/'+file),{recursive:true});fs.copyFileSync(file,staging+'/'+file);}
+published.search=searchPages(published,'https://'+read('CNAME').trim());
 fs.writeFileSync(staging+'/data.js','window.PORTFOLIO_DATA='+JSON.stringify(published).replaceAll('<','\\u003c')+';');
-fs.writeFileSync(staging+'/index.html',html);
-for(const route of Object.values(published.routes))for(const slug of new Set(Object.values(route))){fs.mkdirSync(staging+'/'+slug,{recursive:true});fs.writeFileSync(staging+'/'+slug+'/index.html',html);}
-const sitemapPaths=new Set(['',...Object.values(published.routes).flatMap(r=>Object.values(r))]);
+const entry=(id,lang)=>renderEntry(html,published,id,lang,esc);
+fs.writeFileSync(staging+'/index.html',entry('work','de'));
+const sitemapPaths=new Set(['']);
+for(const [id,route] of Object.entries(published.routes)){
+ for(const slug of new Set(Object.values(route))){
+  fs.mkdirSync(staging+'/'+slug,{recursive:true});
+  fs.writeFileSync(staging+'/'+slug+'/index.html',entry(id,slug===route.de?'de':'en'));
+  if(id!=='work')sitemapPaths.add(slug);
+ }
+}
 fs.writeFileSync(staging+'/robots.txt','User-agent: *\nAllow: /\nSitemap: https://xinyunzhang.de/sitemap.xml\n');
 fs.writeFileSync(staging+'/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[...sitemapPaths].map(slug=>'<url><loc>https://xinyunzhang.de/'+(slug?slug+'/':'')+'</loc></url>').join('')+'</urlset>');
 // Preserve only the previously public asset inventory plus explicitly registered published media.

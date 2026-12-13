@@ -6,7 +6,29 @@ for(const [name,change] of Object.entries({duplicate:d=>d.works.push(d.works[0])
 test('Germany winter and summer offset',()=>{assert.equal(berlinClock(new Date('2026-12-19T18:00Z')),'2026-12-19T19:00');assert.equal(berlinClock(new Date('2026-07-01T18:00Z')),'2026-07-01T20:00');});
 test('event stays upcoming until German local day ends',()=>{const e=data().events;assert.equal(partitionEvents(e,new Date('2026-12-19T22:58Z')).upcoming.length,1);assert.equal(partitionEvents(e,new Date('2026-12-19T23:00Z')).upcoming.length,0);});
 test('draft excluded and multi-day event retained',()=>{const e={...data().events[0],startDate:'2026-03-28',endDate:'2026-03-30'};assert.equal(partitionEvents([e],new Date('2026-03-29T12:00Z')).upcoming.length,1);assert.equal(partitionEvents([{...e,status:'draft'}]).upcoming.length,0);});
-test('real generated entries match and privacy retained',()=>{const html=fs.readFileSync('_site/index.html','utf8');assert.match(html,/index, follow/);for(const route of Object.values(data().routes))for(const slug of Object.values(route))assert.equal(fs.readFileSync('_site/'+slug+'/index.html','utf8'),html);assert.equal(fs.readFileSync('_site/CNAME','utf8').trim(),'xinyunzhang.de');assert(!html.includes('{{'));});
+test('public entry points expose their own metadata, content and crawlable links',()=>{
+ const home=fs.readFileSync('_site/index.html','utf8');
+ const sitemap=fs.readFileSync('_site/sitemap.xml','utf8');
+ assert.equal(fs.readFileSync('_site/CNAME','utf8').trim(),'xinyunzhang.de');
+ const d=data();
+ const routes={...d.routes,...Object.fromEntries(d.works.filter(w=>w.status!=='draft').map(w=>[w.id,w.url]))};
+ for(const [id,route] of Object.entries(routes)){
+  for(const slug of new Set(Object.values(route))){
+   const html=fs.readFileSync('_site/'+slug+'/index.html','utf8');
+   const url='https://xinyunzhang.de/'+(id==='work'?'':slug+'/');
+   assert(html.includes('<link rel="canonical" href="'+url+'">'));
+   assert(sitemap.includes('<loc>'+url+'</loc>'));
+   assert.match(html,/index, follow/);
+   assert(!html.includes('{{')&&!html.includes('undefined —'));
+   if(id==='about'||d.works.some(w=>w.id===id&&w.status==='published')){
+    assert(home.includes('href="/'+slug+'/"')||slug!==route.de);
+    assert(!html.split('<section id="'+id+'"')[1].split('>')[0].includes('hidden'));
+   }
+  }
+ }
+ assert(!sitemap.includes('/portfolio/'));
+ assert.match(fs.readFileSync('_site/xinyun-zhang/index.html','utf8'),/ProfilePage/);
+});
 test('source media remain byte-identical',()=>{for(const p of read('config/public-assets.json'))assert(fs.readFileSync(p).equals(fs.readFileSync('_site/'+p)),p);});
 import {renderGeneric,renderMarkdown} from '../scripts/render.mjs';
 test('Markdown extension escapes HTML and supports paragraphs, headings and lists',()=>{assert.match(renderMarkdown('## Test\n\n- One\n- Two'),/<h3>Test<\/h3>/);assert.match(renderMarkdown('<script>bad</script>'),/&lt;script&gt;/);});
