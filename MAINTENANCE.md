@@ -1,8 +1,6 @@
-> 2026-12-03 更新：用户已批准正式上线及开放 Google 收录。此次启用 `.github/workflows/deploy.yml`；下文“禁止部署／未批准上线／保留 noindex”均为此前验收阶段的历史记录。今后 main 提交通过构建与测试后自动部署，收录设置为 index, follow，并生成 robots.txt 与 sitemap.xml。
+# 网站维护
 
-# 网站维护说明（重构分支预览版）
-
-> 当前不是正式发布版本。工作分支为 `refactor/content-architecture`，线上仍为 main。已提供逐页截图与本地预览，等待人工视觉验收；不要合并或修改 Pages 设置。
+[按页面查找和编辑文字](content/README.md)
 
 ## 日常要编辑什么
 
@@ -56,9 +54,9 @@ SITE_DIR=.baseline PORT=8895 npm run preview
 
 ## 在 GitHub 编辑
 
-进入重构分支，打开对应 JSON 文件，点击铅笔编辑。JSON 的字段名和字符串使用英文双引号；数组中相邻记录用逗号分隔，最后一条后面不加逗号。提交前确认没有把私人素材或秘密草稿上传到公开仓库。
+进入 main 分支，打开对应 JSON 文件，点击铅笔编辑。JSON 的字段名和字符串使用英文双引号；数组中相邻记录用逗号分隔，最后一条后面不加逗号。提交前确认没有把私人素材或秘密草稿上传到公开仓库。
 
-当前 Commit 只运行校验并生成预览产物，不会发布线上。正式发布流程需要你批准后另行启用。
+提交到 main 后会自动检查并发布。只想预览时，请先在单独的分支上修改。
 
 ## 新增活动
 
@@ -175,7 +173,7 @@ SITE_DIR=.baseline PORT=8895 npm run preview
 
 简介在 `content/site.json` 的 `about.de`、`about.en`，可按段落编辑。联系信息在同一文件的 `contact`。导航在 `navigation`。
 
-独立项目正文段落在 `body.paragraphs`，英德字段已绑定语言切换。原来没有德文版本的段落，两种语言保留相同原文。独立页面中的固定艺术标签、特殊卡片结构仍保留在对应 HTML 片段，不自动翻译。
+Ein Traum von Jerusalem 的介绍请按[作品正文](content/README.md#作品正文)同步修改。其余独立项目正文段落在 `body.paragraphs`，英德字段已绑定语言切换。原来没有德文版本的段落，两种语言保留相同原文。独立页面中的固定艺术标签、特殊卡片结构仍保留在对应 HTML 片段，不自动翻译。
 
 ## 校验与失败恢复
 
@@ -183,15 +181,15 @@ SITE_DIR=.baseline PORT=8895 npm run preview
 
 构建先在临时目录生成，成功后替换本地 `_site`。校验失败不会覆盖已有预览。测试报告见 `reports/tests.txt`。
 
-## 正式部署：当前禁止操作
+## 查看发布结果
 
-已经提供 `architecture/deploy.yml.example`，它不是生效工作流。待完整验收和你明确批准后，才可将其启用，并把 Pages 的来源调整为 GitHub Actions。它只在构建和测试成功后发布 `_site`，保留 CNAME 和 noindex。
+打开 [发布记录](https://github.com/xunvzhang/X-s-web/actions/workflows/deploy.yml)，找到刚提交的版本。build 和 deploy 都成功后，刷新 [网站](https://xinyunzhang.de/) 核对改动。
 
-目前 `.github/workflows/validate.yml` 只有验证及下载预览产物，不包含部署步骤。当前不要合并 main；原来根目录直接发布方式不能直接用于重构源代码。
+检查失败时，打开失败步骤查看报错并修正文件。原线上版本会继续运行。
 
 ## 撤销与回滚
 
-普通内容改错：在 GitHub 找到错误提交，用 Revert 创建反向提交；或用编辑界面恢复该文件之前的内容，再运行校验。不使用强制推送。
+在 GitHub 打开改错的文件，点 History 找到修改前的版本，复制原内容，回到 main 的最新文件恢复相应段落，再提交。注意保留之后的其他改动。
 
 本地撤销一个提交：
 
@@ -200,13 +198,13 @@ git revert 提交编号
 npm run check
 ```
 
-重构前完整备份是 `backup/pre-architecture-2026-11-30`，对应 `2deb08d`。在正式迁移发布方式后回滚旧站，不仅要恢复旧代码，还要恢复原 Pages 分支根目录发布设置；这属于正式部署操作，需批准。重构期间线上未改变，无需回滚线上。
+回滚前确认提交编号及涉及的文件，检查通过后再推送到 main。
 
 ## 如何看预览与验收结果
 
 打开 `reports/visual/index.html`，可以并排看 9 个页面、两种语言、桌面与移动尺寸的 36 组对比（72 张原截图）。完整记录在 `reports/ACCEPTANCE.md`；截图是视口截图，不等于每个动画帧和所有滚动位置已验证。
 
-本地 `npm run check` 成功不代表已经上线。在 GitHub 的 Actions 查看验证工作流是否绿色，可下载 `portfolio-preview` 产物；正式启用部署以后，还需要确认部署任务成功，并在自定义域名刷新核对内容。当前分支不会部署。
+以上截图记录的是重构时的页面。当前发布状态以 Actions 的 deploy 结果为准。
 
 ## 2026-12-03 语言地址调整
 
