@@ -1,0 +1,45 @@
+#post-symphonic { padding-top: 0 }
+.poem-stage {
+  box-sizing: border-box;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  align-items: center;
+  gap: 2.4vw;
+  padding: 8vh 0 0;
+  margin-bottom: clamp(95px,12vh,140px);
+}
+.poem-stage button {
+  appearance: none;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  touch-action: manipulation;
+  font: 400 clamp(14px,1.3vw,21px)/1.2 Terminal, sans-serif;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.poem-stage img {
+  display:block;
+  width:100%;
+  aspect-ratio:2388/1668;
+  transition:transform .35s ease;
+}
+.poem-stage span { display:block; margin-top:clamp(12px,2.4vh,30px) }
+.poem-stage button:focus-visible { outline:1px solid currentColor; outline-offset:6px }
+.poem-stage button:is(:hover,:focus-visible) img { transform:scale(1.05) }
+.poem-stage .sampled img { opacity:0 }
+.poem-stage.dissolving button { opacity:0; transition:opacity .55s ease }
+.poem-dust { position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:9999 }
+#post-title { scroll-margin-top:12px }
+@media (max-aspect-ratio: 4/5) {
+  .poem-stage { margin-inline:-3vw; gap:1.6vw }
+  .poem-stage button:first-child { transform:translateY(-13svh) }
+  .poem-stage button:last-child { transform:translateY(13svh) }
+}
+@media (prefers-reduced-motion:reduce) {
+  .poem-stage button:is(:hover,:focus-visible) img { transform:none }
+  .poem-stage img { transition:none }
+}

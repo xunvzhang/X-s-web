@@ -240,7 +240,20 @@
           "de": "The work translates the three transformations of the spirit — camel, lion and child — into navigable spaces of sound and image. Visitors use a MIDI controller to shape sound, particle systems and spatial states."
         }
       ]
-    }
+    },
+    "module": {
+      "css": [
+        "src/projects/post-symphonic/particles.css"
+      ],
+      "js": [
+        "src/projects/post-symphonic/particles.js"
+      ]
+    },
+    "media": [
+      "assets/post-symphonic/camel.png",
+      "assets/post-symphonic/lion2.png",
+      "assets/post-symphonic/child.png"
+    ]
   },
   {
     "id": "moo",

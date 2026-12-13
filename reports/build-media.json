@@ -1426,5 +1426,23 @@
     "sourceBytes": 2195794,
     "outputBytes": 2195794,
     "policy": "original-preserved"
+  },
+  {
+    "path": "assets/post-symphonic/camel.png",
+    "sourceBytes": 5803128,
+    "outputBytes": 5499783,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/post-symphonic/lion2.png",
+    "sourceBytes": 4947774,
+    "outputBytes": 4584256,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/post-symphonic/child.png",
+    "sourceBytes": 3525145,
+    "outputBytes": 3363490,
+    "policy": "lossless-only"
   }
 ]
