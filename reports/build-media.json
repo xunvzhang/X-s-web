@@ -1428,6 +1428,24 @@
     "policy": "original-preserved"
   },
   {
+    "path": "assets/favicon.png",
+    "sourceBytes": 3630,
+    "outputBytes": 2978,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/nachtorchidee/work-cover-1280.webp",
+    "sourceBytes": 1089882,
+    "outputBytes": 1089882,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/nachtorchidee/work-hover-1280.webp",
+    "sourceBytes": 522898,
+    "outputBytes": 522898,
+    "policy": "lossless-only"
+  },
+  {
     "path": "assets/post-symphonic/camel.png",
     "sourceBytes": 5803128,
     "outputBytes": 5499783,

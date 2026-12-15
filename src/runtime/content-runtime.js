@@ -9,7 +9,13 @@
  document.querySelectorAll('.generic-project').forEach(el=>{const w=data.works.find(w=>w.id===el.id);const template=document.createElement('template');template.innerHTML=w.rendered[lang];el.replaceChildren(...template.content.firstElementChild.childNodes);});
  function syncGenericVideos(){document.querySelectorAll('.generic-project').forEach(page=>page.querySelectorAll('iframe[data-src]').forEach(frame=>{if(page.hidden)frame.removeAttribute('src');else if(!frame.getAttribute('src'))frame.src=frame.dataset.src;}));}document.querySelectorAll('.generic-project').forEach(page=>new MutationObserver(syncGenericVideos).observe(page,{attributes:true,attributeFilter:['hidden']}));syncGenericVideos();
  for(const [id,label] of Object.entries(data.site.navigation))put(`.desktop-nav a[data-route="${id}"],#site-menu a[data-route="${id}"]`,label);
- document.querySelector('.about-copy').replaceChildren(...data.site.about[lang].map(text=>{const p=document.createElement('p');p.textContent=text;return p;}));
+ document.querySelector('.about-copy').replaceChildren(...data.site.about[lang].map((text,index)=>{
+   const p=document.createElement('p');
+   const target=index ? p.appendChild(document.createElement('span')) : p;
+   if(index) target.setAttribute('data-nosnippet','');
+   target.textContent=text;
+   return p;
+ }));
  put('.imprint-trigger',data.site.contact.link);put('#imprint-title',data.site.contact.title);
  document.querySelectorAll('.imprint-page-content section').forEach((section,i)=>{
   const row=data.site.contact.sections[i];section.querySelector('h2').textContent=tr(row.heading);

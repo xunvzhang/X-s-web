@@ -9,9 +9,9 @@ export function searchPages(data, origin) {
       const label = work?.title || data.site.navigation[id]?.[lang] || (id==='imprint' ? data.site.contact.title[lang] : '');
       const title = id==='work' || id==='about' ? name : label+' — '+name;
       const path = id==='work' ? '/' : '/'+route[lang]+'/';
-      const bio = data.site.about[lang][0].split('. ')[0]+'.';
+      const bio = data.site.about[lang][0];
       const description = work ? [work.title, name, work.category[lang]].join(' · ')
-        : id==='about' ? bio : id==='work' ? name+' — '+data.works.filter(w=>w.status==='published').sort((a,b)=>a.order-b.order).map(w=>w.title).join(', ')
+        : (id==='about' || id==='work') ? bio
         : name+' — '+label;
       pages[id][lang] = {title, description, canonical:origin+path};
     }
@@ -37,5 +37,7 @@ export function renderEntry(html, data, id, lang, esc) {
   }
   if (lang==='de') page=page.replace(data.site.about.en.map(p=>'<p>'+esc(p)+'</p>').join('\n'),
     data.site.about.de.map(p=>'<p>'+esc(p)+'</p>').join('\n'));
-  return page;
+  return page.replace(/<div class="about-copy">[\s\S]*?<\/div>/, block =>
+    block.replace(/<p>(.*?)<\/p>/g, (tag, text, offset) =>
+      offset === block.indexOf('<p>') ? tag : '<p><span data-nosnippet>'+text+'</span></p>'));
 }
