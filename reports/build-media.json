@@ -1429,8 +1429,8 @@
   },
   {
     "path": "assets/favicon.png",
-    "sourceBytes": 3630,
-    "outputBytes": 2978,
+    "sourceBytes": 3861,
+    "outputBytes": 3205,
     "policy": "lossless-only"
   },
   {
