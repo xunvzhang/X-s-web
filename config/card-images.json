@@ -1,0 +1,58 @@
+{
+  "assets/ein-traum-cover.jpg": {
+    "sha256": "f32a398e577926f00cd4e2a48fbf7e79e79517de99a13ee4a976a136e82db75e",
+    "sizes": {
+      "480": "assets/cards/ein-traum-cover-480.webp",
+      "960": "assets/cards/ein-traum-cover-960.webp"
+    }
+  },
+  "assets/ein-traum-hover.jpg": {
+    "sha256": "44305ec1203132a7913a4d4303771348de3c3f6b6e4a22908d485de9450f708b",
+    "sizes": {
+      "480": "assets/cards/ein-traum-hover-480.webp",
+      "960": "assets/cards/ein-traum-hover-960.webp"
+    }
+  },
+  "assets/overlap-cover.jpg": {
+    "sha256": "5fb890efe873bd183ff09e5958bb6316c1d02bda960ceefa7bdf7f5722490273",
+    "sizes": {
+      "480": "assets/cards/overlap-cover-480.webp",
+      "960": "assets/cards/overlap-cover-960.webp"
+    }
+  },
+  "assets/overlap-hover.jpg": {
+    "sha256": "7432671a3eee601390e8f4aec707acbf8970bd66c3ed287569d3a76d76dfc2de",
+    "sizes": {
+      "480": "assets/cards/overlap-hover-480.webp",
+      "960": "assets/cards/overlap-hover-960.webp"
+    }
+  },
+  "assets/post-symphonic-cover.jpg": {
+    "sha256": "2f9efee9e0db95981dd6ba01b292399e7621c81fc47c32d26022b48f95b4b500",
+    "sizes": {
+      "480": "assets/cards/post-symphonic-cover-480.webp",
+      "960": "assets/cards/post-symphonic-cover-960.webp"
+    }
+  },
+  "assets/post-symphonic-hover.jpg": {
+    "sha256": "5aa0fee840f74afea0b41a98b0b1dfc2284765a3b5f52dbe008ff9300b3ded0b",
+    "sizes": {
+      "480": "assets/cards/post-symphonic-hover-480.webp",
+      "960": "assets/cards/post-symphonic-hover-960.webp"
+    }
+  },
+  "assets/nachtorchidee/work-cover-1280.webp": {
+    "sha256": "625eb74ccfad744434b5a83835e76af2339047ab0097ddd8b00631d3f79a7280",
+    "sizes": {
+      "480": "assets/cards/nachtorchidee-cover-480.webp",
+      "960": "assets/cards/nachtorchidee-cover-960.webp"
+    }
+  },
+  "assets/nachtorchidee/work-hover-1280.webp": {
+    "sha256": "69ec362682f74e6e48d1f621672a22543dbcdf35173a1ce0d1afb5805d42dcba",
+    "sizes": {
+      "480": "assets/cards/nachtorchidee-hover-480.webp",
+      "960": "assets/cards/nachtorchidee-hover-960.webp"
+    }
+  }
+}

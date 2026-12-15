@@ -1434,15 +1434,99 @@
     "policy": "lossless-only"
   },
   {
-    "path": "assets/nachtorchidee/work-cover-1280.webp",
-    "sourceBytes": 1089882,
-    "outputBytes": 1089882,
+    "path": "assets/cards/ein-traum-cover-960.webp",
+    "sourceBytes": 438880,
+    "outputBytes": 438880,
     "policy": "lossless-only"
   },
   {
-    "path": "assets/nachtorchidee/work-hover-1280.webp",
-    "sourceBytes": 522898,
-    "outputBytes": 522898,
+    "path": "assets/cards/ein-traum-cover-480.webp",
+    "sourceBytes": 112318,
+    "outputBytes": 112318,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/cards/ein-traum-hover-960.webp",
+    "sourceBytes": 373624,
+    "outputBytes": 373624,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/cards/ein-traum-hover-480.webp",
+    "sourceBytes": 109574,
+    "outputBytes": 109574,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/cards/overlap-cover-960.webp",
+    "sourceBytes": 466432,
+    "outputBytes": 466432,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/cards/overlap-cover-480.webp",
+    "sourceBytes": 154146,
+    "outputBytes": 154146,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/cards/overlap-hover-960.webp",
+    "sourceBytes": 415976,
+    "outputBytes": 415976,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/cards/overlap-hover-480.webp",
+    "sourceBytes": 131366,
+    "outputBytes": 131366,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/cards/post-symphonic-cover-960.webp",
+    "sourceBytes": 685030,
+    "outputBytes": 685030,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/cards/post-symphonic-cover-480.webp",
+    "sourceBytes": 193228,
+    "outputBytes": 193228,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/cards/post-symphonic-hover-960.webp",
+    "sourceBytes": 376342,
+    "outputBytes": 376342,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/cards/post-symphonic-hover-480.webp",
+    "sourceBytes": 110166,
+    "outputBytes": 110166,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/cards/nachtorchidee-cover-960.webp",
+    "sourceBytes": 649054,
+    "outputBytes": 649054,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/cards/nachtorchidee-cover-480.webp",
+    "sourceBytes": 159214,
+    "outputBytes": 159214,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/cards/nachtorchidee-hover-960.webp",
+    "sourceBytes": 337964,
+    "outputBytes": 337964,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/cards/nachtorchidee-hover-480.webp",
+    "sourceBytes": 100568,
+    "outputBytes": 100568,
     "policy": "lossless-only"
   },
   {
@@ -1515,6 +1599,18 @@
     "path": "assets/post-symphonic/child-1024.webp",
     "sourceBytes": 455578,
     "outputBytes": 455578,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/nachtorchidee/work-cover-1280.webp",
+    "sourceBytes": 1089882,
+    "outputBytes": 1089882,
+    "policy": "lossless-only"
+  },
+  {
+    "path": "assets/nachtorchidee/work-hover-1280.webp",
+    "sourceBytes": 522898,
+    "outputBytes": 522898,
     "policy": "lossless-only"
   }
 ]

@@ -1,4 +1,5 @@
 import {searchPages,renderEntry} from './search.mjs';
+import {createHash} from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import {validate,validateMedia} from './validate.mjs';
@@ -12,12 +13,22 @@ const publicWorks=d.works.filter(w=>w.status!=='draft');
 for(const w of publicWorks)if(w.template==='generic')w.rendered={de:renderGeneric(w,'de'),en:renderGeneric(w,'en')};
 const published={...d,mooFamilies:publicWorks.some(w=>w.id==='moo')?d.mooFamilies:{},mooCopy:publicWorks.some(w=>w.id==='moo')?d.mooCopy:{},works:publicWorks,events:d.events.filter(e=>e.status==='published'),routes:Object.fromEntries(Object.entries(d.routes).filter(([id])=>!d.works.some(w=>w.id===id&&w.status==='draft')))};
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Only use thumbnails matching the current source, even after an in-place replacement.
+const cardImages=json('config/card-images.json');
+function cardImage(tag,kind,file){
+ const image=cardImages[file];
+ if(!image || createHash('sha256').update(fs.readFileSync(file)).digest('hex')!==image.sha256)return tag;
+ const priority=kind==='alternate'?' fetchpriority="low"':'';
+ const candidates=Object.entries(image.sizes).map(([width,url])=>url+' '+width+'w').join(', ');
+ return tag.replace('src="'+file+'"', 'src="'+image.sizes[960]+'" srcset="'+candidates+'" sizes="(max-width: 650px) 70vw, clamp(250px, 28vw, 420px)" decoding="async"'+priority);
+}
 const card=w=>{
  const template=`src/templates/card-${w.id}.html`;
  let s=fs.existsSync(template)?read(template):`<article class="project"><button class="project-preview" data-index="${w.legacyIndex??100+w.order}"><span class="project-frame"><img class="cover" src="{{cover}}" alt="{{title}}" loading="lazy"><img class="alternate" src="{{hover}}" alt="" loading="lazy"></span><span class="project-meta"><span class="project-name">{{title}}</span><span class="project-category">{{category}}</span></span></button></article>`;
  s=s.replace(/aria-label="[^"]*"/,`aria-label="View ${esc(w.title)}"`);
  s=s.replace('class="project-preview"',`class="project-preview" data-work-id="${w.id}"`);
  for(const key of ['title','category','cover','hover'])s=s.replaceAll('{{'+key+'}}',esc(key==='category'?w.category.en:w[key]));
+ s=s.replace(/<img class="(cover|alternate)" src="([^"]+)"/g,cardImage);
  return s.replace('<button class="project-preview"', '<a class="project-preview"').replace('</button>','</a>');
 };
 let html=read('src/templates/index.html').replace('{{WORK_CARDS}}',publicWorks.filter(w=>w.status==='published').sort((a,b)=>a.order-b.order).map(card).join('\n'));
