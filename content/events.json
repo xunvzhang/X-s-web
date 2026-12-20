@@ -1,43 +1,5 @@
 [
   {
-    "id": "felhofer-graduation",
-    "name": {
-      "en": "Neigung",
-      "de": "Neigung"
-    },
-    "description": {
-      "en": "Emil Theodor Felhofer",
-      "de": "Emil Theodor Felhofer"
-    },
-    "type": {
-      "en": "Graduation concert",
-      "de": "Abschlusskonzert"
-    },
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "time": "19:00",
-    "endTime": "",
-    "venue": "STF",
-    "city": "Düsseldorf",
-    "officialUrl": "",
-    "collaborators": [],
-    "works": [],
-    "status": "published",
-    "display": {
-      "en": "19 DEC 2026 · 19:00",
-      "de": "19 DEZ 2026 · 19:00"
-    },
-    "legacyClass": "",
-    "displaySnapshot": {
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "time": "19:00",
-      "endTime": "",
-      "venue": "STF",
-      "city": "Düsseldorf"
-    }
-  },
-  {
     "id": "open-day",
     "name": {
       "en": "Klang und Realität Open Day",
