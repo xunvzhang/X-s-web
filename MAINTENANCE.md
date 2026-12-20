@@ -58,6 +58,12 @@ SITE_DIR=.baseline PORT=8895 npm run preview
 
 提交到 main 后会自动检查并发布。只想预览时，请先在单独的分支上修改。
 
+## 删除活动或改期
+
+打开 [活动文件](https://github.com/xunvzhang/X-s-web/edit/main/content/events.json)，按活动名查找。改期时更新 startDate 和 endDate。删除时删掉该活动从外层左花括号到右花括号的整条记录，相邻记录间只留一个逗号。全部删完保留 `[]`。想暂时下架可以把 status 改成 `draft`，恢复时改回 `published`。
+
+提交后在 [发布记录](https://github.com/xunvzhang/X-s-web/actions/workflows/deploy.yml) 查看对应提交。绿色勾表示发布成功，红叉表示网站仍沿用上次成功版本。没有近期活动时页面自动显示 STANDBY。
+
 ## 新增活动
 
 复制 `examples/event.json` 的完整记录，追加到 `content/events.json` 数组中。该示例已经通过测试：
