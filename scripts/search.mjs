@@ -35,6 +35,12 @@ export function renderEntry(html, data, id, lang, esc) {
     page = page.replace('<div id="work-view">','<div id="work-view" hidden>')
       .replace(/<section id="([^"]+)"[^>]*>/g,(tag,key)=>key===id ? tag.replace(' hidden','') : tag);
   }
+  const works = new Map(data.works.map(work => [work.id, work]));
+  page = page.replace(/(<p[^>]* data-body-work="([^"]+)" data-body-index="(\d+)">)[\s\S]*?<\/p>/g,
+    (_, tag, key, index) => tag + works.get(key).body.paragraphs[index][lang] + '</p>');
+  const jerusalem = works.get('ein-traum');
+  if (jerusalem) page = page.replace('data-jerusalem-description></div>', () =>
+    'data-jerusalem-description>' + jerusalem.description[lang].split(/\n\s*\n/).map(text => '<p>'+esc(text)+'</p>').join('') + '</div>');
   if (lang==='de') page=page.replace(data.site.about.en.map(p=>'<p>'+esc(p)+'</p>').join('\n'),
     data.site.about.de.map(p=>'<p>'+esc(p)+'</p>').join('\n'));
   return page.replace(/<div class="about-copy">[\s\S]*?<\/div>/, block =>

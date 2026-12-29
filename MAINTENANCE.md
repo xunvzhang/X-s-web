@@ -179,7 +179,7 @@ SITE_DIR=.baseline PORT=8895 npm run preview
 
 简介在 `content/site.json` 的 `about.de`、`about.en`，可按段落编辑。联系信息在同一文件的 `contact`。导航在 `navigation`。
 
-Ein Traum von Jerusalem 的介绍请按[作品正文](content/README.md#作品正文)同步修改。其余独立项目正文段落在 `body.paragraphs`，英德字段已绑定语言切换。原来没有德文版本的段落，两种语言保留相同原文。独立页面中的固定艺术标签、特殊卡片结构仍保留在对应 HTML 片段，不自动翻译。
+Ein Traum von Jerusalem 的介绍只需修改 `description`。其余独立项目正文段落在 `body.paragraphs`，英德字段已绑定语言切换。原来没有德文版本的段落，两种语言保留相同原文。独立页面中的固定艺术标签、特殊卡片结构仍保留在对应 HTML 片段，不自动翻译。
 
 ## 校验与失败恢复
 

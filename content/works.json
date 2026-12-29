@@ -8,7 +8,7 @@
       "de": "LIVE AUDIOVISUAL PERFORMANCE · 2026"
     },
     "description": {
-      "de": "Ein Traum von Jerusalem explores the desire to remain in a dream and the inevitability of waking up.\n\nThrough live vocal processing, sound, dynamic light, and projected architecture, an imagined Jerusalem takes shape as a place of memory and longing. Architectural forms emerge, dissolve, and reappear, creating a world that feels almost tangible but never quite within reach.\n\nRepeated calls to awaken interrupt the dream, drawing the performance into a struggle between the comfort of an idealized world and the reality of having to leave it behind.",
+      "de": "Ein Traum von Jerusalem beschäftigt sich mit der Sehnsucht, in einem Traum zu verweilen, und der Unvermeidlichkeit des Erwachens.\n\nDurch live bearbeitete Stimmen, Klang, dynamisches Licht und projizierte Architektur entsteht ein imaginäres Jerusalem als Ort der Erinnerung und Sehnsucht. Architektonische Formen tauchen auf, lösen sich auf und erscheinen erneut. So entsteht eine Welt, die beinahe greifbar scheint und doch unerreichbar bleibt.\n\nWiederkehrende Rufe zum Erwachen unterbrechen den Traum. Die Performance bewegt sich im Spannungsfeld zwischen der Geborgenheit einer idealisierten Welt und der Realität, diese hinter sich lassen zu müssen.",
       "en": "Ein Traum von Jerusalem explores the desire to remain in a dream and the inevitability of waking up.\n\nThrough live vocal processing, sound, dynamic light, and projected architecture, an imagined Jerusalem takes shape as a place of memory and longing. Architectural forms emerge, dissolve, and reappear, creating a world that feels almost tangible but never quite within reach.\n\nRepeated calls to awaken interrupt the dream, drawing the performance into a struggle between the comfort of an idealized world and the reality of having to leave it behind."
     },
     "translationPolicy": "preserve-existing",
@@ -79,18 +79,6 @@
         {
           "en": "PERFORMANCE VIDEO<span>COMING SOON</span>",
           "de": "PERFORMANCE VIDEO<span>COMING SOON</span>"
-        },
-        {
-          "en": "Ein Traum von Jerusalem explores the desire to remain in a dream and the inevitability of waking up.",
-          "de": "Ein Traum von Jerusalem explores the desire to remain in a dream and the inevitability of waking up."
-        },
-        {
-          "en": "Through live vocal processing, sound, dynamic light, and projected architecture, an imagined Jerusalem takes shape as a place of memory and longing. Architectural forms emerge, dissolve, and reappear, creating a world that feels almost tangible but never quite within reach.",
-          "de": "Through live vocal processing, sound, dynamic light, and projected architecture, an imagined Jerusalem takes shape as a place of memory and longing. Architectural forms emerge, dissolve, and reappear, creating a world that feels almost tangible but never quite within reach."
-        },
-        {
-          "en": "Repeated calls to awaken interrupt the dream, drawing the performance into a struggle between the comfort of an idealized world and the reality of having to leave it behind.",
-          "de": "Repeated calls to awaken interrupt the dream, drawing the performance into a struggle between the comfort of an idealized world and the reality of having to leave it behind."
         }
       ]
     },
@@ -177,11 +165,11 @@
       "paragraphs": [
         {
           "en": "<em>Overlap</em> is a collaborative audiovisual performance by Xinyun Zhang and Yunfei Zhang, based on <em>Circuitry-Based Sound</em>. Each performer operates an independent electronic circuit, manipulating its parameters to generate sound and visual signals in real time. Through continuous listening and mutual response, the performers establish a dynamic dialogue between their two systems.",
-          "de": "<em>Overlap</em> is a collaborative audiovisual performance by Xinyun Zhang and Yunfei Zhang, based on <em>Circuitry-Based Sound</em>. Each performer operates an independent electronic circuit, manipulating its parameters to generate sound and visual signals in real time. Through continuous listening and mutual response, the performers establish a dynamic dialogue between their two systems."
+          "de": "<em>Overlap</em> ist eine audiovisuelle Performance von Xinyun Zhang und Yunfei Zhang, die auf <em>Circuitry-Based Sound</em> basiert. Beide Performer*innen arbeiten mit jeweils einer eigenen elektronischen Schaltung, deren Parameter sie verändern, um in Echtzeit Klang- und Bildsignale zu erzeugen. Durch kontinuierliches Zuhören und gegenseitiges Reagieren entsteht ein dynamischer Dialog zwischen den beiden Systemen."
         },
         {
           "en": "Their individual actions intertwine, giving rise to an ever-evolving audiovisual composition. What overlaps is not only the signals themselves, but also the boundaries between performer and instrument, action and response, control and being controlled.",
-          "de": "Their individual actions intertwine, giving rise to an ever-evolving audiovisual composition. What overlaps is not only the signals themselves, but also the boundaries between performer and instrument, action and response, control and being controlled."
+          "de": "Die individuellen Handlungen greifen ineinander und lassen eine sich stetig wandelnde audiovisuelle Komposition entstehen. Dabei überlagern sich nicht nur die Signale selbst, sondern auch die Grenzen zwischen Mensch und Instrument, Aktion und Reaktion, Kontrolle und Kontrolliertwerden."
         },
         {
           "en": "<span>14 February 2026 — HfG Atrium, Karlsruhe</span><span>10 October 2026 — STF Düsseldorf</span>",
@@ -232,12 +220,16 @@
       "file": "content/projects/post-symphonic.html",
       "paragraphs": [
         {
-          "en": "An interactive audiovisual installation inspired by Friedrich Nietzsche’s <em>Thus Spoke Zarathustra</em> and Richard Strauss’s tone poem of the same name.",
-          "de": "An interactive audiovisual installation inspired by Friedrich Nietzsche’s <em>Thus Spoke Zarathustra</em> and Richard Strauss’s tone poem of the same name."
+          "en": "<em>Post-Symphonic Poem</em> is an interactive audiovisual installation inspired by Friedrich Nietzsche’s <em>Thus Spoke Zarathustra</em> and Richard Strauss’s tone poem of the same name.",
+          "de": "<em>Post-Symphonic Poem</em> ist eine interaktive audiovisuelle Installation, inspiriert von Friedrich Nietzsches <em>Also sprach Zarathustra</em> und Richard Strauss’ gleichnamiger Tondichtung."
         },
         {
-          "en": "The work translates the three transformations of the spirit — camel, lion and child — into navigable spaces of sound and image. Visitors use a MIDI controller to shape sound, particle systems and spatial states.",
-          "de": "The work translates the three transformations of the spirit — camel, lion and child — into navigable spaces of sound and image. Visitors use a MIDI controller to shape sound, particle systems and spatial states."
+          "en": "The three metamorphoses of the spirit – the camel, the lion, and the child – form the basis of three virtual island landscapes and their corresponding soundscapes. The landscapes appear as dynamic point clouds, while Strauss’s music is fragmented and reassembled.",
+          "de": "Die drei Verwandlungen des Geistes – Kamel, Löwe und Kind – bilden die Grundlage für drei virtuelle Insellandschaften und die dazugehörigen Klangräume. Die Landschaften werden als dynamische Punktwolken dargestellt, während Strauss’ Musik fragmentiert und neu zusammengesetzt wird."
+        },
+        {
+          "en": "Using a MIDI keyboard, visitors can activate, transform, and combine these audiovisual environments. The work translates philosophical ideas into sensory experiences through sound, image, and interaction.",
+          "de": "Über ein MIDI-Keyboard können die Besucher*innen die audiovisuellen Räume aktivieren, verändern und miteinander kombinieren. Die Arbeit macht philosophische Gedanken durch Klang, Bild und Interaktion sinnlich erfahrbar."
         }
       ]
     },
@@ -314,15 +306,15 @@
         },
         {
           "en": "Prolonged behavioural conditioning and environmental intervention alter gene expression, leaving visible traces in the cows' coat patterns. Each pattern records a distinct emotional state, translating behavioural experience into biological form.",
-          "de": "Prolonged behavioural conditioning and environmental intervention alter gene expression, leaving visible traces in the cows' coat patterns. Each pattern records a distinct emotional state, translating behavioural experience into biological form."
+          "de": "In diesem spekulativen Szenario verändern langfristige Verhaltenskonditionierung und gezielte Eingriffe in die Lebensumgebung die Genexpression der Kühe und hinterlassen sichtbare Spuren in ihren Fellmustern. Jedes Muster steht für einen bestimmten emotionalen Zustand und übersetzt Verhaltenserfahrungen in eine biologische Form."
         },
         {
           "en": "Moo(?) is a speculative design project that imagines a system in which dairy cows' emotional states can be conditioned, biologically encoded, and transformed into commercial products.",
-          "de": "Moo(?) is a speculative design project that imagines a system in which dairy cows' emotional states can be conditioned, biologically encoded, and transformed into commercial products."
+          "de": "<em>Moo(?)</em> ist ein spekulatives Designprojekt, das ein System entwirft, in dem emotionale Zustände von Milchkühen gezielt konditioniert, biologisch kodiert und in kommerzielle Produkte verwandelt werden."
         },
         {
           "en": "Through a collection of 17 emotional milk varieties, the project examines how biotechnology and design might extend human control over animal life. As emotions become measurable, reproducible, and marketable, the boundary between living beings and consumer goods begins to dissolve.",
-          "de": "Through a collection of 17 emotional milk varieties, the project examines how biotechnology and design might extend human control over animal life. As emotions become measurable, reproducible, and marketable, the boundary between living beings and consumer goods begins to dissolve."
+          "de": "Anhand einer Kollektion von 17 emotionalen Milchsorten untersucht das Projekt, wie Biotechnologie und Design die menschliche Kontrolle über tierisches Leben ausweiten könnten. Indem Emotionen messbar, reproduzierbar und vermarktbar werden, beginnt die Grenze zwischen Lebewesen und Konsumgütern zu verschwimmen."
         },
         {
           "en": "Liu Yening<br>Tian Yilan<br>Zhou Xinliang<br>Zhou Xiao<br>Zhang Xinyun",
@@ -376,6 +368,18 @@
       "format": "html-fragment",
       "file": "content/projects/nachtorchidee.html",
       "paragraphs": [
+        {
+          "en": "Nachtorchidee is an interactive light installation exploring refraction, reflection and human perception.",
+          "de": "Nachtorchidee ist eine interaktive Lichtinstallation, die sich mit Lichtbrechung, Reflexion und menschlicher Wahrnehmung beschäftigt."
+        },
+        {
+          "en": "The installation consists of coloured glass, prisms, lenses and a light source. By turning the knobs, visitors can adjust the optical elements, altering the paths of light and generating changing patterns of colour and light.",
+          "de": "Die Installation besteht aus farbigem Glas, Prismen, Linsen und einer Lichtquelle. Durch das Drehen der Regler können die Besucher*innen die Position der optischen Elemente verändern und dadurch unterschiedliche Farb- und Lichtmuster erzeugen."
+        },
+        {
+          "en": "Using light as a medium for exploring perception, the work investigates how an object's appearance changes under different viewing conditions and questions the relationship between appearance and reality.",
+          "de": "Licht dient dabei als Medium zur Erforschung der Wahrnehmung. Die Arbeit untersucht, wie sich die Erscheinung eines Objekts durch unterschiedliche Betrachtungsbedingungen verändert, und hinterfragt das Verhältnis zwischen Erscheinung und Wirklichkeit."
+        },
         {
           "en": "PHOTOGRAPHY COMING SOON",
           "de": "PHOTOGRAPHY COMING SOON"
