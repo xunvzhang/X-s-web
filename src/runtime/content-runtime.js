@@ -22,7 +22,14 @@
   const p=section.querySelector('p');p.textContent=tr(row.text);
   if(i===0){const a=document.createElement('a');a.href='mailto:'+data.site.contact.email;a.textContent=data.site.contact.email;p.prepend(a,document.createElement('br'));}
  });
- document.querySelectorAll('.project-preview').forEach(card=>{const w=data.works.find(w=>w.id===card.dataset.workId);if(w){put.call(null,`[data-work-id="${w.id}"] .project-category`,w.category);}});
+ document.querySelectorAll('[data-project-category]').forEach(el=>{
+   const work=data.works.find(w=>w.id===el.dataset.projectCategory);
+   if(work) el.textContent=tr(work.category);
+ });
+ document.querySelectorAll('[data-project-label]').forEach(el=>{
+   // The live photo caption has venue and credit spans after the label.
+   el.firstChild.textContent=tr(data.site.projectLabels[el.dataset.projectLabel]);
+ });
  document.querySelectorAll('.language-switch [data-lang]').forEach(link=>{
   link.setAttribute('aria-current',String(link.dataset.lang===lang));
   const destination=()=>{const u=new URL(location.href);u.searchParams.delete('lang');const id=routeFromPath();u.pathname='/'+data.routes[id][link.dataset.lang]+'/';return u;};

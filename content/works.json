@@ -5,7 +5,7 @@
     "year": 2026,
     "category": {
       "en": "LIVE AUDIOVISUAL PERFORMANCE · 2026",
-      "de": "LIVE AUDIOVISUAL PERFORMANCE · 2026"
+      "de": "AUDIOVISUELLE LIVE-PERFORMANCE · 2026"
     },
     "description": {
       "de": "Ein Traum von Jerusalem beschäftigt sich mit der Sehnsucht, in einem Traum zu verweilen, und der Unvermeidlichkeit des Erwachens.\n\nDurch live bearbeitete Stimmen, Klang, dynamisches Licht und projizierte Architektur entsteht ein imaginäres Jerusalem als Ort der Erinnerung und Sehnsucht. Architektonische Formen tauchen auf, lösen sich auf und erscheinen erneut. So entsteht eine Welt, die beinahe greifbar scheint und doch unerreichbar bleibt.\n\nWiederkehrende Rufe zum Erwachen unterbrechen den Traum. Die Performance bewegt sich im Spannungsfeld zwischen der Geborgenheit einer idealisierten Welt und der Realität, diese hinter sich lassen zu müssen.",
@@ -58,27 +58,27 @@
       "paragraphs": [
         {
           "en": "VISUAL RECORDING<span>COMING SOON</span>",
-          "de": "VISUAL RECORDING<span>COMING SOON</span>"
+          "de": "VIDEOAUFZEICHNUNG<span>FOLGT IN KÜRZE</span>"
         },
         {
           "en": "VISUALS PHOTOGRAPH<span>COMING SOON</span>",
-          "de": "VISUALS PHOTOGRAPH<span>COMING SOON</span>"
+          "de": "FOTO DER PROJEKTION<span>FOLGT IN KÜRZE</span>"
         },
         {
           "en": "PERFORMANCE PHOTOGRAPH<span>COMING SOON</span>",
-          "de": "PERFORMANCE PHOTOGRAPH<span>COMING SOON</span>"
+          "de": "FOTO DER PERFORMANCE<span>FOLGT IN KÜRZE</span>"
         },
         {
           "en": "SOUND PHOTOGRAPH<span>COMING SOON</span>",
-          "de": "SOUND PHOTOGRAPH<span>COMING SOON</span>"
+          "de": "FOTO DER KLANGPERFORMANCE<span>FOLGT IN KÜRZE</span>"
         },
         {
           "en": "<span>10 October 2026 — STF Düsseldorf</span>",
-          "de": "<span>10 October 2026 — STF Düsseldorf</span>"
+          "de": "<span>10. Oktober 2026 — STF Düsseldorf</span>"
         },
         {
           "en": "PERFORMANCE VIDEO<span>COMING SOON</span>",
-          "de": "PERFORMANCE VIDEO<span>COMING SOON</span>"
+          "de": "PERFORMANCE-VIDEO<span>FOLGT IN KÜRZE</span>"
         }
       ]
     },
@@ -101,7 +101,7 @@
     "year": 2026,
     "category": {
       "en": "LIVE AUDIOVISUAL PERFORMANCE · 2026",
-      "de": "LIVE AUDIOVISUAL PERFORMANCE · 2026"
+      "de": "AUDIOVISUELLE LIVE-PERFORMANCE · 2026"
     },
     "description": {
       "en": "",
@@ -173,7 +173,7 @@
         },
         {
           "en": "<span>14 February 2026 — HfG Atrium, Karlsruhe</span><span>10 October 2026 — STF Düsseldorf</span>",
-          "de": "<span>14 February 2026 — HfG Atrium, Karlsruhe</span><span>10 October 2026 — STF Düsseldorf</span>"
+          "de": "<span>14. Februar 2026 — HfG Atrium, Karlsruhe</span><span>10. Oktober 2026 — STF Düsseldorf</span>"
         },
         {
           "en": "Lorenz Schwarz",
@@ -188,7 +188,7 @@
     "year": 2025,
     "category": {
       "en": "INTERACTIVE MEDIA INSTALLATION · 2025",
-      "de": "INTERACTIVE MEDIA INSTALLATION · 2025"
+      "de": "INTERAKTIVE MEDIENINSTALLATION · 2025"
     },
     "description": {
       "en": "",
@@ -337,7 +337,7 @@
     "year": 2023,
     "category": {
       "en": "INTERACTIVE LIGHT INSTALLATION · 2023",
-      "de": "INTERACTIVE LIGHT INSTALLATION · 2023"
+      "de": "INTERAKTIVE LICHTINSTALLATION · 2023"
     },
     "description": {
       "en": "",
@@ -382,7 +382,7 @@
         },
         {
           "en": "PHOTOGRAPHY COMING SOON",
-          "de": "PHOTOGRAPHY COMING SOON"
+          "de": "FOTOS FOLGEN IN KÜRZE"
         }
       ]
     }

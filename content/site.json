@@ -101,5 +101,63 @@
       "en": "EVENT PAGE"
     }
   },
-  "education": "Zhang studied Digital Media Art at the Central Academy of Fine Arts in Beijing, developing a multidisciplinary practice across design, moving image, interaction, and spatial media. During an exchange in Media Art at the Karlsruhe University of Arts and Design (HfG Karlsruhe), her engagement with the Sound program brought sound and experimental electronic practices into increasing focus.\nShe is currently studying Klang & Realität at the Robert Schumann Hochschule Düsseldorf. She lives in Düsseldorf."
+  "education": "Zhang studied Digital Media Art at the Central Academy of Fine Arts in Beijing, developing a multidisciplinary practice across design, moving image, interaction, and spatial media. During an exchange in Media Art at the Karlsruhe University of Arts and Design (HfG Karlsruhe), her engagement with the Sound program brought sound and experimental electronic practices into increasing focus.\nShe is currently studying Klang & Realität at the Robert Schumann Hochschule Düsseldorf. She lives in Düsseldorf.",
+  "projectLabels": {
+    "performances": {
+      "de": "Aufführungen",
+      "en": "Performances"
+    },
+    "full": {
+      "de": "VOLLSTÄNDIGE AUFZEICHNUNG",
+      "en": "FULL PERFORMANCE"
+    },
+    "visuals": {
+      "de": "BILD",
+      "en": "VISUALS"
+    },
+    "sound": {
+      "de": "KLANG",
+      "en": "SOUND"
+    },
+    "live": {
+      "de": "LIVE-PERFORMANCE",
+      "en": "LIVE PERFORMANCE"
+    },
+    "documentation": {
+      "de": "DOKUMENTATION · 2026",
+      "en": "DOCUMENTATION · 2026"
+    },
+    "technical": {
+      "de": "Technische Unterstützung und Schaltungsentwicklung",
+      "en": "Technical Support & Circuit Development"
+    },
+    "feb": {
+      "de": "14. FEB. 2026",
+      "en": "14 FEB 2026"
+    },
+    "oct": {
+      "de": "10. OKT. 2026",
+      "en": "10 OCT 2026"
+    },
+    "camel": {
+      "de": "Kamel",
+      "en": "Camel"
+    },
+    "lion": {
+      "de": "Löwe",
+      "en": "Lion"
+    },
+    "child": {
+      "de": "Kind",
+      "en": "Child"
+    },
+    "video": {
+      "de": "PROJEKTVIDEO",
+      "en": "PROJECT VIDEO"
+    },
+    "views": {
+      "de": "INSTALLATIONSANSICHTEN",
+      "en": "INSTALLATION VIEWS"
+    }
+  }
 }

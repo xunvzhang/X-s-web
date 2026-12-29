@@ -8,6 +8,8 @@
 | 导航和活动栏目 | [栏目名称](https://github.com/xunvzhang/X-s-web/edit/main/content/site.json) | `navigation` 和 `events` |
 | Arbeiten / Work | [作品列表](https://github.com/xunvzhang/X-s-web/edit/main/content/works.json) | `title`、`category`、`cover`、`hover`、`order` |
 
+项目小标题和按钮文字在 [site.json](https://github.com/xunvzhang/X-s-web/edit/main/content/site.json) 的 `projectLabels`，演出记录在各作品的 `body.paragraphs`。
+
 ## 作品正文
 
 打开 [works.json 编辑页](https://github.com/xunvzhang/X-s-web/edit/main/content/works.json)，按 ⌘F 或 Ctrl+F 搜索网页上的一句原文。也可以先用下表左侧的链接定位作品，再点铅笔。
@@ -20,7 +22,7 @@
 | [Moo(?)](works.json#L268) | `body` → `paragraphs`，介绍与团队署名。互动卡片另见 [卡片文字](https://github.com/xunvzhang/X-s-web/edit/main/content/moo-copy.json) 和 [系列与追溯档案](https://github.com/xunvzhang/X-s-web/edit/main/content/moo-families.json)。 |
 | [Nachtorchidee](works.json#L335) | `body` → `paragraphs`，前三段为作品介绍，最后一段是摄影占位文字 |
 
-部分固定小标题和图注仍在 [projects](projects/) 里的同名文件，例如 Overlap 的照片日期和 Post-Symphonic Poem 的 Camel、Lion、Child。只改标签之间的文字，保留双花括号里的占位符。
+作品的独立排版保留在 [projects](projects/) 中。
 
 ## 保存
 

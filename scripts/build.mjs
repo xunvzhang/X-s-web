@@ -28,6 +28,7 @@ const card=w=>{
  s=s.replace(/aria-label="[^"]*"/,`aria-label="View ${esc(w.title)}"`);
  s=s.replace('class="project-preview"',`class="project-preview" data-work-id="${w.id}"`);
  for(const key of ['title','category','cover','hover'])s=s.replaceAll('{{'+key+'}}',esc(key==='category'?w.category.en:w[key]));
+ s=s.replace('class="project-category"', 'class="project-category" data-project-category="'+w.id+'"');
  s=s.replace(/<img class="(cover|alternate)" src="([^"]+)"/g,cardImage);
  return s.replace('<button class="project-preview"', '<a class="project-preview"').replace('</button>','</a>');
 };
@@ -37,7 +38,7 @@ html=html.replace('{{CONTACT_SECTIONS}}',d.site.contact.sections.map((row,i)=>'<
 for(const w of d.works){let section='';if(w.status!=='draft')section=w.template==='independent'?read(w.body.file).replaceAll('{{TITLE}}',esc(w.title.toUpperCase())).replace(/\{\{VIDEO:([^}]+)\}\}/g,(_,id)=>esc(w.video.find(v=>v.id===id).url)).replace(/\{\{PHOTO:(\d+):(file|credit)\}\}/g,(_,i,key)=>esc(w.photography[i][key])).replace(/\{\{BODY:(\d+)\}\}/g,(_,i)=>w.body.paragraphs[i].en).replace(/<p(?=\s|>)([^>]*)>([\s\S]*?)<\/p>/g,(()=>{let i=0;return (_,attrs,body)=>'<p'+attrs+' data-body-work="'+w.id+'" data-body-index="'+(i++)+'">'+body+'</p>';})()):renderGeneric(w);html=html.replace('{{PROJECT:'+w.id+'}}',section);if(section&&!read('src/templates/index.html').includes('{{PROJECT:'+w.id+'}}'))html=html.replace('</main>',section+'\n</main>');}
 html=html.replace('<script src="script.js', '<script src="data.js?v=__DATA_VERSION__"></script>\n<script src="script.js');
 for(const w of publicWorks){for(const css of w.module?.css||[])html=html.replace('</head>',`<link rel="stylesheet" href="${esc(css)}"></head>`);for(const js of w.module?.js||[])html=html.replace('</body>',`<script src="${esc(js)}?v=20261213poem"></script></body>`);}
-html=html.replace('</body>','<script src="content-runtime.js?v=20261216bio"></script>\n<script type="module" src="events.mjs"></script>\n</body>');
+html=html.replace('</body>','<script src="content-runtime.js?v=projectlabels1"></script>\n<script type="module" src="events.mjs"></script>\n</body>');
 if(/\{\{/.test(html))throw Error('Unresolved template token');
 const projectModules={'moo.js':'moo','jerusalem.js':'ein-traum','nachtorchidee.js':'nachtorchidee'};
 for(const [file,id] of Object.entries(projectModules))if(!publicWorks.some(w=>w.id===id))html=html.replace(new RegExp('<script src="'+file+'[^"]*">[\\s\\S]*?<\/script>','g'),'');

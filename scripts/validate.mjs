@@ -4,6 +4,7 @@ export function validate(d){
  const errors=[];const check=(ok,message)=>{if(!ok)errors.push(message)};
  const safe=p=>typeof p==='string'&&!p.startsWith('/')&&!p.split('/').includes('..')&&!/[?#\\]/.test(p);
  const pair=(v,label)=>check(v&&typeof v.de==='string'&&typeof v.en==='string',`${label}: requires de and en`);
+ for(const [key,value] of Object.entries(d.site.projectLabels||{}))pair(value,'projectLabels.'+key);
  const seen=new Set();const ids=new Set(d.works.map(w=>w.id));
  for(const [kind,records] of [['work',d.works],['event',d.events]])for(const row of records){
   check(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.id),`${kind}: invalid id`);check(!seen.has(kind+row.id),`${kind}: duplicate id ${row.id}`);seen.add(kind+row.id);

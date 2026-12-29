@@ -38,6 +38,10 @@ export function renderEntry(html, data, id, lang, esc) {
   const works = new Map(data.works.map(work => [work.id, work]));
   page = page.replace(/(<p[^>]* data-body-work="([^"]+)" data-body-index="(\d+)">)[\s\S]*?<\/p>/g,
     (_, tag, key, index) => tag + works.get(key).body.paragraphs[index][lang] + '</p>');
+  page = page.replace(/(data-project-(label|category)="([^"]+)">)[^<]*/g, (_, tag, kind, key) => {
+    const pair = kind === 'label' ? data.site.projectLabels[key] : works.get(key).category;
+    return tag + esc(pair[lang]);
+  });
   const jerusalem = works.get('ein-traum');
   if (jerusalem) page = page.replace('data-jerusalem-description></div>', () =>
     'data-jerusalem-description>' + jerusalem.description[lang].split(/\n\s*\n/).map(text => '<p>'+esc(text)+'</p>').join('') + '</div>');
